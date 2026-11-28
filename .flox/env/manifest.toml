@@ -5,6 +5,10 @@ schema-version = "1.12.0"
 bun.pkg-path = "bun"
 ffmpeg.pkg-path = "ffmpeg-headless"   # no GUI/X11 libs; render + encode only need the CLI
 python312.pkg-path = "python312"      # Edge voice bridge
+nodejs.pkg-path = "nodejs_22"          # HyperFrames CLI (needs Node >= 22)
+
+[vars]
+DO_NOT_TRACK = "1"                    # HyperFrames: no usage telemetry (owner's choice)
 
 [hook]
 # Skipped when already done; edge-tts must stay >= 7.3 (Microsoft's Oct 2026 handshake).

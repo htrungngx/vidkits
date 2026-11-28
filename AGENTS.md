@@ -2,8 +2,11 @@
 
 Narrated vertical shorts (TikTok, Shorts, Reels) made with a coding agent and Remotion.
 
-**Any request to make, edit, render or hand off a short: invoke `sk-pipeline` first and
-follow it. Ads, TVCs, landscape: `sk-promo`.** Without a Skill tool, read
+**Any request to make, edit, render or hand off a video: invoke `sk-pipeline` first and
+follow it; it starts with `sk-interview`. Ads, TVCs, landscape: `sk-promo`.** Two engines:
+Remotion (`src/videos/<id>/`, knowledge shorts) and HyperFrames (`hf/<id>/`, footage,
+remakes, launches, blocks; its skills are `hyperframes*`, `media-use`, `reverse-any-video`,
+`style-sampling`). Without a Skill tool, read
 `.claude/skills/<skill>/SKILL.md`.
 
 Rules: `SOUL.md` (index, first rules, checklist) and one `docs/soul/` file per step.
@@ -28,6 +31,7 @@ bun run sheet <id> [frames…]     # stills → out/<id>/sheet.png (review in on
 bun run still <id> --frame=N     # one still
 bun run render|normalize|encode|cover <id>
 bun run deliver <id> [--to dir]  # .srt + hand-off set check (+ copy)
+bun run hf new|preview|check|render|cover <id>   # HyperFrames videos (hf/<id>/)
 bun run check                    # boundaries + tsc
 bun run from|ingest|cut ...      # recorded voice instead of TTS
 ```

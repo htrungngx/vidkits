@@ -26,3 +26,7 @@ public/capture/
 public/music/*.mp3
 public/music/*.beats.json
 .venv-edge/
+
+# HyperFrames working files (renders land in out/<id>/)
+hf/*/renders/
+hf/*/.hyperframes/

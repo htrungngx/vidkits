@@ -12,10 +12,11 @@ import {ensureDir, flag, outDir, videoArg, videoDir} from "./lib/paths";
 const WORDS_PER_CUE = 4;
 const id = videoArg("bun run deliver <id> [--to <dir>]");
 const out = outDir(id);
-const v = JSON.parse(readFileSync(join(videoDir(id), "voice.json"), "utf8")) as {
-  lines: {start: number; end: number}[];
-  words: {text: string; start: number; end?: number}[];
-};
+const voiceFile = join(videoDir(id), "voice.json");
+// HyperFrames videos (hf/<id>/) have no voice.json: they carry their own captions, so no .srt.
+const v = existsSync(voiceFile)
+  ? (JSON.parse(readFileSync(voiceFile, "utf8")) as {lines: {start: number; end: number}[]; words: {text: string; start: number; end?: number}[]})
+  : {lines: [], words: []};
 
 const ts = (t: number) => {
   let ms = Math.round(t * 1000);
@@ -37,13 +38,15 @@ for (const l of v.lines) {
     cues.push(`${cues.length + 1}\n${ts(c[0].start)} --> ${ts(last.end ?? last.start + 0.35)}\n${c.map((w) => w.text).join(" ")}\n`);
   }
 }
-writeFileSync(join(out, `${id}.srt`), cues.join("\n"));
-console.log(`+ out/${id}/${id}.srt  ${cues.length} cues`);
+if (cues.length) {
+  writeFileSync(join(out, `${id}.srt`), cues.join("\n"));
+  console.log(`+ out/${id}/${id}.srt  ${cues.length} cues`);
+}
 
 const set: [string, string][] = [
   [`${id}-upload.mp4`, "mp4"],
   [`${id}-cover.jpg`, "cover.jpg"],
-  [`${id}.srt`, "srt"],
+  ...(v.words.length ? ([[`${id}.srt`, "srt"]] as [string, string][]) : []),
   ["caption.txt", "caption.txt"],
   ["pinned-comment.txt", "pinned-comment.txt"],
 ];

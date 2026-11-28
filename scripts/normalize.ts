@@ -7,7 +7,7 @@
 import {existsSync} from "node:fs";
 import {join} from "node:path";
 import {die, isVoiceless, outDir, videoArg} from "./lib/paths";
-import {loudness, must, run} from "./lib/proc";
+import {ffprobeJson, loudness, must, run} from "./lib/proc";
 import {loadThresholds} from "./lib/thresholds";
 
 const id = videoArg("bun run normalize <id>");
@@ -24,6 +24,14 @@ const rate = String(T.audioSampleRate ?? 48000);
 const src = join(outDir(id), `${id}.mp4`);
 const dst = join(outDir(id), `${id}-loud.mp4`);
 if (!existsSync(src)) die(`out/${id}/${id}.mp4 not found. Run \`bun run render ${id}\` first.`);
+
+// A silent render (e.g. a HyperFrames motion-graphics film): add a silent 48 kHz track so the
+// upload file still carries the audio stream platforms expect, and skip loudness (nothing to measure).
+if (!(await ffprobeJson(src)).streams.some((s) => s.codec_type === "audio")) {
+  await must("ffmpeg", ["-v", "error", "-y", "-i", src, "-f", "lavfi", "-i", `anullsrc=channel_layout=stereo:sample_rate=${rate}`, "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", dst], {timeoutMs: 600_000});
+  console.log(`+ out/${id}/${id}-loud.mp4  no audio in the render: added a silent ${rate} Hz track (loudness skipped)`);
+  process.exit(0);
+}
 
 const pass1 = await run("ffmpeg", ["-hide_banner", "-nostats", "-i", src, "-map", "0:a:0", "-af", `loudnorm=I=${I}:TP=${TP_AIM}:LRA=${LRA}:print_format=json`, "-f", "null", "-"], {
   timeoutMs: 600_000,

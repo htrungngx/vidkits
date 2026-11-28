@@ -10,8 +10,19 @@ computer, and you upload by hand.
 ## How a video gets made
 
 ```
-topic → facts → brief → script → voice → scenes → render → upload-ready files
+interview → facts → brief → script → voice → scenes → render → criteria check → upload-ready files
 ```
+
+First the agent interviews you (who it's for, the one takeaway, what to include or avoid,
+the hook) and writes your answers as acceptance criteria; the finished video is checked
+against each one before hand-off.
+
+Two engines, chosen per video:
+
+| Video | Engine |
+| --- | --- |
+| Knowledge shorts: explainers, A vs B | [Remotion](https://www.remotion.dev) (`src/videos/<id>/`) |
+| Your own footage, talking head, captions, remakes, website-to-launch, chart/map blocks | [HyperFrames](https://github.com/heygen-com/hyperframes) (`hf/<id>/`, see `hf/README.md`) |
 
 | Step | What happens | Where it ends up |
 | --- | --- | --- |
@@ -31,7 +42,7 @@ With [Flox](https://flox.dev) (recommended), one command:
 flox activate      # in this folder
 ```
 
-It puts Bun, ffmpeg and Python 3.12 on your `PATH` and, the first time, runs
+It puts Bun, ffmpeg, Python 3.12 and Node 22 on your `PATH` and, the first time, runs
 `bun install` and creates `.venv-edge` with the English voice (`edge-tts`). Later
 activations skip what is already done. The environment is defined in
 `.flox/env/manifest.toml`, with exact versions pinned in `manifest.lock` (keep both
@@ -141,6 +152,8 @@ scripts/                 the bun run commands
 | `bun run deliver <id> [--to dir]` | write the `.srt`, check the hand-off set, optionally copy it |
 | `bun run export <id>` | layers and a timeline for DaVinci Resolve or Final Cut |
 | `bun run preview` | local dashboard of every video's progress |
+| `bun run hf <new\|preview\|check\|render\|cover> <id>` | HyperFrames videos (`hf/<id>/`) |
+| `bun run hf skills` | update the pinned HyperFrames skills (kept in this project) |
 | `bun run check` | type-check and code boundaries |
 | `bun run intro` | re-render the README animation (`src/brand/` → `docs/assets/intro.gif`) |
 | `bun run ingest <id> <file>` / `cut <id>` | use your own recording instead of TTS |
@@ -156,6 +169,8 @@ scripts/                 the bun run commands
 
 ## Licences
 - Code: MIT, see [`LICENSE`](LICENSE).
+- HyperFrames (Apache 2.0) and its skills in `.claude/skills/` (`hyperframes*`, `media-use`,
+  `reverse-any-video`, `style-sampling`); its telemetry is off here (`DO_NOT_TRACK=1`).
 - Icons: Lucide (ISC). Dashboard components: Knowns UI (MIT), in `scripts/preview/kn/`.
 - GSAP is used under Webflow's free [Standard "No Charge" licence](https://gsap.com/community/standard-license/).
 - Sound effects: CC0. Fonts: Google Fonts (SIL Open Font License).

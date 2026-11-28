@@ -130,7 +130,16 @@ const named = readdirSync(p("src/videos"))
       return undefined;
     }
   })
-  .filter(Boolean).length;
+  .filter(Boolean).length +
+  (existsSync(p("hf"))
+    ? readdirSync(p("hf")).filter((d) => {
+        try {
+          return Boolean(JSON.parse(readFileSync(p(`hf/${d}/vidkits.json`), "utf8")).palette);
+        } catch {
+          return false;
+        }
+      }).length
+    : 0);
 const palette = rotation.length ? rotation[named % rotation.length] : undefined;
 await Bun.write(
   join(dir, "video.json"),

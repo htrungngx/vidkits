@@ -26,8 +26,9 @@ export const die = (msg: string): never => {
 export const videoArg = (usage: string): string => {
   const id = process.argv.slice(2).find((a) => !a.startsWith("-"));
   if (!id) die(`usage: ${usage}`);
-  if (!existsSync(join(videoDir(id!), "narration.json")) && !existsSync(join(videoDir(id!), "promo.json"))) {
-    die(`no video "${id}": src/videos/${id}/narration.json (or promo.json) does not exist`);
+  const remotion = existsSync(join(videoDir(id!), "narration.json")) || existsSync(join(videoDir(id!), "promo.json"));
+  if (!remotion && !existsSync(p("hf", id!, "index.html"))) {
+    die(`no video "${id}": neither src/videos/${id}/ (Remotion) nor hf/${id}/index.html (HyperFrames) exists`);
   }
   return id!;
 };

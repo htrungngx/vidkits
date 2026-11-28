@@ -25,6 +25,7 @@
     "normalize": "bun scripts/normalize.ts",
     "encode": "bun scripts/encode.ts",
     "deliver": "bun scripts/deliver.ts",
+    "hf": "bun scripts/hf.ts",
     "preview": "bun scripts/preview.ts",
     "satellite": "bun scripts/satellite.ts",
     "capture": "bun scripts/capture.ts",

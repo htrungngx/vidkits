@@ -17,12 +17,15 @@ hand-off (`docs/soul/08-cover-and-handoff.md`), §9 credits. Never upload or pos
 3. **`out/<id>/pinned-comment.txt`:** sources from `docs/facts/sources.json`, every
    asset's attribution **verbatim** with its licence (CC BY requires it), trademark
    notices for any logo.
-4. `bun run deliver <id> [--to <dir>]`: writes the `.srt`, reports anything missing,
+4. **Criteria check:** every row of `## Criteria` in `briefs/<id>.md` gets ✓ or ✗ with
+   its evidence (a line, a frame time, a lint number). Fix any ✗ or bring it to the owner.
+5. `bun run deliver <id> [--to <dir>]`: writes the `.srt`, reports anything missing,
    copies the set.
-5. Tell the user: the files and what each is for; upload from desktop web, pin the
+6. Tell the user: the criteria table, the files and what each is for; upload from desktop web, pin the
    comment at once, decide visibility once; record the link in the brief's "Posted".
 
 ## Verify
 
+- [ ] every criterion ✓ (or the owner accepted the ✗)
 - [ ] encode passed; thumbtest readable; no spoiler
 - [ ] every required attribution present; `SOUL.md` checklist walked; nothing uploaded
