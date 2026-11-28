@@ -891,5 +891,85 @@
         "scenes": []
       }
     ]
+  },
+  {
+    "id": "f-0801",
+    "claim": "A CDN is a group of servers spread over many locations that store duplicate copies of data, so requests are served by the servers closest to the user",
+    "value": "copies near users",
+    "status": "verified",
+    "sources": [
+      "s-0801"
+    ],
+    "checkedAt": "2026-11-28",
+    "usedIn": [
+      {
+        "video": "what-is-a-cdn",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-0802",
+    "claim": "CDNs make for fast service that is less affected by high traffic",
+    "value": "fast under traffic",
+    "status": "verified",
+    "sources": [
+      "s-0801"
+    ],
+    "checkedAt": "2026-11-28",
+    "usedIn": [
+      {
+        "video": "what-is-a-cdn",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-0803",
+    "claim": "Serving files over a CDN lowers the request burden on an organization's own servers",
+    "value": "less load on origin",
+    "status": "verified",
+    "sources": [
+      "s-0801"
+    ],
+    "checkedAt": "2026-11-28",
+    "usedIn": [
+      {
+        "video": "what-is-a-cdn",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-0804",
+    "claim": "Geographical distance affects latency proportionally; CDN servers may be nearer to users than the organization's own servers",
+    "value": "distance → delay",
+    "status": "verified",
+    "sources": [
+      "s-0801"
+    ],
+    "checkedAt": "2026-11-28",
+    "usedIn": [
+      {
+        "video": "what-is-a-cdn",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-0805",
+    "claim": "Latency is the network time it takes for a requested resource to reach its destination; high latency means a long delay",
+    "value": "latency = delay",
+    "status": "verified",
+    "sources": [
+      "s-0803"
+    ],
+    "checkedAt": "2026-11-28",
+    "usedIn": [
+      {
+        "video": "what-is-a-cdn",
+        "scenes": []
+      }
+    ]
   }
 ]

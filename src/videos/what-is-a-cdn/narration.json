@@ -1,0 +1,91 @@
+{
+  "id": "what-is-a-cdn",
+  "flow": "H",
+  "visual": [
+    "illustrated-scene"
+  ],
+  "language": "en",
+  "voice": {
+    "engine": "edge",
+    "voice": "en-US-BrianNeural",
+    "tempo": 1.15
+  },
+  "pause": {
+    "line": 0.5,
+    "scene": 0.9
+  },
+  "outroHold": 2.5,
+  "pronounce": {
+    "CDN": "C D N"
+  },
+  "spelling": {},
+  "scenes": [
+    {
+      "id": "hook",
+      "lines": [
+        {
+          "text": "A website's server can sit on another continent, yet the page still opens fast for you, and the reason is a CDN.",
+          "fact": "f-0804"
+        }
+      ]
+    },
+    {
+      "id": "problem",
+      "lines": [
+        {
+          "text": "Every request travels to the server and back, and the farther away that server is, the longer the trip takes.",
+          "fact": "f-0804"
+        }
+      ]
+    },
+    {
+      "id": "layer1",
+      "lines": [
+        {
+          "text": "A CDN, a content delivery network, is a group of servers spread across many places, each holding copies of the same files.",
+          "fact": "f-0801"
+        }
+      ]
+    },
+    {
+      "id": "layer2",
+      "lines": [
+        {
+          "text": "When you open the page, the copy closest to you answers, so your data makes a short trip instead of a long one.",
+          "fact": "f-0801"
+        }
+      ]
+    },
+    {
+      "id": "hardest",
+      "lines": [
+        {
+          "text": "Here is the bonus, when a huge crowd shows up at once, all those copies share the traffic.",
+          "fact": "f-0802"
+        },
+        {
+          "text": "So the company's own server gets far fewer requests and is not buried by the rush.",
+          "fact": "f-0803"
+        }
+      ]
+    },
+    {
+      "id": "payoff",
+      "lines": [
+        {
+          "text": "So a CDN puts the files close to you, which makes pages faster and traffic spikes easier to survive.",
+          "fact": "f-0802"
+        }
+      ]
+    },
+    {
+      "id": "share",
+      "lines": [
+        {
+          "text": "Tell me in the comments which website still feels slow for you.",
+          "claim": false
+        }
+      ]
+    }
+  ]
+}

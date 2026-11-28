@@ -1,0 +1,1035 @@
+{
+  "hash": "ab2b26c368770ecd",
+  "engine": "edge:en-US-BrianNeural",
+  "duration": 43.952,
+  "audio": "audio/what-is-a-cdn/voice.mp3",
+  "words": [
+    {
+      "text": "A",
+      "start": 0,
+      "end": 0.114,
+      "line": 0
+    },
+    {
+      "text": "website's",
+      "start": 0.124,
+      "end": 0.541,
+      "line": 0
+    },
+    {
+      "text": "server",
+      "start": 0.577,
+      "end": 0.881,
+      "line": 0
+    },
+    {
+      "text": "can",
+      "start": 0.907,
+      "end": 1.097,
+      "line": 0
+    },
+    {
+      "text": "sit",
+      "start": 1.113,
+      "end": 1.303,
+      "line": 0
+    },
+    {
+      "text": "on",
+      "start": 1.32,
+      "end": 1.471,
+      "line": 0
+    },
+    {
+      "text": "another",
+      "start": 1.484,
+      "end": 1.826,
+      "line": 0
+    },
+    {
+      "text": "continent",
+      "start": 1.856,
+      "end": 2.349,
+      "line": 0,
+      "brk": "clause"
+    },
+    {
+      "text": "yet",
+      "start": 2.392,
+      "end": 2.581,
+      "line": 0
+    },
+    {
+      "text": "the",
+      "start": 2.598,
+      "end": 2.787,
+      "line": 0
+    },
+    {
+      "text": "page",
+      "start": 2.804,
+      "end": 3.032,
+      "line": 0
+    },
+    {
+      "text": "still",
+      "start": 3.051,
+      "end": 3.317,
+      "line": 0
+    },
+    {
+      "text": "opens",
+      "start": 3.34,
+      "end": 3.606,
+      "line": 0
+    },
+    {
+      "text": "fast",
+      "start": 3.629,
+      "end": 3.856,
+      "line": 0
+    },
+    {
+      "text": "for",
+      "start": 3.876,
+      "end": 4.066,
+      "line": 0
+    },
+    {
+      "text": "you",
+      "start": 4.082,
+      "end": 4.348,
+      "line": 0,
+      "brk": "clause"
+    },
+    {
+      "text": "and",
+      "start": 4.371,
+      "end": 4.561,
+      "line": 0
+    },
+    {
+      "text": "the",
+      "start": 4.577,
+      "end": 4.767,
+      "line": 0
+    },
+    {
+      "text": "reason",
+      "start": 4.783,
+      "end": 5.087,
+      "line": 0
+    },
+    {
+      "text": "is",
+      "start": 5.113,
+      "end": 5.265,
+      "line": 0
+    },
+    {
+      "text": "a",
+      "start": 5.278,
+      "end": 5.392,
+      "line": 0
+    },
+    {
+      "text": "CDN",
+      "start": 5.402,
+      "end": 5.743,
+      "line": 0,
+      "brk": "sentence"
+    },
+    {
+      "text": "Every",
+      "start": 6.673,
+      "end": 6.879,
+      "line": 1
+    },
+    {
+      "text": "request",
+      "start": 6.89,
+      "end": 7.26,
+      "line": 1
+    },
+    {
+      "text": "travels",
+      "start": 7.271,
+      "end": 7.64,
+      "line": 1
+    },
+    {
+      "text": "to",
+      "start": 7.651,
+      "end": 7.749,
+      "line": 1
+    },
+    {
+      "text": "the",
+      "start": 7.76,
+      "end": 7.836,
+      "line": 1
+    },
+    {
+      "text": "server",
+      "start": 7.847,
+      "end": 8.282,
+      "line": 1
+    },
+    {
+      "text": "and",
+      "start": 8.292,
+      "end": 8.379,
+      "line": 1
+    },
+    {
+      "text": "back",
+      "start": 8.39,
+      "end": 8.727,
+      "line": 1,
+      "brk": "clause"
+    },
+    {
+      "text": "and",
+      "start": 8.803,
+      "end": 8.868,
+      "line": 1
+    },
+    {
+      "text": "the",
+      "start": 8.879,
+      "end": 8.945,
+      "line": 1
+    },
+    {
+      "text": "farther",
+      "start": 8.955,
+      "end": 9.303,
+      "line": 1
+    },
+    {
+      "text": "away",
+      "start": 9.314,
+      "end": 9.532,
+      "line": 1
+    },
+    {
+      "text": "that",
+      "start": 9.542,
+      "end": 9.684,
+      "line": 1
+    },
+    {
+      "text": "server",
+      "start": 9.695,
+      "end": 10.053,
+      "line": 1
+    },
+    {
+      "text": "is",
+      "start": 10.064,
+      "end": 10.314,
+      "line": 1,
+      "brk": "clause"
+    },
+    {
+      "text": "the",
+      "start": 10.347,
+      "end": 10.445,
+      "line": 1
+    },
+    {
+      "text": "longer",
+      "start": 10.455,
+      "end": 10.771,
+      "line": 1
+    },
+    {
+      "text": "the",
+      "start": 10.782,
+      "end": 10.858,
+      "line": 1
+    },
+    {
+      "text": "trip",
+      "start": 10.868,
+      "end": 11.108,
+      "line": 1
+    },
+    {
+      "text": "takes",
+      "start": 11.118,
+      "end": 11.477,
+      "line": 1,
+      "brk": "sentence"
+    },
+    {
+      "text": "A",
+      "start": 12.466,
+      "end": 12.583,
+      "line": 2
+    },
+    {
+      "text": "CDN",
+      "start": 12.593,
+      "end": 12.867,
+      "line": 2,
+      "brk": "clause"
+    },
+    {
+      "text": "a",
+      "start": 12.891,
+      "end": 13.009,
+      "line": 2
+    },
+    {
+      "text": "content",
+      "start": 13.019,
+      "end": 13.371,
+      "line": 2
+    },
+    {
+      "text": "delivery",
+      "start": 13.402,
+      "end": 13.793,
+      "line": 2
+    },
+    {
+      "text": "network",
+      "start": 13.827,
+      "end": 14.257,
+      "line": 2,
+      "brk": "clause"
+    },
+    {
+      "text": "is",
+      "start": 14.295,
+      "end": 14.451,
+      "line": 2
+    },
+    {
+      "text": "a",
+      "start": 14.465,
+      "end": 14.582,
+      "line": 2
+    },
+    {
+      "text": "group",
+      "start": 14.593,
+      "end": 14.867,
+      "line": 2
+    },
+    {
+      "text": "of",
+      "start": 14.89,
+      "end": 15.047,
+      "line": 2
+    },
+    {
+      "text": "servers",
+      "start": 15.061,
+      "end": 15.413,
+      "line": 2
+    },
+    {
+      "text": "spread",
+      "start": 15.443,
+      "end": 15.756,
+      "line": 2
+    },
+    {
+      "text": "across",
+      "start": 15.784,
+      "end": 16.097,
+      "line": 2
+    },
+    {
+      "text": "many",
+      "start": 16.124,
+      "end": 16.359,
+      "line": 2
+    },
+    {
+      "text": "places",
+      "start": 16.379,
+      "end": 16.77,
+      "line": 2,
+      "brk": "clause"
+    },
+    {
+      "text": "each",
+      "start": 16.805,
+      "end": 17.039,
+      "line": 2
+    },
+    {
+      "text": "holding",
+      "start": 17.06,
+      "end": 17.412,
+      "line": 2
+    },
+    {
+      "text": "copies",
+      "start": 17.443,
+      "end": 17.756,
+      "line": 2
+    },
+    {
+      "text": "of",
+      "start": 17.783,
+      "end": 17.939,
+      "line": 2
+    },
+    {
+      "text": "the",
+      "start": 17.953,
+      "end": 18.149,
+      "line": 2
+    },
+    {
+      "text": "same",
+      "start": 18.166,
+      "end": 18.4,
+      "line": 2
+    },
+    {
+      "text": "files",
+      "start": 18.421,
+      "end": 18.851,
+      "line": 2,
+      "brk": "sentence"
+    },
+    {
+      "text": "When",
+      "start": 19.789,
+      "end": 19.876,
+      "line": 3
+    },
+    {
+      "text": "you",
+      "start": 19.887,
+      "end": 20.006,
+      "line": 3
+    },
+    {
+      "text": "open",
+      "start": 20.017,
+      "end": 20.191,
+      "line": 3
+    },
+    {
+      "text": "the",
+      "start": 20.202,
+      "end": 20.267,
+      "line": 3
+    },
+    {
+      "text": "page",
+      "start": 20.278,
+      "end": 20.669,
+      "line": 3,
+      "brk": "clause"
+    },
+    {
+      "text": "the",
+      "start": 20.702,
+      "end": 20.8,
+      "line": 3
+    },
+    {
+      "text": "copy",
+      "start": 20.811,
+      "end": 21.115,
+      "line": 3
+    },
+    {
+      "text": "closest",
+      "start": 21.126,
+      "end": 21.571,
+      "line": 3
+    },
+    {
+      "text": "to",
+      "start": 21.582,
+      "end": 21.658,
+      "line": 3
+    },
+    {
+      "text": "you",
+      "start": 21.669,
+      "end": 21.789,
+      "line": 3
+    },
+    {
+      "text": "answers",
+      "start": 21.8,
+      "end": 22.191,
+      "line": 3,
+      "brk": "clause"
+    },
+    {
+      "text": "so",
+      "start": 22.234,
+      "end": 22.387,
+      "line": 3
+    },
+    {
+      "text": "your",
+      "start": 22.398,
+      "end": 22.517,
+      "line": 3
+    },
+    {
+      "text": "data",
+      "start": 22.528,
+      "end": 22.789,
+      "line": 3
+    },
+    {
+      "text": "makes",
+      "start": 22.8,
+      "end": 22.984,
+      "line": 3
+    },
+    {
+      "text": "a",
+      "start": 22.995,
+      "end": 23.039,
+      "line": 3
+    },
+    {
+      "text": "short",
+      "start": 23.05,
+      "end": 23.354,
+      "line": 3
+    },
+    {
+      "text": "trip",
+      "start": 23.365,
+      "end": 23.615,
+      "line": 3
+    },
+    {
+      "text": "instead",
+      "start": 23.626,
+      "end": 23.963,
+      "line": 3
+    },
+    {
+      "text": "of",
+      "start": 23.974,
+      "end": 24.028,
+      "line": 3
+    },
+    {
+      "text": "a",
+      "start": 24.039,
+      "end": 24.071,
+      "line": 3
+    },
+    {
+      "text": "long",
+      "start": 24.082,
+      "end": 24.332,
+      "line": 3
+    },
+    {
+      "text": "one",
+      "start": 24.343,
+      "end": 24.582,
+      "line": 3,
+      "brk": "sentence"
+    },
+    {
+      "text": "Here",
+      "start": 25.586,
+      "end": 25.676,
+      "line": 4
+    },
+    {
+      "text": "is",
+      "start": 25.686,
+      "end": 25.773,
+      "line": 4
+    },
+    {
+      "text": "the",
+      "start": 25.784,
+      "end": 25.86,
+      "line": 4
+    },
+    {
+      "text": "bonus",
+      "start": 25.871,
+      "end": 26.273,
+      "line": 4,
+      "brk": "clause"
+    },
+    {
+      "text": "when",
+      "start": 26.295,
+      "end": 26.415,
+      "line": 4
+    },
+    {
+      "text": "a",
+      "start": 26.426,
+      "end": 26.458,
+      "line": 4
+    },
+    {
+      "text": "huge",
+      "start": 26.469,
+      "end": 26.839,
+      "line": 4
+    },
+    {
+      "text": "crowd",
+      "start": 26.85,
+      "end": 27.121,
+      "line": 4
+    },
+    {
+      "text": "shows",
+      "start": 27.132,
+      "end": 27.426,
+      "line": 4
+    },
+    {
+      "text": "up",
+      "start": 27.436,
+      "end": 27.534,
+      "line": 4
+    },
+    {
+      "text": "at",
+      "start": 27.545,
+      "end": 27.61,
+      "line": 4
+    },
+    {
+      "text": "once",
+      "start": 27.621,
+      "end": 27.947,
+      "line": 4,
+      "brk": "clause"
+    },
+    {
+      "text": "all",
+      "start": 28.013,
+      "end": 28.176,
+      "line": 4
+    },
+    {
+      "text": "those",
+      "start": 28.186,
+      "end": 28.36,
+      "line": 4
+    },
+    {
+      "text": "copies",
+      "start": 28.371,
+      "end": 28.752,
+      "line": 4
+    },
+    {
+      "text": "share",
+      "start": 28.763,
+      "end": 28.98,
+      "line": 4
+    },
+    {
+      "text": "the",
+      "start": 28.991,
+      "end": 29.056,
+      "line": 4
+    },
+    {
+      "text": "traffic",
+      "start": 29.067,
+      "end": 29.502,
+      "line": 4,
+      "brk": "sentence"
+    },
+    {
+      "text": "So",
+      "start": 30.107,
+      "end": 30.239,
+      "line": 5
+    },
+    {
+      "text": "the",
+      "start": 30.25,
+      "end": 30.326,
+      "line": 5
+    },
+    {
+      "text": "company's",
+      "start": 30.337,
+      "end": 30.75,
+      "line": 5
+    },
+    {
+      "text": "own",
+      "start": 30.761,
+      "end": 30.924,
+      "line": 5
+    },
+    {
+      "text": "server",
+      "start": 30.935,
+      "end": 31.25,
+      "line": 5
+    },
+    {
+      "text": "gets",
+      "start": 31.261,
+      "end": 31.489,
+      "line": 5
+    },
+    {
+      "text": "far",
+      "start": 31.5,
+      "end": 31.761,
+      "line": 5
+    },
+    {
+      "text": "fewer",
+      "start": 31.772,
+      "end": 32.044,
+      "line": 5
+    },
+    {
+      "text": "requests",
+      "start": 32.054,
+      "end": 32.565,
+      "line": 5
+    },
+    {
+      "text": "and",
+      "start": 32.576,
+      "end": 32.728,
+      "line": 5
+    },
+    {
+      "text": "is",
+      "start": 32.739,
+      "end": 32.837,
+      "line": 5
+    },
+    {
+      "text": "not",
+      "start": 32.848,
+      "end": 33.065,
+      "line": 5
+    },
+    {
+      "text": "buried",
+      "start": 33.076,
+      "end": 33.37,
+      "line": 5
+    },
+    {
+      "text": "by",
+      "start": 33.38,
+      "end": 33.478,
+      "line": 5
+    },
+    {
+      "text": "the",
+      "start": 33.489,
+      "end": 33.565,
+      "line": 5
+    },
+    {
+      "text": "rush",
+      "start": 33.576,
+      "end": 33.891,
+      "line": 5,
+      "brk": "sentence"
+    },
+    {
+      "text": "So",
+      "start": 34.875,
+      "end": 35.039,
+      "line": 6
+    },
+    {
+      "text": "a",
+      "start": 35.053,
+      "end": 35.176,
+      "line": 6
+    },
+    {
+      "text": "CDN",
+      "start": 35.187,
+      "end": 35.392,
+      "line": 6
+    },
+    {
+      "text": "puts",
+      "start": 35.41,
+      "end": 35.656,
+      "line": 6
+    },
+    {
+      "text": "the",
+      "start": 35.677,
+      "end": 35.882,
+      "line": 6
+    },
+    {
+      "text": "files",
+      "start": 35.9,
+      "end": 36.187,
+      "line": 6
+    },
+    {
+      "text": "close",
+      "start": 36.212,
+      "end": 36.5,
+      "line": 6
+    },
+    {
+      "text": "to",
+      "start": 36.524,
+      "end": 36.689,
+      "line": 6
+    },
+    {
+      "text": "you",
+      "start": 36.703,
+      "end": 36.99,
+      "line": 6,
+      "brk": "clause"
+    },
+    {
+      "text": "which",
+      "start": 37.015,
+      "end": 37.302,
+      "line": 6
+    },
+    {
+      "text": "makes",
+      "start": 37.327,
+      "end": 37.614,
+      "line": 6
+    },
+    {
+      "text": "pages",
+      "start": 37.639,
+      "end": 37.926,
+      "line": 6
+    },
+    {
+      "text": "faster",
+      "start": 37.951,
+      "end": 38.279,
+      "line": 6
+    },
+    {
+      "text": "and",
+      "start": 38.308,
+      "end": 38.513,
+      "line": 6
+    },
+    {
+      "text": "traffic",
+      "start": 38.531,
+      "end": 38.9,
+      "line": 6
+    },
+    {
+      "text": "spikes",
+      "start": 38.932,
+      "end": 39.26,
+      "line": 6
+    },
+    {
+      "text": "easier",
+      "start": 39.289,
+      "end": 39.617,
+      "line": 6
+    },
+    {
+      "text": "to",
+      "start": 39.646,
+      "end": 39.81,
+      "line": 6
+    },
+    {
+      "text": "survive",
+      "start": 39.824,
+      "end": 40.357,
+      "line": 6,
+      "brk": "sentence"
+    },
+    {
+      "text": "Tell",
+      "start": 41.303,
+      "end": 41.434,
+      "line": 7
+    },
+    {
+      "text": "me",
+      "start": 41.445,
+      "end": 41.521,
+      "line": 7
+    },
+    {
+      "text": "in",
+      "start": 41.532,
+      "end": 41.608,
+      "line": 7
+    },
+    {
+      "text": "the",
+      "start": 41.619,
+      "end": 41.684,
+      "line": 7
+    },
+    {
+      "text": "comments",
+      "start": 41.695,
+      "end": 42.053,
+      "line": 7
+    },
+    {
+      "text": "which",
+      "start": 42.064,
+      "end": 42.217,
+      "line": 7
+    },
+    {
+      "text": "website",
+      "start": 42.227,
+      "end": 42.662,
+      "line": 7
+    },
+    {
+      "text": "still",
+      "start": 42.738,
+      "end": 42.999,
+      "line": 7
+    },
+    {
+      "text": "feels",
+      "start": 43.01,
+      "end": 43.303,
+      "line": 7
+    },
+    {
+      "text": "slow",
+      "start": 43.314,
+      "end": 43.51,
+      "line": 7
+    },
+    {
+      "text": "for",
+      "start": 43.521,
+      "end": 43.673,
+      "line": 7
+    },
+    {
+      "text": "you",
+      "start": 43.684,
+      "end": 43.847,
+      "line": 7,
+      "brk": "sentence"
+    }
+  ],
+  "lines": [
+    {
+      "scene": "hook",
+      "index": 0,
+      "text": "A website's server can sit on another continent, yet the page still opens fast for you, and the reason is a CDN.",
+      "start": 0,
+      "end": 5.773
+    },
+    {
+      "scene": "problem",
+      "index": 0,
+      "text": "Every request travels to the server and back, and the farther away that server is, the longer the trip takes.",
+      "start": 6.673,
+      "end": 11.566
+    },
+    {
+      "scene": "layer1",
+      "index": 0,
+      "text": "A CDN, a content delivery network, is a group of servers spread across many places, each holding copies of the same files.",
+      "start": 12.466,
+      "end": 18.889
+    },
+    {
+      "scene": "layer2",
+      "index": 0,
+      "text": "When you open the page, the copy closest to you answers, so your data makes a short trip instead of a long one.",
+      "start": 19.789,
+      "end": 24.686
+    },
+    {
+      "scene": "hardest",
+      "index": 0,
+      "text": "Here is the bonus, when a huge crowd shows up at once, all those copies share the traffic.",
+      "start": 25.586,
+      "end": 29.607
+    },
+    {
+      "scene": "hardest",
+      "index": 1,
+      "text": "So the company's own server gets far fewer requests and is not buried by the rush.",
+      "start": 30.107,
+      "end": 33.975
+    },
+    {
+      "scene": "payoff",
+      "index": 0,
+      "text": "So a CDN puts the files close to you, which makes pages faster and traffic spikes easier to survive.",
+      "start": 34.875,
+      "end": 40.403
+    },
+    {
+      "scene": "share",
+      "index": 0,
+      "text": "Tell me in the comments which website still feels slow for you.",
+      "start": 41.303,
+      "end": 43.952
+    }
+  ],
+  "scenes": [
+    {
+      "id": "hook",
+      "start": 0,
+      "end": 5.773
+    },
+    {
+      "id": "problem",
+      "start": 6.673,
+      "end": 11.566
+    },
+    {
+      "id": "layer1",
+      "start": 12.466,
+      "end": 18.889
+    },
+    {
+      "id": "layer2",
+      "start": 19.789,
+      "end": 24.686
+    },
+    {
+      "id": "hardest",
+      "start": 25.586,
+      "end": 33.975
+    },
+    {
+      "id": "payoff",
+      "start": 34.875,
+      "end": 40.403
+    },
+    {
+      "id": "share",
+      "start": 41.303,
+      "end": 43.952
+    }
+  ]
+}

@@ -301,5 +301,31 @@
     "publisher": "MDN Web Docs (Mozilla)",
     "tier": 1,
     "accessed": "2026-11-28"
+  },
+  {
+    "id": "s-0801",
+    "title": "CDN (MDN Glossary)",
+    "url": "https://developer.mozilla.org/en-US/docs/Glossary/CDN",
+    "publisher": "MDN Web Docs (Mozilla)",
+    "tier": 1,
+    "accessed": "2026-11-28"
+  },
+  {
+    "id": "s-0802",
+    "title": "Natural Earth 1:110m land (ne_110m_land.geojson)",
+    "url": "https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_110m_land.geojson",
+    "publisher": "Natural Earth",
+    "kind": "image",
+    "licence": "public domain",
+    "attribution": "Made with Natural Earth.",
+    "accessed": "2026-11-28"
+  },
+  {
+    "id": "s-0803",
+    "title": "Latency (MDN Glossary)",
+    "url": "https://developer.mozilla.org/en-US/docs/Glossary/Latency",
+    "publisher": "MDN Web Docs (Mozilla)",
+    "tier": 1,
+    "accessed": "2026-11-28"
   }
 ]
