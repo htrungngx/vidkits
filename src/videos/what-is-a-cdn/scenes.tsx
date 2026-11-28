@@ -1,4 +1,4 @@
-import {MessageCircle, ShieldCheck, Snail, Zap} from "lucide-react";
+import {FileCode, MessageCircle, Palette as PaletteIcon, ShieldCheck, Snail, Zap} from "lucide-react";
 import React from "react";
 import {AbsoluteFill, interpolate} from "remotion";
 import {PANEL_LEFT, PANEL_MAX_W, STAGE_TOP} from "../../shared/frame/SafeZones";
@@ -141,6 +141,7 @@ const Problem: SceneComponent = ({words, palette}) => (
     <Dot p={ORIGIN} color={palette.text} palette={palette} />
     <Dot p={YOU} color={palette.accent} palette={palette} r={14} />
     <TripBar label="the trip" frac={1} at={f(words, "farther")} y={STAGE_TOP + 40} color={palette.text} palette={palette} />
+    <Head text="Latency" palette={palette} at={f(words, "latency")} top={STAGE_TOP + 170} />
   </AbsoluteFill>
 );
 
@@ -160,6 +161,9 @@ const Layer1: SceneComponent = ({words, palette}) => {
         </React.Fragment>
       ))}
       <div style={{position: "absolute", left: ORIGIN.x + 18, top: ORIGIN.y - 40, width: 24, height: 32, background: palette.text, opacity: ramp(frame, fCopies, 8)}} />
+      {/* what the copies hold (f-0806): static files */}
+      <ThemedIcon icon={PaletteIcon} palette={palette} x={PANEL_LEFT + 60} y={STAGE_TOP + 200} size={110} tone="warn" label="styles" at={f(words, "stylesheets")} />
+      <ThemedIcon icon={FileCode} palette={palette} x={PANEL_LEFT + 230} y={STAGE_TOP + 200} size={110} tone="warn" label="scripts" at={f(words, "JavaScript")} />
     </AbsoluteFill>
   );
 };

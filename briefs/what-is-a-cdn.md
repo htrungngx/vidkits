@@ -47,7 +47,7 @@ icons: Lucide (ISC).
 
 ## Voice
 
-Edge, en-US-BrianNeural, tempo 1.15; `pronounce` CDN. Length 46.5 s at 60 fps.
+Edge, en-US-BrianNeural, tempo 1.15; `pronounce` CDN. Length 54.5 s at 60 fps (latency and static-files lines added, f-0805, f-0806).
 
 ## Posted
 

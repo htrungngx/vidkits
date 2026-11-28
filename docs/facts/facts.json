@@ -971,5 +971,23 @@
         "scenes": []
       }
     ]
+  },
+  {
+    "id": "f-0806",
+    "claim": "CDNs are used widely to deliver static files such as stylesheets and JavaScript",
+    "value": "static assets",
+    "status": "verified",
+    "sources": [
+      "s-0801"
+    ],
+    "checkedAt": "2026-11-28",
+    "usedIn": [
+      {
+        "video": "what-is-a-cdn",
+        "scenes": [
+          "layer1"
+        ]
+      }
+    ]
   }
 ]

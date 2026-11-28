@@ -29,8 +29,21 @@
    "status": "built"
   },
   {
-   "id": "s03",
+   "id": "s09",
    "line": 2,
+   "lineText": "That delay has a name, latency, and distance makes it grow.",
+   "anchor": null,
+   "size": "MS",
+   "camera": "static",
+   "onScreen": "Latency headline / styles + scripts tiles",
+   "text": null,
+   "transition": "cut",
+   "sfx": null,
+   "status": "built"
+  },
+  {
+   "id": "s03",
+   "line": 3,
    "lineText": "A CDN, a content delivery network, is a group of servers spread across many places, each holding copies of the same files.",
    "anchor": null,
    "size": "WS",
@@ -43,8 +56,21 @@
    "status": "built"
   },
   {
+   "id": "s10",
+   "line": 4,
+   "lineText": "Those copies are usually the files that rarely change, like stylesheets and JavaScript.",
+   "anchor": null,
+   "size": "MS",
+   "camera": "static",
+   "onScreen": "Latency headline / styles + scripts tiles",
+   "text": null,
+   "transition": "cut",
+   "sfx": null,
+   "status": "built"
+  },
+  {
    "id": "s04",
-   "line": 3,
+   "line": 5,
    "lineText": "When you open the page, the copy closest to you answers, so your data makes a short trip instead of a long one.",
    "anchor": null,
    "size": "WS",
@@ -58,7 +84,7 @@
   },
   {
    "id": "s05",
-   "line": 4,
+   "line": 6,
    "lineText": "Here is the bonus, when a huge crowd shows up at once, all those copies share the traffic.",
    "anchor": null,
    "size": "WS",
@@ -72,7 +98,7 @@
   },
   {
    "id": "s06",
-   "line": 5,
+   "line": 7,
    "lineText": "So the company's own server gets far fewer requests and is not buried by the rush.",
    "anchor": null,
    "size": "MS",
@@ -86,7 +112,7 @@
   },
   {
    "id": "s07",
-   "line": 6,
+   "line": 8,
    "lineText": "So a CDN puts the files close to you, which makes pages faster and traffic spikes easier to survive.",
    "anchor": null,
    "size": "WS",
@@ -100,7 +126,7 @@
   },
   {
    "id": "s08",
-   "line": 7,
+   "line": 9,
    "lineText": "Tell me in the comments which website still feels slow for you.",
    "anchor": null,
    "size": "MS",

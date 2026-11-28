@@ -35,6 +35,10 @@
         {
           "text": "Every request travels to the server and back, and the farther away that server is, the longer the trip takes.",
           "fact": "f-0804"
+        },
+        {
+          "text": "That delay has a name, latency, and distance makes it grow.",
+          "fact": "f-0805"
         }
       ]
     },
@@ -44,6 +48,10 @@
         {
           "text": "A CDN, a content delivery network, is a group of servers spread across many places, each holding copies of the same files.",
           "fact": "f-0801"
+        },
+        {
+          "text": "Those copies are usually the files that rarely change, like stylesheets and JavaScript.",
+          "fact": "f-0806"
         }
       ]
     },
