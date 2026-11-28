@@ -1,5 +1,6 @@
 import React from "react";
-import {AbsoluteFill, interpolate, useCurrentFrame} from "remotion";
+import {AbsoluteFill, interpolate} from "remotion";
+import {useCurrentFrame} from "../motion/clock";
 import {clamp, easeOut} from "../motion/anim";
 import {FONT, type Palette} from "../theme";
 import {PANEL_LEFT, PANEL_MAX_W, STAGE_TOP} from "./SafeZones";
@@ -24,6 +25,25 @@ export const OutroCard: React.FC<{outro: Outro; palette: Palette}> = ({outro, pa
   const k = interpolate(frame, [2, 14], [0, 1], {...clamp, easing: easeOut});
   const k2 = interpolate(frame, [12, 24], [0, 1], {...clamp, easing: easeOut});
   const bob = Math.sin(frame / 5) * 8;
+  if (palette.flat) {
+    // flat: type does the work. A solid ground, "Follow" set large, the next topic as the payoff of the end.
+    return (
+      <AbsoluteFill>
+        <AbsoluteFill style={{background: palette.bg, opacity: interpolate(frame, [0, 6], [0, 1], clamp)}} />
+        <div style={{position: "absolute", left: PANEL_LEFT, width: PANEL_MAX_W, top: STAGE_TOP + 160, fontFamily: FONT.display, color: palette.text, opacity: k, transform: `translateY(${(1 - k) * 24}px)`}}>
+          <div style={{fontSize: 150, fontWeight: 800, letterSpacing: -4, lineHeight: 1}}>Follow</div>
+          <div style={{marginTop: 18, fontSize: 48, fontWeight: 500, color: palette.muted}}>{outro.cta ?? "for more tech in 60 seconds"}</div>
+          {outro.next ? (
+            <div style={{marginTop: 120, opacity: k2, transform: `translateY(${(1 - k2) * 24}px)`}}>
+              <div style={{height: 6, width: 120 * k2, background: palette.accent, marginBottom: 28}} />
+              <div style={{fontSize: 44, fontWeight: 500, color: palette.muted}}>Next</div>
+              <div style={{fontSize: 96, fontWeight: 800, letterSpacing: -2, lineHeight: 1.02, color: palette.text}}>{outro.next}</div>
+            </div>
+          ) : null}
+        </div>
+      </AbsoluteFill>
+    );
+  }
   return (
     <AbsoluteFill>
       <AbsoluteFill style={{background: palette.bg, opacity: dim}} />

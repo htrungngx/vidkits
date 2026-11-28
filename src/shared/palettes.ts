@@ -60,5 +60,20 @@ export const PALETTES: Record<string, Palette> = {
   },
 };
 
+/**
+ * Flat palettes (2026-11-28): a solid poster ground per video, confident ink, one
+ * accent with a job. Checked against Hallmark's "spent" list: no near-black with a
+ * neon accent, no purple-to-blue, no cream with a serif, no pale ground with a timid
+ * accent. `surface` is the tile colour on the ground; `muted` is ink at rest.
+ */
+const FLAT: Record<string, Palette> = {
+  cobalt: {bg: "#1E3FD6", deep: "#1835B8", surface: "#2E4FE4", accent: "#FFD23F", accentSoft: "#FFFFFF", warn: "#FFD23F", bad: "#FF7A66", good: "#7CF0B1", text: "#FFFFFF", muted: "#B9C5FF", flat: true},
+  vermilion: {bg: "#E24A2E", deep: "#C83E25", surface: "#EE5A3E", accent: "#FFFFFF", accentSoft: "#FFE7DF", warn: "#FFF1A8", bad: "#1A0E0B", good: "#FFFFFF", text: "#1A0E0B", muted: "#6A2416", flat: true},
+  pine: {bg: "#0F4A3D", deep: "#0B3A30", surface: "#165A4A", accent: "#F5C543", accentSoft: "#E3F1EA", warn: "#F5C543", bad: "#FF8370", good: "#A9F0C8", text: "#F3F6EE", muted: "#9DC2B3", flat: true},
+  ochre: {bg: "#E5A72A", deep: "#CC9019", surface: "#F0B53A", accent: "#16110A", accentSoft: "#FFFFFF", warn: "#FFFFFF", bad: "#8C1C0F", good: "#0F4A3D", text: "#16110A", muted: "#634814", flat: true},
+  concrete: {bg: "#D6D9D2", deep: "#C4C8BF", surface: "#E6E8E2", accent: "#E24A2E", accentSoft: "#16181A", warn: "#1E3FD6", bad: "#E24A2E", good: "#0E7A55", text: "#16181A", muted: "#5C615B", flat: true},
+};
+Object.assign(PALETTES, FLAT);
+
 /** The palette a video names in video.json, or the default when it names none. */
 export const paletteFor = (name?: string): Palette => (name && PALETTES[name]) || DEFAULT_PALETTE;

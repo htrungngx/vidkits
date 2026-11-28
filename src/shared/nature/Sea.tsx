@@ -1,5 +1,6 @@
 import React from "react";
-import {AbsoluteFill, useCurrentFrame} from "remotion";
+import {AbsoluteFill} from "remotion";
+import {useCurrentFrame} from "../motion/clock";
 import {mixHex, rgba} from "../color";
 import {rnd} from "../random";
 import {H, W} from "../theme";

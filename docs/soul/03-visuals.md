@@ -99,7 +99,7 @@ hand-drawn cloud: three styles in one frame, none of them the video's.
 
 - **Every icon is a Lucide line icon** (`lucide-react`, ISC licence) drawn through
   `ThemedIcon` (`src/shared/icons/ThemedIcon.tsx`): one stroke weight, coloured by a
-  palette role, on a dark glass tile with a ring and glow in the same role. It
+  palette role, on a solid flat tile (flat palettes; legacy ones kept a glass tile). It
   rotates with the palette (§6), so it always matches the video.
 - **Show what the thing does, not its brand.** Software is an icon of its job
   (a branch for Git, a cloud with a repo for GitHub, a box for a container) plus its

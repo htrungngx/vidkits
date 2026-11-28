@@ -1,5 +1,6 @@
 // origin: template/src/aifl/DigitRoll.tsx (same-origin component as the template clips)
-import { interpolate, useCurrentFrame, Easing } from 'remotion';
+import { interpolate, Easing } from 'remotion';
+import { useCurrentFrame } from '../motion/clock';
 
 const DIGITS = '0123456789';
 

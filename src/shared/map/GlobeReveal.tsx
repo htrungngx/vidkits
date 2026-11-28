@@ -15,7 +15,8 @@
  * Deterministic: everything is a function of the frame.
  */
 import React from "react";
-import {AbsoluteFill, useCurrentFrame} from "remotion";
+import {AbsoluteFill} from "remotion";
+import {useCurrentFrame} from "../motion/clock";
 import {ease, lerp} from "../motion/anim";
 import {DEFAULT_PALETTE, H, W, type Palette} from "../theme";
 import {FIT, Globe, MAX_SCALE, mixView, placeAt, project, scaleForSpanKm, spaceBackground, zoomOf, type GlobeView, type GlobeLonLat} from "./globe";

@@ -1,5 +1,6 @@
 import React from "react";
-import {interpolate, useCurrentFrame} from "remotion";
+import {interpolate} from "remotion";
+import {useCurrentFrame} from "../motion/clock";
 import {clamp, easeOut} from "../motion/anim";
 import {FONT, type Palette} from "../theme";
 
@@ -22,15 +23,15 @@ export const Chip: React.FC<{
         position: "absolute",
         display: "inline-block",
         padding: "12px 24px",
-        borderRadius: 999,
-        background: `${palette.deep}E6`,
-        border: `2px solid ${color ?? palette.accent}`,
+        borderRadius: palette.flat ? 12 : 999,
+        background: palette.flat ? palette.surface : `${palette.deep}E6`,
+        border: palette.flat ? "none" : `2px solid ${color ?? palette.accent}`,
         color: color ?? palette.accent,
-        fontFamily: FONT.sans,
-        fontWeight: 800,
-        fontSize: 30,
-        letterSpacing: 2,
-        textTransform: "uppercase",
+        fontFamily: palette.flat ? FONT.display : FONT.sans,
+        fontWeight: palette.flat ? 700 : 800,
+        fontSize: palette.flat ? 34 : 30,
+        letterSpacing: palette.flat ? 0 : 2,
+        textTransform: palette.flat ? "none" : "uppercase",
         whiteSpace: "nowrap",
         opacity: k,
         transform: `translateY(${(1 - k) * 16}px)`,

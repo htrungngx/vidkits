@@ -1,5 +1,6 @@
 import React from "react";
-import {interpolate, useCurrentFrame} from "remotion";
+import {interpolate} from "remotion";
+import {useCurrentFrame} from "../motion/clock";
 import {useFormat} from "../format";
 import {FONT} from "../theme";
 import {Avatar} from "./Avatar";

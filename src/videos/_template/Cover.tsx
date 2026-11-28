@@ -24,13 +24,13 @@ export const Cover: React.FC<{safe: boolean}> = ({safe}) => (
           width: PANEL_MAX_W,
           top: COVER_BAND.top + 260,
           textAlign: "center",
-          fontFamily: FONT.sans,
+          fontFamily: p.flat ? FONT.display : FONT.sans,
           color: p.text,
         }}
       >
-        <div style={{fontSize: 44, fontWeight: 800, letterSpacing: 4, color: p.accentSoft}}>TOPIC KICKER</div>
-        <div style={{fontSize: 360, fontWeight: 900, lineHeight: 1, color: p.warn}}>00</div>
-        <div style={{fontSize: 96, fontWeight: 900}}>Not X</div>
+        <div style={{fontSize: 52, fontWeight: 500, color: p.muted}}>Topic kicker</div>
+        <div style={{fontSize: 340, fontWeight: 800, lineHeight: 1, letterSpacing: -10, color: p.text}}>00</div>
+        <div style={{fontSize: 96, fontWeight: 800, letterSpacing: -2, color: p.accent}}>Not X</div>
       </div>
     </AbsoluteFill>
   </SafeCheck>

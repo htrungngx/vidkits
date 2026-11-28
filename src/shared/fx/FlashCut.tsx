@@ -1,5 +1,6 @@
 // origin: template/src/aifl/FlashCut.tsx (same-origin component as the template clips)
-import { AbsoluteFill, interpolate, useCurrentFrame } from 'remotion';
+import { AbsoluteFill, interpolate } from 'remotion';
+import { useCurrentFrame } from '../motion/clock';
 
 /** Bright-field cut: a warm-white bloom that flashes over the hard cut. */
 export const FlashCut: React.FC<{ duration?: number }> = ({ duration = 10 }) => {

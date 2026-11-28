@@ -27,7 +27,7 @@
  * figure readable.
  */
 import React, {useId} from "react";
-import {useCurrentFrame} from "remotion";
+import {useCurrentFrame} from "../motion/clock";
 import {mixHex} from "../color";
 import type {Grade} from "../nature/skies";
 import {svgId} from "../random";

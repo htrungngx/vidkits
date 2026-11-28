@@ -12,7 +12,7 @@ once per session; open only the § of the step you are on.
 
 If `docs/soul/changelog.md` has no entries, offer `sk-improve` first-run setup first.
 
-## Engine (decided in the interview)
+## Engine
 
 | The video | Engine | Where |
 |---|---|---|
@@ -24,23 +24,22 @@ If `docs/soul/changelog.md` has no entries, offer `sk-improve` first-run setup f
 
 | # | Step | Skill | Evidence |
 |---|---|---|---|
-| 0 | Interview: angle, viewer, includes, engine → criteria | `sk-interview` | `## Criteria` in `briefs/<id>.md` |
 | 1 | Facts: every claim sourced | `sk-facts` | `bun run facts` 0 errors |
 | 2 | Idea, flow, visuals, licences, scaffold, brief | `sk-brief` | `briefs/<id>.md`, `src/videos/<id>/` |
 | 3 | Script, TTS, lint | `sk-narration` (+ `sk-style` pass) | `bun run lint <id>` 0 errors, length in target |
 | 4 | Storyboard, scenes, still review | `sk-scene` | `bun run check` clean, `bun run sheet <id>` opened |
 | 5 | Render, normalize, encode | `sk-render` | `encode` prints all `ok` |
-| 6 | Cover, caption, pinned comment, criteria check, `bun run deliver` | `sk-handoff` | every criterion ✓ |
+| 6 | Cover, caption, pinned comment, `bun run deliver` | `sk-handoff` | hand-off set complete |
 
 Recorded voice instead of TTS: `sk-narration` → `recorded-voice.md`.
 
 ## HyperFrames path
 
-Interview (0) and facts (1) as above, then `bun run hf new <id>` (portrait, next palette,
+Facts (1) as above, then `bun run hf new <id>` (portrait, next palette,
 `assets/vidkits-palette.css`) and follow the `hyperframes` skill for the build, with these
 vidkits rules on top: 45–55 s with the outro (FOLLOW + NEXT from `hf/<id>/vidkits.json`),
 colours only from `var(--vk-*)`, Lucide-style icons, no history, every claim in the ledger,
-captions on. Its storyline pick happens in the interview. Telemetry stays off: answer "no"
+captions on. Telemetry stays off: answer "no"
 to its usage note. Finish: `bun run hf check|render <id>`, a cover in
 `compositions/cover.html` → `bun run hf cover <id>`, then `normalize`, `encode` and
 `sk-handoff` exactly as for Remotion.

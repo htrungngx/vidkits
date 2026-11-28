@@ -10,12 +10,8 @@ computer, and you upload by hand.
 ## How a video gets made
 
 ```
-interview → facts → brief → script → voice → scenes → render → criteria check → upload-ready files
+topic → facts → brief → script → voice → scenes → render → upload-ready files
 ```
-
-First the agent interviews you (who it's for, the one takeaway, what to include or avoid,
-the hook) and writes your answers as acceptance criteria; the finished video is checked
-against each one before hand-off.
 
 Two engines, chosen per video:
 

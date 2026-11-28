@@ -1,4 +1,4 @@
-import {existsSync, mkdirSync} from "node:fs";
+import {existsSync, mkdirSync, readFileSync} from "node:fs";
 import {join} from "node:path";
 
 export const ROOT = join(import.meta.dir, "..", "..");
@@ -31,6 +31,15 @@ export const videoArg = (usage: string): string => {
     die(`no video "${id}": neither src/videos/${id}/ (Remotion) nor hf/${id}/index.html (HyperFrames) exists`);
   }
   return id!;
+};
+
+/** A video's frame rate, from `export const FPS = N` in its timing.ts (30 for videos made before 60 fps). */
+export const videoFps = (id: string): number => {
+  try {
+    return Number(/export const FPS = (\d+)/.exec(readFileSync(join(videoDir(id), "timing.ts"), "utf8"))?.[1] ?? 30);
+  } catch {
+    return 30;
+  }
 };
 
 export const flag = (name: string): string | true | undefined => {

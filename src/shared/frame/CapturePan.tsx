@@ -1,5 +1,6 @@
 import React from "react";
-import {AbsoluteFill, Img, staticFile, useCurrentFrame} from "remotion";
+import {AbsoluteFill, Img, staticFile} from "remotion";
+import {useCurrentFrame} from "../motion/clock";
 import {useFormat} from "../format";
 import {glide} from "../motion/anim";
 

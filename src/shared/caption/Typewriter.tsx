@@ -1,5 +1,6 @@
 import React from "react";
-import {interpolate, useCurrentFrame} from "remotion";
+import {interpolate} from "remotion";
+import {useCurrentFrame} from "../motion/clock";
 import {clamp, easeOut} from "../motion/anim";
 import {FONT, FPS, type Palette} from "../theme";
 import {PANEL_LEFT, PANEL_MAX_W, STAGE_TOP} from "../frame/SafeZones";

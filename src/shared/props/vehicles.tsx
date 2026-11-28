@@ -1,5 +1,5 @@
 import React from "react";
-import {useCurrentFrame} from "remotion";
+import {useCurrentFrame} from "../motion/clock";
 
 /** Things with wheels: a covered wagon and a field gun. */
 

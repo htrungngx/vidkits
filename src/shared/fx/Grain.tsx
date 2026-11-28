@@ -1,5 +1,6 @@
 import React, {useId} from "react";
-import {useCurrentFrame, useVideoConfig} from "remotion";
+import {useVideoConfig} from "remotion";
+import {useCurrentFrame} from "../motion/clock";
 import {svgId} from "../random";
 
 /**

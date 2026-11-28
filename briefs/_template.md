@@ -4,14 +4,6 @@
 > URLs live in `docs/facts/` and are cited here **by id only**. If this video remakes
 > an earlier topic, say so here and that it replaces nothing (§13).
 
-## Criteria
-
-From the interview (`sk-interview`); checked ✓/✗ at hand-off.
-
-| # | Criterion | How it is checked |
-| --- | --- | --- |
-| 1 | | |
-
 ## The idea in one sentence
 
 After watching, the viewer can say: "…"

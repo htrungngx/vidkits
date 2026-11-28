@@ -10,8 +10,7 @@ Announce: "Using sk-brief for <id>." Rules: `SOUL.md` first rules, §1–§2
 
 ## Steps (in order)
 
-1. **One sentence the viewer can repeat after watching:** the interview's angle
-   (`sk-interview`); keep its `## Criteria` section in the brief.
+1. **One sentence the viewer can repeat after watching.** None → topic not ready.
 2. **Facts:** every planned claim has a `verified` record (`sk-facts`).
 3. **Flow:** read `docs/flows/README.md`, then the candidates' "When to use" and
    "Traps". Weigh two shapes; record why the loser lost.

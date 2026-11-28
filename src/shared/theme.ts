@@ -5,6 +5,7 @@
  */
 export const W = 1080;
 export const H = 1920;
+/** Frame rate of videos made before 2026-11-28; new videos set FPS = 60 in their timing.ts. */
 export const FPS = 30;
 
 export type Palette = {
@@ -24,6 +25,8 @@ export type Palette = {
   good: string;
   text: string;
   muted: string;
+  /** The flat design (2026-11-28, after Hallmark): solid ground, no glow or gradients, display type in sentence case. Legacy palettes leave it unset. */
+  flat?: boolean;
 };
 
 export const DEFAULT_PALETTE: Palette = {
@@ -42,4 +45,7 @@ export const DEFAULT_PALETTE: Palette = {
 export const FONT = {
   sans: '"Inter", system-ui, -apple-system, "Segoe UI", sans-serif',
   mono: 'ui-monospace, "SF Mono", Menlo, Consolas, monospace',
+  /** Flat design: one display face for every text, and a mono for real data only (addresses, code). */
+  display: '"Rethink Sans", system-ui, sans-serif',
+  data: '"JetBrains Mono", ui-monospace, Menlo, monospace',
 } as const;

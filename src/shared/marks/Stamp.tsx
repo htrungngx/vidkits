@@ -1,5 +1,6 @@
 import React, {useId} from "react";
-import {Easing, interpolate, useCurrentFrame} from "remotion";
+import {Easing, interpolate} from "remotion";
+import {useCurrentFrame} from "../motion/clock";
 import {clamp} from "../motion/anim";
 import {svgId} from "../random";
 import {FONT} from "../theme";

@@ -20,6 +20,15 @@ The palette is the source channel's; pick your own. The red-is-rare rule is **[c
 
 - **Red is reserved for the punch** ("0 bridges", the struck-out word). Used often,
   it loses its weight: the same economy as the strong word in §1b.
+- **Flat design** `[default]`. Owner (2026-11-28): "make video theme is unique, minimal, clean, non-AI generated common themes", learning from Hallmark (github.com/nutlope/hallmark, MIT).
+  Every new palette is flat (`flat: true` in `src/shared/palettes.ts`): a solid poster
+  ground (cobalt, vermilion, pine, ochre, concrete), confident ink, one accent with a job.
+  Refused on sight, as Hallmark's "spent" list: near-black with one neon accent,
+  purple-to-blue, glows, gradients, vignettes, drop shadows, cream with a serif, a pale
+  ground with a timid accent, tracked capitals, mono labels, one coloured word in a line.
+  Type: Rethink Sans for every text (sentence case, tight tracking, weights 500/700/800);
+  JetBrains Mono only for real data (an address, a code line, a measurement). Shared
+  components follow `palette.flat`; legacy palettes keep the old look for old videos.
 - **The palette rotates per video** `[default]`: `bun run new` writes the next name in
   `paletteRotation` into `video.json`; the palettes live in `src/shared/palettes.ts`.
   Roles keep their meaning in every palette (accent = highlight, `bad` = the punch,

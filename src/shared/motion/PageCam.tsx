@@ -1,5 +1,6 @@
 // origin: template/src/aifl/live/PageCam.tsx (same-origin component as the template clips)
-import { AbsoluteFill, Img, interpolate, staticFile, useCurrentFrame, Easing } from 'remotion';
+import { AbsoluteFill, Img, interpolate, staticFile, Easing } from 'remotion';
+import { useCurrentFrame } from './clock';
 
 export type CamKey = {
   frame: number;

@@ -7,10 +7,10 @@
  */
 import {existsSync, readFileSync} from "node:fs";
 import {join} from "node:path";
-import {die, videoArg, videoDir} from "./lib/paths";
+import {die, videoArg, videoDir, videoFps} from "./lib/paths";
 
-const FPS = 30;
 const id = videoArg("bun run words <id>");
+const FPS = videoFps(id);
 const file = join(videoDir(id), "voice.json");
 if (!existsSync(file)) die(`no voice.json yet: run \`bun run tts ${id}\``);
 const v = JSON.parse(readFileSync(file, "utf8")) as {

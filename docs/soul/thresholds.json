@@ -606,14 +606,14 @@
   },
   "paletteRotation": {
     "value": [
-      "ocean",
-      "ember",
-      "violet",
-      "lime",
-      "rose"
+      "cobalt",
+      "vermilion",
+      "pine",
+      "ochre",
+      "concrete"
     ],
     "rule": "§6",
-    "why": "owner: rotate the colour for every video, so the profile grid does not look like one video repeated; roles keep their meaning"
+    "why": "owner 2026-11-28: a unique, minimal, clean look that does not read as AI-made (after Hallmark); flat poster grounds. Legacy names (ocean, ember, violet, lime, rose) stay in palettes.ts for old videos"
   },
   "visualChangeMaxSeconds": {
     "value": 2,

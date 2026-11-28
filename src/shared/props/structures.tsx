@@ -1,5 +1,5 @@
 import React from "react";
-import {useCurrentFrame} from "remotion";
+import {useCurrentFrame} from "../motion/clock";
 import {rnd} from "../random";
 import {Smoke} from "./camp";
 

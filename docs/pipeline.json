@@ -2,16 +2,6 @@
   "_doc": "The pipeline steps, in order. Source of truth for the preview dashboard and the sk-pipeline table. Built-in steps (check: \"builtin\") are verified by the preview's own logic. A step you add needs an `evidence` rule the preview can check on disk: {\"file\": \"out/{id}/x.png\"}, {\"glob\": \"out/{id}/*-yt.mp4\"} or {\"json\": \"src/videos/{id}/x.json\", \"nonEmpty\": \"items\"}. Remove a step to hide it. `when` (\"tts\" or \"recorded\") shows a step only for that voice source (§5j). Change steps with sk-improve and log it in docs/soul/changelog.md.",
   "steps": [
     {
-      "key": "interview",
-      "n": 1,
-      "label": "Interview → criteria",
-      "skill": "sk-interview",
-      "command": "ask the owner (sk-interview); criteria go in briefs/{id}.md",
-      "evidence": {
-        "file": "briefs/{id}.md"
-      }
-    },
-    {
       "key": "facts",
       "n": 2,
       "label": "Facts",

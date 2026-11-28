@@ -1,11 +1,13 @@
 import React from "react";
-import {AbsoluteFill, Html5Audio, interpolate, Sequence, staticFile, useCurrentFrame} from "remotion";
+import {AbsoluteFill, Html5Audio, interpolate, Sequence, staticFile} from "remotion";
+import {useCurrentFrame} from "../motion/clock";
 import {BackgroundMusic} from "../audio/BackgroundMusic";
 import {Sfx, type SfxCue} from "../audio/Sfx";
 import {Captions} from "../caption/Captions";
 import {clamp} from "../motion/anim";
 import type {Palette} from "../theme";
 import {STRONG_WORD_MASK} from "../soul";
+import {BEAT_FPS} from "../motion/clock";
 import {sceneTimings, wordsInScene, type SceneWord, type Voice} from "../timings";
 import {Backdrop} from "./Backdrop";
 import {OutroCard, type Outro} from "./OutroCard";
@@ -96,7 +98,14 @@ export const ShortsTemplate: React.FC<{
             return (
               <Sequence key={t.id} from={t.from} durationInFrames={t.duration + (last ? 0 : XFADE)} name={t.id}>
                 <FadeIn frames={i === 0 ? 0 : XFADE}>
-                  <Scene id={t.id} from={t.from} duration={t.duration} words={wordsInScene(voice, fps, t)} palette={palette} />
+                  {/* scenes animate in 30 fps beats (motion/clock): words and duration are given in beats */}
+                  <Scene
+                    id={t.id}
+                    from={t.from}
+                    duration={(t.duration * BEAT_FPS) / fps}
+                    words={wordsInScene(voice, BEAT_FPS, {id: t.id, from: (t.from * BEAT_FPS) / fps, duration: (t.duration * BEAT_FPS) / fps})}
+                    palette={palette}
+                  />
                 </FadeIn>
               </Sequence>
             );

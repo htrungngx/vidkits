@@ -9,11 +9,11 @@
  */
 import {existsSync, readFileSync} from "node:fs";
 import {join} from "node:path";
-import {die, outDir, p, videoArg, videoDir} from "./lib/paths";
+import {die, outDir, p, videoArg, videoDir, videoFps} from "./lib/paths";
 
-const FPS = 30;
 const COLS = 6;
 const id = videoArg("bun run sheet <id> [frames…]");
+const FPS = videoFps(id);
 const given = process.argv.slice(2).filter((a) => /^\d+$/.test(a)).map(Number);
 
 let frames = given;

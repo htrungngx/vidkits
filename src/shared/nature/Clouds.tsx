@@ -1,5 +1,5 @@
 import React, {useId} from "react";
-import {useCurrentFrame} from "remotion";
+import {useCurrentFrame} from "../motion/clock";
 import {rnd, svgId} from "../random";
 import {W} from "../theme";
 import {CLOUDS, HORIZON, type CloudPreset, type SkyKind} from "./skies";

@@ -1,5 +1,6 @@
 import React from "react";
-import {interpolate, useCurrentFrame} from "remotion";
+import {interpolate} from "remotion";
+import {useCurrentFrame} from "../motion/clock";
 import {clamp, easeOut, ramp} from "../motion/anim";
 import {FONT} from "../theme";
 import {DrawPath, MarkLayer, smoothPath, wobbleLine, type Pt} from "./rough";

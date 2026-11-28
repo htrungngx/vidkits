@@ -146,15 +146,14 @@ export const Captions: React.FC<{
             textAlign: "center",
             transform: `scale(${pop})`,
             transformOrigin: "50% 100%",
-            fontFamily: FONT.sans,
-            fontWeight: 900,
-            fontSize: size,
+            fontFamily: palette.flat ? FONT.display : FONT.sans,
+            fontWeight: palette.flat ? 800 : 900,
+            fontSize: palette.flat ? size * 1.04 : size,
             lineHeight: 1.08,
-            letterSpacing: -0.5,
-            textTransform: uppercase ? "uppercase" : "none",
-            WebkitTextStroke: "10px #000",
-            paintOrder: "stroke fill",
-            textShadow: "0 6px 18px rgba(0,0,0,0.6)",
+            letterSpacing: palette.flat ? -1 : -0.5,
+            // Flat design: sentence case, plain ink on the solid ground (no stroke, no shadow).
+            textTransform: uppercase && !palette.flat ? "uppercase" : "none",
+            ...(palette.flat ? {} : {WebkitTextStroke: "10px #000", paintOrder: "stroke fill", textShadow: "0 6px 18px rgba(0,0,0,0.6)"}),
             pointerEvents: "none",
           }}
         >
@@ -162,7 +161,11 @@ export const Captions: React.FC<{
             const next = chunk.words[i + 1];
             const speaking = t >= w.start && (next ? t < next.start : true);
             return (
-              <span key={`${w.start}-${i}`} style={{color: speaking ? palette.accent : palette.text}}>
+              <span
+                key={`${w.start}-${i}`}
+                // flat: no "one coloured word" (Hallmark); the spoken word is full ink, the rest at 55%
+                style={palette.flat ? {color: palette.text, opacity: speaking ? 1 : 0.55} : {color: speaking ? palette.accent : palette.text}}
+              >
                 {maskWord(w.text, mask)}
                 {i < chunk.words.length - 1 ? " " : ""}
               </span>

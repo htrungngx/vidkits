@@ -11,6 +11,12 @@
 was a smoothstep, whose **derivative is zero at both ends**. Every move in every
 video landed at exactly zero speed and sat there for the rest of the sentence.
 
+- **60 fps, animated in beats** `[default]`. New videos render at 60 fps (`FPS` in
+  `timing.ts`); scenes and shared components read time from `src/shared/motion/clock`
+  (`useCurrentFrame` in 30 fps beats), so every animation keeps its speed and gets
+  twice the frames. Word anchors and scene `duration` are in beats; `<Sequence from>`,
+  SFX cues and anything converted to seconds use real frames. Owner (2026-11-28):
+  "make video default to 60fps". Old videos stay at 30.
 - **Something changes at least every `visualChangeMaxSeconds`** while the voice
   talks: an element enters, a cut, or a camera punch. A drifting background does not
   count. Owner's choice after ram-vs-rom (keep viewers focused).

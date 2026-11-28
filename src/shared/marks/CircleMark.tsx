@@ -1,5 +1,5 @@
 import React from "react";
-import {useCurrentFrame} from "remotion";
+import {useCurrentFrame} from "../motion/clock";
 import {easeOut, ramp} from "../motion/anim";
 import {rnd} from "../random";
 import {DrawPath, MarkLayer, smoothPath, type Pt} from "./rough";

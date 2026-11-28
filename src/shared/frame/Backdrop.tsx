@@ -1,5 +1,6 @@
 import React from "react";
-import {AbsoluteFill, useCurrentFrame, useVideoConfig} from "remotion";
+import {AbsoluteFill, useVideoConfig} from "remotion";
+import {useRealFrame} from "../motion/clock";
 import type {Palette} from "../theme";
 
 /**
@@ -8,7 +9,9 @@ import type {Palette} from "../theme";
  * drifts at the same speed at 30 or 60 fps.
  */
 export const Backdrop: React.FC<{palette: Palette}> = ({palette: p}) => {
-  const t = useCurrentFrame() / useVideoConfig().fps;
+  // Flat design: the ground is one solid colour, nothing drifting over it.
+  if (p.flat) return <AbsoluteFill style={{background: p.bg}} />;
+  const t = useRealFrame() / useVideoConfig().fps;
   const dx = Math.sin(t / 3) * 6;
   const dy = Math.cos(t / 4) * 4;
   return (

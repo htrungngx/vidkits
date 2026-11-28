@@ -32,7 +32,7 @@ import {Physics2DPlugin} from "gsap/Physics2DPlugin";
 import {SplitText} from "gsap/SplitText";
 import {TextPlugin} from "gsap/TextPlugin";
 import {useLayoutEffect, useRef} from "react";
-import {useCurrentFrame} from "remotion";
+import {useCurrentFrame} from "./clock";
 
 // GSAP's ticker still runs, but it only advances unpaused animations; every
 // timeline here is paused and moved by `seek` alone

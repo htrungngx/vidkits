@@ -1,5 +1,6 @@
 import React from "react";
-import {AbsoluteFill, useCurrentFrame} from "remotion";
+import {AbsoluteFill} from "remotion";
+import {useCurrentFrame} from "../../shared/motion/clock";
 import {Chip} from "../../shared/caption/Chip";
 import {STAGE_TOP} from "../../shared/frame/SafeZones";
 import type {SceneComponent} from "../../shared/frame/ShortsTemplate";

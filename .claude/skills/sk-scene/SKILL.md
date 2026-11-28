@@ -19,7 +19,10 @@ Announce: "Using sk-scene for <id>." Rules: §5 (`docs/soul/03-visuals.md`) and 
 3. **Reuse before writing:** `src/shared/` (frame, captions, `icons/ThemedIcon`,
    palettes, charts, marks, maps). Icons: Lucide through `ThemedIcon`, palette
    roles only (§5 "Icons and logos"). Something two videos need goes to `src/shared/`.
-4. **Write `scenes.tsx`:** no still frame under speech, a visible change every
+4. **Write `scenes.tsx`** with `useCurrentFrame` from `src/shared/motion/clock` (beats,
+   60 fps videos) and the flat style (§6): solid colours from palette roles, no glow,
+   gradient or text shadow, `FONT.display` in sentence case, `FONT.data` only for data.
+    no still frame under speech, a visible change every
    `visualChangeMaxSeconds`, on-frame text only for what the ear can't catch
    (≤ `onFrameTextMaxSceneShare` of scenes, never a copy of the caption).
 5. **SFX** in `Video.tsx` (`sfx={...}`): a whoosh per cut, accents on key beats,

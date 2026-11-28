@@ -1,5 +1,6 @@
 import React from "react";
-import {AbsoluteFill, Html5Audio, interpolate, Sequence, staticFile, useCurrentFrame} from "remotion";
+import {AbsoluteFill, Html5Audio, interpolate, Sequence, staticFile} from "remotion";
+import {useCurrentFrame} from "../motion/clock";
 import {Sfx, type SfxCue} from "../audio/Sfx";
 import {clamp} from "../motion/anim";
 import {promoFrames, promoTimings, assertPromo, type Promo} from "../promo";

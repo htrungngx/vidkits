@@ -1,6 +1,7 @@
 import type {LucideIcon} from "lucide-react";
 import React from "react";
-import {interpolate, useCurrentFrame} from "remotion";
+import {interpolate} from "remotion";
+import {useCurrentFrame} from "../motion/clock";
 import {clamp, easeOut} from "../motion/anim";
 import {FONT, type Palette} from "../theme";
 
@@ -45,18 +46,23 @@ export const ThemedIcon: React.FC<{
     <div style={{position: "absolute", left: x - size / 2, top: y - size / 2, width: size, height: size, transform: `scale(${k})`, opacity: 1 - dim * 0.65}}>
       {tile ? (
         <div
-          style={{
-            position: "absolute",
-            inset: 0,
-            borderRadius: size * 0.26,
-            background: `linear-gradient(155deg, ${palette.surface}, ${palette.deep})`,
-            border: `3px solid ${c}AA`,
-            boxShadow: `0 0 ${size * 0.22}px ${c}55, inset 0 1px 0 rgba(255,255,255,0.08)`,
-          }}
+          style={
+            palette.flat
+              ? // flat: a solid tile, square corners softened, no border, no glow
+                {position: "absolute", inset: 0, borderRadius: size * 0.14, background: palette.surface}
+              : {
+                  position: "absolute",
+                  inset: 0,
+                  borderRadius: size * 0.26,
+                  background: `linear-gradient(155deg, ${palette.surface}, ${palette.deep})`,
+                  border: `3px solid ${c}AA`,
+                  boxShadow: `0 0 ${size * 0.22}px ${c}55, inset 0 1px 0 rgba(255,255,255,0.08)`,
+                }
+          }
         />
       ) : null}
-      <div style={{position: "absolute", inset: 0, display: "flex", alignItems: "center", justifyContent: "center", filter: `drop-shadow(0 0 ${size * 0.06}px ${c}AA)`}}>
-        <Icon size={iconSize} color={c} strokeWidth={2.25} absoluteStrokeWidth={false} />
+      <div style={{position: "absolute", inset: 0, display: "flex", alignItems: "center", justifyContent: "center", filter: palette.flat ? "none" : `drop-shadow(0 0 ${size * 0.06}px ${c}AA)`}}>
+        <Icon size={iconSize} color={c} strokeWidth={palette.flat ? 2 : 2.25} absoluteStrokeWidth={false} />
       </div>
       {BadgeIcon && b > 0 ? (
         <div
@@ -67,19 +73,19 @@ export const ThemedIcon: React.FC<{
             width: size * 0.38,
             height: size * 0.38,
             borderRadius: size * 0.19,
-            background: palette.deep,
-            border: `3px solid ${bc}`,
+            background: palette.flat ? bc : palette.deep,
+            border: palette.flat ? "none" : `3px solid ${bc}`,
             display: "flex",
             alignItems: "center",
             justifyContent: "center",
             transform: `scale(${b})`,
           }}
         >
-          <BadgeIcon size={size * 0.22} color={bc} strokeWidth={3} />
+          <BadgeIcon size={size * 0.22} color={palette.flat ? palette.bg : bc} strokeWidth={3} />
         </div>
       ) : null}
       {label ? (
-        <div style={{position: "absolute", left: -size * 0.5, right: -size * 0.5, top: size + size * 0.08, textAlign: "center", fontFamily: FONT.sans, fontWeight: 800, fontSize: Math.max(30, size * 0.17), color: palette.text, textShadow: "0 2px 10px rgba(0,0,0,0.7)"}}>
+        <div style={{position: "absolute", left: -size * 0.5, right: -size * 0.5, top: size + size * 0.08, textAlign: "center", fontFamily: palette.flat ? FONT.display : FONT.sans, fontWeight: palette.flat ? 700 : 800, fontSize: Math.max(30, size * 0.17), color: palette.text, textShadow: palette.flat ? "none" : "0 2px 10px rgba(0,0,0,0.7)"}}>
           {label}
         </div>
       ) : null}

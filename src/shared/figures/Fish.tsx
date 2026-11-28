@@ -1,5 +1,5 @@
 import React from "react";
-import {useCurrentFrame} from "remotion";
+import {useCurrentFrame} from "../motion/clock";
 
 /**
  * Side-view fish, head toward `dir`, tail wagging. An SVG group: place it in an

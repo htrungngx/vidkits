@@ -1,4 +1,6 @@
 import {loadFont as loadInter} from "@remotion/google-fonts/Inter";
+import {loadFont as loadJetBrainsMono} from "@remotion/google-fonts/JetBrainsMono";
+import {loadFont as loadRethinkSans} from "@remotion/google-fonts/RethinkSans";
 
 /**
  * Inter (SIL Open Font License), bundled through @remotion/google-fonts so
@@ -16,4 +18,7 @@ export const loadFont = () => {
   if (loaded) return;
   loaded = true;
   loadInter("normal", {weights: ["400", "500", "600", "700", "800", "900"], subsets: ["latin", "latin-ext"]});
+  // Flat design faces (OFL): Rethink Sans for all display and caption text, JetBrains Mono for data.
+  loadRethinkSans("normal", {weights: ["400", "500", "700", "800"], subsets: ["latin", "latin-ext"]});
+  loadJetBrainsMono("normal", {weights: ["500", "700"], subsets: ["latin"]});
 };

@@ -1,5 +1,6 @@
 // origin: template/src/aifl/Caption.tsx (same-origin component as the template clips)
-import { interpolate, useCurrentFrame } from 'remotion';
+import { interpolate } from 'remotion';
+import { useCurrentFrame } from '../motion/clock';
 
 const MONO = 'ui-monospace, SFMono-Regular, Menlo, monospace';
 const AMBER = 'oklch(52% 0.115 65)';
