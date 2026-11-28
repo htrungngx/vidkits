@@ -1,0 +1,1225 @@
+{
+  "hash": "a6af6f6700e67ab6",
+  "engine": "edge:en-US-BrianNeural",
+  "duration": 51.739,
+  "audio": "audio/what-is-dns/voice.mp3",
+  "words": [
+    {
+      "text": "You",
+      "start": 0,
+      "end": 0.182,
+      "line": 0
+    },
+    {
+      "text": "never",
+      "start": 0.198,
+      "end": 0.452,
+      "line": 0
+    },
+    {
+      "text": "type",
+      "start": 0.474,
+      "end": 0.692,
+      "line": 0
+    },
+    {
+      "text": "an",
+      "start": 0.711,
+      "end": 0.857,
+      "line": 0
+    },
+    {
+      "text": "IP",
+      "start": 0.869,
+      "end": 1.015,
+      "line": 0
+    },
+    {
+      "text": "address",
+      "start": 1.028,
+      "end": 1.428,
+      "line": 0,
+      "brk": "clause"
+    },
+    {
+      "text": "yet",
+      "start": 1.462,
+      "end": 1.644,
+      "line": 0
+    },
+    {
+      "text": "every",
+      "start": 1.66,
+      "end": 1.914,
+      "line": 0
+    },
+    {
+      "text": "website",
+      "start": 1.937,
+      "end": 2.264,
+      "line": 0
+    },
+    {
+      "text": "you",
+      "start": 2.292,
+      "end": 2.474,
+      "line": 0
+    },
+    {
+      "text": "open",
+      "start": 2.49,
+      "end": 2.708,
+      "line": 0
+    },
+    {
+      "text": "needs",
+      "start": 2.727,
+      "end": 2.981,
+      "line": 0
+    },
+    {
+      "text": "one",
+      "start": 3.004,
+      "end": 3.258,
+      "line": 0,
+      "brk": "clause"
+    },
+    {
+      "text": "and",
+      "start": 3.28,
+      "end": 3.462,
+      "line": 0
+    },
+    {
+      "text": "DNS",
+      "start": 3.478,
+      "end": 3.66,
+      "line": 0
+    },
+    {
+      "text": "is",
+      "start": 3.675,
+      "end": 3.821,
+      "line": 0
+    },
+    {
+      "text": "what",
+      "start": 3.834,
+      "end": 4.052,
+      "line": 0
+    },
+    {
+      "text": "finds",
+      "start": 4.071,
+      "end": 4.325,
+      "line": 0
+    },
+    {
+      "text": "it",
+      "start": 4.347,
+      "end": 4.493,
+      "line": 0
+    },
+    {
+      "text": "for",
+      "start": 4.505,
+      "end": 4.687,
+      "line": 0
+    },
+    {
+      "text": "you",
+      "start": 4.703,
+      "end": 5.03,
+      "line": 0,
+      "brk": "sentence"
+    },
+    {
+      "text": "Computers",
+      "start": 5.959,
+      "end": 6.332,
+      "line": 1
+    },
+    {
+      "text": "find",
+      "start": 6.364,
+      "end": 6.568,
+      "line": 1
+    },
+    {
+      "text": "each",
+      "start": 6.585,
+      "end": 6.789,
+      "line": 1
+    },
+    {
+      "text": "other",
+      "start": 6.807,
+      "end": 7.044,
+      "line": 1
+    },
+    {
+      "text": "by",
+      "start": 7.065,
+      "end": 7.2,
+      "line": 1
+    },
+    {
+      "text": "IP",
+      "start": 7.212,
+      "end": 7.348,
+      "line": 1
+    },
+    {
+      "text": "addresses",
+      "start": 7.36,
+      "end": 7.801,
+      "line": 1,
+      "brk": "clause"
+    },
+    {
+      "text": "long",
+      "start": 7.839,
+      "end": 8.042,
+      "line": 1
+    },
+    {
+      "text": "strings",
+      "start": 8.06,
+      "end": 8.365,
+      "line": 1
+    },
+    {
+      "text": "of",
+      "start": 8.392,
+      "end": 8.528,
+      "line": 1
+    },
+    {
+      "text": "numbers",
+      "start": 8.539,
+      "end": 8.845,
+      "line": 1
+    },
+    {
+      "text": "that",
+      "start": 8.871,
+      "end": 9.075,
+      "line": 1
+    },
+    {
+      "text": "are",
+      "start": 9.092,
+      "end": 9.262,
+      "line": 1
+    },
+    {
+      "text": "hard",
+      "start": 9.277,
+      "end": 9.48,
+      "line": 1
+    },
+    {
+      "text": "to",
+      "start": 9.498,
+      "end": 9.634,
+      "line": 1
+    },
+    {
+      "text": "remember",
+      "start": 9.645,
+      "end": 9.985,
+      "line": 1
+    },
+    {
+      "text": "and",
+      "start": 10.014,
+      "end": 10.184,
+      "line": 1
+    },
+    {
+      "text": "can",
+      "start": 10.198,
+      "end": 10.368,
+      "line": 1
+    },
+    {
+      "text": "change",
+      "start": 10.383,
+      "end": 10.654,
+      "line": 1
+    },
+    {
+      "text": "over",
+      "start": 10.678,
+      "end": 10.881,
+      "line": 1
+    },
+    {
+      "text": "time",
+      "start": 10.899,
+      "end": 11.238,
+      "line": 1,
+      "brk": "sentence"
+    },
+    {
+      "text": "DNS",
+      "start": 12.168,
+      "end": 12.44,
+      "line": 2,
+      "brk": "clause"
+    },
+    {
+      "text": "the",
+      "start": 12.463,
+      "end": 12.658,
+      "line": 2
+    },
+    {
+      "text": "Domain",
+      "start": 12.674,
+      "end": 12.985,
+      "line": 2
+    },
+    {
+      "text": "Name",
+      "start": 13.012,
+      "end": 13.245,
+      "line": 2
+    },
+    {
+      "text": "System",
+      "start": 13.266,
+      "end": 13.654,
+      "line": 2,
+      "brk": "clause"
+    },
+    {
+      "text": "works",
+      "start": 13.688,
+      "end": 13.96,
+      "line": 2
+    },
+    {
+      "text": "like",
+      "start": 13.984,
+      "end": 14.217,
+      "line": 2
+    },
+    {
+      "text": "the",
+      "start": 14.237,
+      "end": 14.431,
+      "line": 2
+    },
+    {
+      "text": "internet's",
+      "start": 14.448,
+      "end": 14.915,
+      "line": 2
+    },
+    {
+      "text": "phone",
+      "start": 14.955,
+      "end": 15.227,
+      "line": 2
+    },
+    {
+      "text": "book",
+      "start": 15.251,
+      "end": 15.562,
+      "line": 2,
+      "brk": "clause"
+    },
+    {
+      "text": "turning",
+      "start": 15.589,
+      "end": 15.938,
+      "line": 2
+    },
+    {
+      "text": "a",
+      "start": 15.969,
+      "end": 16.085,
+      "line": 2
+    },
+    {
+      "text": "name",
+      "start": 16.096,
+      "end": 16.329,
+      "line": 2
+    },
+    {
+      "text": "like",
+      "start": 16.349,
+      "end": 16.582,
+      "line": 2
+    },
+    {
+      "text": "mozilla.org",
+      "start": 16.602,
+      "end": 17.108,
+      "line": 2
+    },
+    {
+      "text": "into",
+      "start": 17.152,
+      "end": 17.385,
+      "line": 2
+    },
+    {
+      "text": "the",
+      "start": 17.405,
+      "end": 17.599,
+      "line": 2
+    },
+    {
+      "text": "IP",
+      "start": 17.616,
+      "end": 17.772,
+      "line": 2
+    },
+    {
+      "text": "address",
+      "start": 17.785,
+      "end": 18.135,
+      "line": 2
+    },
+    {
+      "text": "behind",
+      "start": 18.165,
+      "end": 18.476,
+      "line": 2
+    },
+    {
+      "text": "it",
+      "start": 18.503,
+      "end": 18.814,
+      "line": 2,
+      "brk": "sentence"
+    },
+    {
+      "text": "First",
+      "start": 19.741,
+      "end": 20.047,
+      "line": 3,
+      "brk": "clause"
+    },
+    {
+      "text": "your",
+      "start": 20.145,
+      "end": 20.254,
+      "line": 3
+    },
+    {
+      "text": "computer",
+      "start": 20.265,
+      "end": 20.678,
+      "line": 3
+    },
+    {
+      "text": "checks",
+      "start": 20.689,
+      "end": 20.95,
+      "line": 3
+    },
+    {
+      "text": "its",
+      "start": 20.961,
+      "end": 21.08,
+      "line": 3
+    },
+    {
+      "text": "own",
+      "start": 21.102,
+      "end": 21.287,
+      "line": 3
+    },
+    {
+      "text": "cache",
+      "start": 21.297,
+      "end": 21.711,
+      "line": 3,
+      "brk": "clause"
+    },
+    {
+      "text": "a",
+      "start": 21.765,
+      "end": 21.808,
+      "line": 3
+    },
+    {
+      "text": "short",
+      "start": 21.819,
+      "end": 22.08,
+      "line": 3
+    },
+    {
+      "text": "memory",
+      "start": 22.091,
+      "end": 22.428,
+      "line": 3
+    },
+    {
+      "text": "of",
+      "start": 22.439,
+      "end": 22.504,
+      "line": 3
+    },
+    {
+      "text": "the",
+      "start": 22.515,
+      "end": 22.569,
+      "line": 3
+    },
+    {
+      "text": "names",
+      "start": 22.58,
+      "end": 22.874,
+      "line": 3
+    },
+    {
+      "text": "it",
+      "start": 22.884,
+      "end": 22.982,
+      "line": 3
+    },
+    {
+      "text": "looked",
+      "start": 22.993,
+      "end": 23.134,
+      "line": 3
+    },
+    {
+      "text": "up",
+      "start": 23.145,
+      "end": 23.254,
+      "line": 3
+    },
+    {
+      "text": "recently",
+      "start": 23.265,
+      "end": 23.689,
+      "line": 3,
+      "brk": "sentence"
+    },
+    {
+      "text": "If",
+      "start": 24.273,
+      "end": 24.425,
+      "line": 4
+    },
+    {
+      "text": "the",
+      "start": 24.438,
+      "end": 24.627,
+      "line": 4
+    },
+    {
+      "text": "name",
+      "start": 24.643,
+      "end": 24.87,
+      "line": 4
+    },
+    {
+      "text": "is",
+      "start": 24.89,
+      "end": 25.041,
+      "line": 4
+    },
+    {
+      "text": "not",
+      "start": 25.054,
+      "end": 25.243,
+      "line": 4
+    },
+    {
+      "text": "there",
+      "start": 25.259,
+      "end": 25.599,
+      "line": 4,
+      "brk": "clause"
+    },
+    {
+      "text": "your",
+      "start": 25.629,
+      "end": 25.856,
+      "line": 4
+    },
+    {
+      "text": "computer",
+      "start": 25.875,
+      "end": 26.253,
+      "line": 4
+    },
+    {
+      "text": "asks",
+      "start": 26.286,
+      "end": 26.513,
+      "line": 4
+    },
+    {
+      "text": "a",
+      "start": 26.533,
+      "end": 26.646,
+      "line": 4
+    },
+    {
+      "text": "DNS",
+      "start": 26.656,
+      "end": 26.845,
+      "line": 4
+    },
+    {
+      "text": "server",
+      "start": 26.861,
+      "end": 27.239,
+      "line": 4,
+      "brk": "clause"
+    },
+    {
+      "text": "whose",
+      "start": 27.272,
+      "end": 27.537,
+      "line": 4
+    },
+    {
+      "text": "whole",
+      "start": 27.56,
+      "end": 27.824,
+      "line": 4
+    },
+    {
+      "text": "job",
+      "start": 27.847,
+      "end": 28.036,
+      "line": 4
+    },
+    {
+      "text": "is",
+      "start": 28.053,
+      "end": 28.204,
+      "line": 4
+    },
+    {
+      "text": "matching",
+      "start": 28.217,
+      "end": 28.595,
+      "line": 4
+    },
+    {
+      "text": "names",
+      "start": 28.628,
+      "end": 28.892,
+      "line": 4
+    },
+    {
+      "text": "to",
+      "start": 28.915,
+      "end": 29.066,
+      "line": 4
+    },
+    {
+      "text": "addresses",
+      "start": 29.079,
+      "end": 29.646,
+      "line": 4,
+      "brk": "sentence"
+    },
+    {
+      "text": "Here",
+      "start": 30.596,
+      "end": 30.807,
+      "line": 5
+    },
+    {
+      "text": "is",
+      "start": 30.825,
+      "end": 30.966,
+      "line": 5
+    },
+    {
+      "text": "the",
+      "start": 30.978,
+      "end": 31.154,
+      "line": 5
+    },
+    {
+      "text": "catch",
+      "start": 31.169,
+      "end": 31.485,
+      "line": 5,
+      "brk": "clause"
+    },
+    {
+      "text": "DNS",
+      "start": 31.513,
+      "end": 31.688,
+      "line": 5
+    },
+    {
+      "text": "servers",
+      "start": 31.704,
+      "end": 32.02,
+      "line": 5
+    },
+    {
+      "text": "keep",
+      "start": 32.048,
+      "end": 32.259,
+      "line": 5
+    },
+    {
+      "text": "each",
+      "start": 32.277,
+      "end": 32.488,
+      "line": 5
+    },
+    {
+      "text": "answer",
+      "start": 32.506,
+      "end": 32.787,
+      "line": 5
+    },
+    {
+      "text": "only",
+      "start": 32.812,
+      "end": 33.023,
+      "line": 5
+    },
+    {
+      "text": "for",
+      "start": 33.041,
+      "end": 33.217,
+      "line": 5
+    },
+    {
+      "text": "a",
+      "start": 33.232,
+      "end": 33.338,
+      "line": 5
+    },
+    {
+      "text": "while",
+      "start": 33.347,
+      "end": 33.663,
+      "line": 5,
+      "brk": "clause"
+    },
+    {
+      "text": "then",
+      "start": 33.691,
+      "end": 33.902,
+      "line": 5
+    },
+    {
+      "text": "fetch",
+      "start": 33.92,
+      "end": 34.166,
+      "line": 5
+    },
+    {
+      "text": "a",
+      "start": 34.187,
+      "end": 34.293,
+      "line": 5
+    },
+    {
+      "text": "fresh",
+      "start": 34.302,
+      "end": 34.548,
+      "line": 5
+    },
+    {
+      "text": "copy",
+      "start": 34.569,
+      "end": 34.78,
+      "line": 5
+    },
+    {
+      "text": "from",
+      "start": 34.799,
+      "end": 35.01,
+      "line": 5
+    },
+    {
+      "text": "the",
+      "start": 35.028,
+      "end": 35.204,
+      "line": 5
+    },
+    {
+      "text": "authoritative",
+      "start": 35.219,
+      "end": 35.746,
+      "line": 5
+    },
+    {
+      "text": "server",
+      "start": 35.792,
+      "end": 36.214,
+      "line": 5,
+      "brk": "sentence"
+    },
+    {
+      "text": "So",
+      "start": 36.751,
+      "end": 36.916,
+      "line": 6
+    },
+    {
+      "text": "when",
+      "start": 36.927,
+      "end": 37.046,
+      "line": 6
+    },
+    {
+      "text": "a",
+      "start": 37.057,
+      "end": 37.101,
+      "line": 6
+    },
+    {
+      "text": "site",
+      "start": 37.112,
+      "end": 37.329,
+      "line": 6
+    },
+    {
+      "text": "moves",
+      "start": 37.34,
+      "end": 37.546,
+      "line": 6
+    },
+    {
+      "text": "to",
+      "start": 37.557,
+      "end": 37.666,
+      "line": 6
+    },
+    {
+      "text": "a",
+      "start": 37.677,
+      "end": 37.709,
+      "line": 6
+    },
+    {
+      "text": "new",
+      "start": 37.72,
+      "end": 37.916,
+      "line": 6
+    },
+    {
+      "text": "address",
+      "start": 37.927,
+      "end": 38.351,
+      "line": 6,
+      "brk": "clause"
+    },
+    {
+      "text": "some",
+      "start": 38.383,
+      "end": 38.557,
+      "line": 6
+    },
+    {
+      "text": "servers",
+      "start": 38.568,
+      "end": 38.938,
+      "line": 6
+    },
+    {
+      "text": "still",
+      "start": 38.949,
+      "end": 39.188,
+      "line": 6
+    },
+    {
+      "text": "hand",
+      "start": 39.199,
+      "end": 39.438,
+      "line": 6
+    },
+    {
+      "text": "out",
+      "start": 39.449,
+      "end": 39.579,
+      "line": 6
+    },
+    {
+      "text": "the",
+      "start": 39.59,
+      "end": 39.655,
+      "line": 6
+    },
+    {
+      "text": "old",
+      "start": 39.666,
+      "end": 39.872,
+      "line": 6
+    },
+    {
+      "text": "one",
+      "start": 39.883,
+      "end": 40.046,
+      "line": 6
+    },
+    {
+      "text": "for",
+      "start": 40.057,
+      "end": 40.199,
+      "line": 6
+    },
+    {
+      "text": "a",
+      "start": 40.209,
+      "end": 40.242,
+      "line": 6
+    },
+    {
+      "text": "while",
+      "start": 40.253,
+      "end": 40.601,
+      "line": 6,
+      "brk": "sentence"
+    },
+    {
+      "text": "So",
+      "start": 41.593,
+      "end": 41.729,
+      "line": 7
+    },
+    {
+      "text": "DNS",
+      "start": 41.741,
+      "end": 41.912,
+      "line": 7
+    },
+    {
+      "text": "turns",
+      "start": 41.927,
+      "end": 42.166,
+      "line": 7
+    },
+    {
+      "text": "the",
+      "start": 42.187,
+      "end": 42.357,
+      "line": 7
+    },
+    {
+      "text": "name",
+      "start": 42.372,
+      "end": 42.577,
+      "line": 7
+    },
+    {
+      "text": "you",
+      "start": 42.595,
+      "end": 42.766,
+      "line": 7
+    },
+    {
+      "text": "type",
+      "start": 42.78,
+      "end": 42.985,
+      "line": 7
+    },
+    {
+      "text": "into",
+      "start": 43.003,
+      "end": 43.208,
+      "line": 7
+    },
+    {
+      "text": "the",
+      "start": 43.226,
+      "end": 43.397,
+      "line": 7
+    },
+    {
+      "text": "number",
+      "start": 43.411,
+      "end": 43.685,
+      "line": 7
+    },
+    {
+      "text": "your",
+      "start": 43.708,
+      "end": 43.913,
+      "line": 7
+    },
+    {
+      "text": "computer",
+      "start": 43.931,
+      "end": 44.272,
+      "line": 7
+    },
+    {
+      "text": "needs",
+      "start": 44.302,
+      "end": 44.61,
+      "line": 7,
+      "brk": "clause"
+    },
+    {
+      "text": "and",
+      "start": 44.636,
+      "end": 44.807,
+      "line": 7
+    },
+    {
+      "text": "keeps",
+      "start": 44.822,
+      "end": 45.061,
+      "line": 7
+    },
+    {
+      "text": "it",
+      "start": 45.082,
+      "end": 45.218,
+      "line": 7
+    },
+    {
+      "text": "close",
+      "start": 45.23,
+      "end": 45.469,
+      "line": 7
+    },
+    {
+      "text": "so",
+      "start": 45.49,
+      "end": 45.627,
+      "line": 7
+    },
+    {
+      "text": "the",
+      "start": 45.638,
+      "end": 45.809,
+      "line": 7
+    },
+    {
+      "text": "next",
+      "start": 45.824,
+      "end": 46.029,
+      "line": 7
+    },
+    {
+      "text": "lookup",
+      "start": 46.047,
+      "end": 46.32,
+      "line": 7
+    },
+    {
+      "text": "can",
+      "start": 46.344,
+      "end": 46.514,
+      "line": 7
+    },
+    {
+      "text": "skip",
+      "start": 46.529,
+      "end": 46.734,
+      "line": 7
+    },
+    {
+      "text": "the",
+      "start": 46.752,
+      "end": 46.923,
+      "line": 7
+    },
+    {
+      "text": "question",
+      "start": 46.938,
+      "end": 47.416,
+      "line": 7,
+      "brk": "sentence"
+    },
+    {
+      "text": "Tell",
+      "start": 48.357,
+      "end": 48.56,
+      "line": 8
+    },
+    {
+      "text": "me",
+      "start": 48.578,
+      "end": 48.713,
+      "line": 8
+    },
+    {
+      "text": "in",
+      "start": 48.725,
+      "end": 48.86,
+      "line": 8
+    },
+    {
+      "text": "the",
+      "start": 48.872,
+      "end": 49.041,
+      "line": 8
+    },
+    {
+      "text": "comments",
+      "start": 49.056,
+      "end": 49.394,
+      "line": 8
+    },
+    {
+      "text": "whether",
+      "start": 49.423,
+      "end": 49.728,
+      "line": 8
+    },
+    {
+      "text": "you",
+      "start": 49.754,
+      "end": 49.923,
+      "line": 8
+    },
+    {
+      "text": "have",
+      "start": 49.938,
+      "end": 50.141,
+      "line": 8
+    },
+    {
+      "text": "ever",
+      "start": 50.158,
+      "end": 50.361,
+      "line": 8
+    },
+    {
+      "text": "changed",
+      "start": 50.379,
+      "end": 50.683,
+      "line": 8
+    },
+    {
+      "text": "your",
+      "start": 50.71,
+      "end": 50.913,
+      "line": 8
+    },
+    {
+      "text": "own",
+      "start": 50.93,
+      "end": 51.099,
+      "line": 8
+    },
+    {
+      "text": "DNS",
+      "start": 51.114,
+      "end": 51.283,
+      "line": 8
+    },
+    {
+      "text": "server",
+      "start": 51.298,
+      "end": 51.704,
+      "line": 8,
+      "brk": "sentence"
+    }
+  ],
+  "lines": [
+    {
+      "scene": "hook",
+      "index": 0,
+      "text": "You never type an IP address, yet every website you open needs one, and DNS is what finds it for you.",
+      "start": 0,
+      "end": 5.059
+    },
+    {
+      "scene": "problem",
+      "index": 0,
+      "text": "Computers find each other by IP addresses, long strings of numbers that are hard to remember and can change over time.",
+      "start": 5.959,
+      "end": 11.268
+    },
+    {
+      "scene": "layer1",
+      "index": 0,
+      "text": "DNS, the Domain Name System, works like the internet's phone book, turning a name like mozilla.org into the IP address behind it.",
+      "start": 12.168,
+      "end": 18.841
+    },
+    {
+      "scene": "layer2",
+      "index": 0,
+      "text": "First, your computer checks its own cache, a short memory of the names it looked up recently.",
+      "start": 19.741,
+      "end": 23.773
+    },
+    {
+      "scene": "layer2",
+      "index": 1,
+      "text": "If the name is not there, your computer asks a DNS server, whose whole job is matching names to addresses.",
+      "start": 24.273,
+      "end": 29.696
+    },
+    {
+      "scene": "hardest",
+      "index": 0,
+      "text": "Here is the catch, DNS servers keep each answer only for a while, then fetch a fresh copy from the authoritative server.",
+      "start": 30.596,
+      "end": 36.251
+    },
+    {
+      "scene": "hardest",
+      "index": 1,
+      "text": "So when a site moves to a new address, some servers still hand out the old one for a while.",
+      "start": 36.751,
+      "end": 40.693
+    },
+    {
+      "scene": "payoff",
+      "index": 0,
+      "text": "So DNS turns the name you type into the number your computer needs, and keeps it close so the next lookup can skip the question.",
+      "start": 41.593,
+      "end": 47.457
+    },
+    {
+      "scene": "share",
+      "index": 0,
+      "text": "Tell me in the comments whether you have ever changed your own DNS server.",
+      "start": 48.357,
+      "end": 51.739
+    }
+  ],
+  "scenes": [
+    {
+      "id": "hook",
+      "start": 0,
+      "end": 5.059
+    },
+    {
+      "id": "problem",
+      "start": 5.959,
+      "end": 11.268
+    },
+    {
+      "id": "layer1",
+      "start": 12.168,
+      "end": 18.841
+    },
+    {
+      "id": "layer2",
+      "start": 19.741,
+      "end": 29.696
+    },
+    {
+      "id": "hardest",
+      "start": 30.596,
+      "end": 40.693
+    },
+    {
+      "id": "payoff",
+      "start": 41.593,
+      "end": 47.457
+    },
+    {
+      "id": "share",
+      "start": 48.357,
+      "end": 51.739
+    }
+  ]
+}

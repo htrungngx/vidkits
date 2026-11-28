@@ -1,0 +1,109 @@
+{
+  "id": "ram-vs-rom",
+  "flow": "D",
+  "visual": [
+    "archive-plate"
+  ],
+  "language": "en",
+  "voice": {
+    "engine": "edge",
+    "voice": "en-US-BrianNeural",
+    "tempo": 1.15
+  },
+  "pause": {
+    "line": 0.5,
+    "scene": 0.9
+  },
+  "outroHold": 3,
+  "pronounce": {},
+  "spelling": {},
+  "scenes": [
+    {
+      "id": "hook",
+      "lines": [
+        {
+          "text": "A phone like the iPhone Duo lists 12 gigabytes of RAM and 256 gigabytes of storage.",
+          "fact": "f-0208"
+        },
+        {
+          "text": "Spec sheets often call that storage ROM, and one of those two labels is not quite true.",
+          "fact": "f-0205"
+        }
+      ]
+    },
+    {
+      "id": "thing1",
+      "lines": [
+        {
+          "text": "RAM is your phone's desk, where the apps you are using right now sit open.",
+          "fact": "f-0201"
+        },
+        {
+          "text": "RAM is fast, usually faster than storage.",
+          "fact": "f-0207"
+        },
+        {
+          "text": "But RAM forgets everything the moment the power goes off.",
+          "fact": "f-0202"
+        }
+      ]
+    },
+    {
+      "id": "thing2",
+      "lines": [
+        {
+          "text": "ROM is the opposite, a chip that keeps its data even with the power off.",
+          "fact": "f-0203"
+        },
+        {
+          "text": "True ROM is written at the factory, and after that nothing can change it.",
+          "fact": "f-0204"
+        }
+      ]
+    },
+    {
+      "id": "ruler",
+      "lines": [
+        {
+          "text": "Now put the two numbers from that phone side by side.",
+          "fact": "f-0208"
+        },
+        {
+          "text": "The storage is more than twenty times bigger than the RAM, 256 against 12.",
+          "fact": "f-0208"
+        }
+      ]
+    },
+    {
+      "id": "closing",
+      "lines": [
+        {
+          "text": "But the storage on your phone is not read-only at all, because it is flash memory.",
+          "fact": "f-0205"
+        },
+        {
+          "text": "Flash gets erased and rewritten, and that is exactly how a new photo gets saved.",
+          "fact": "f-0206"
+        }
+      ]
+    },
+    {
+      "id": "payoff",
+      "lines": [
+        {
+          "text": "So the 12 decides how much stays open at once, and the 256 decides how much you can keep.",
+          "fact": "f-0201"
+        }
+      ]
+    },
+    {
+      "id": "share",
+      "lines": [
+        {
+          "text": "Send this to the friend who still thinks more ROM makes a phone faster.",
+          "claim": false
+        }
+      ]
+    }
+  ]
+}

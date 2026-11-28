@@ -1,0 +1,117 @@
+{
+  "id": "duo-vs-fold8",
+  "flow": "D",
+  "visual": [
+    "illustrated-scene"
+  ],
+  "language": "en",
+  "voice": {
+    "engine": "say",
+    "voice": "Samantha",
+    "tempo": 1.1
+  },
+  "pause": {
+    "line": 0.5,
+    "scene": 0.9
+  },
+  "outroHold": 3,
+  "pronounce": {},
+  "spelling": {},
+  "scenes": [
+    {
+      "id": "hook",
+      "lines": [
+        {
+          "text": "Two thousand dollars now buys a phone that unfolds into a small tablet.",
+          "fact": "f-0101"
+        },
+        {
+          "text": "So which one deserves your pocket, the iPhone Duo or the Galaxy Z Fold 8?",
+          "claim": false
+        }
+      ]
+    },
+    {
+      "id": "thing1",
+      "lines": [
+        {
+          "text": "The iPhone Duo opens into a 7.6 inch screen, and it starts at $1,999.",
+          "fact": "f-0101"
+        },
+        {
+          "text": "On paper, the iPhone looks like the safe pick for most people.",
+          "claim": false
+        }
+      ]
+    },
+    {
+      "id": "thing2",
+      "lines": [
+        {
+          "text": "The Galaxy Z Fold 8 opens into the exact same 7.6 inch screen.",
+          "fact": "f-0107"
+        },
+        {
+          "text": "And the Fold 8 starts at $1,899, so it costs one hundred dollars less.",
+          "fact": "f-0102"
+        }
+      ]
+    },
+    {
+      "id": "ruler",
+      "lines": [
+        {
+          "text": "Now put both phones on a kitchen scale and watch the numbers.",
+          "claim": false
+        },
+        {
+          "text": "The iPhone Duo weighs 254 grams.",
+          "fact": "f-0103"
+        },
+        {
+          "text": "The Galaxy Z Fold 8 weighs just 201 grams, so the Duo puts fifty three extra grams in your hand all day.",
+          "fact": "f-0104"
+        },
+        {
+          "text": "Folded shut, the Fold 8 is 9.7 millimeters thick, and the Duo is 11.3.",
+          "fact": "f-0106"
+        }
+      ]
+    },
+    {
+      "id": "closing",
+      "lines": [
+        {
+          "text": "But the iPhone Duo hides its fold better, because reviewers say its matte screen makes the crease almost vanish.",
+          "fact": "f-0108"
+        },
+        {
+          "text": "The Duo is also sealed against dust, while the Fold 8 is not.",
+          "fact": "f-0109"
+        }
+      ]
+    },
+    {
+      "id": "payoff",
+      "lines": [
+        {
+          "text": "And for two thousand dollars, neither phone gives you a real zoom lens.",
+          "fact": "f-0110"
+        },
+        {
+          "text": "So the real choice is simple, a lighter phone or a cleaner screen.",
+          "claim": false
+        }
+      ]
+    },
+    {
+      "id": "share",
+      "lines": [
+        {
+          "text": "Send this to the friend who is about to spend two grand on a folding phone.",
+          "claim": false
+        }
+      ]
+    }
+  ]
+}

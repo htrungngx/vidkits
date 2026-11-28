@@ -1,0 +1,895 @@
+[
+  {
+    "id": "f-0001",
+    "claim": "Sunlight looks white, but it is made up of all the colours of the rainbow",
+    "value": "white light = all colours",
+    "status": "verified",
+    "sources": [
+      "s-0001"
+    ],
+    "checkedAt": "2026-11-05",
+    "usedIn": [
+      {
+        "video": "example",
+        "scenes": [
+          "hook",
+          "problem"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f-0002",
+    "claim": "Blue light travels in shorter waves than red light",
+    "value": "blue wavelength < red wavelength",
+    "status": "verified",
+    "sources": [
+      "s-0001"
+    ],
+    "checkedAt": "2026-11-05",
+    "usedIn": [
+      {
+        "video": "example",
+        "scenes": [
+          "layer1"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f-0003",
+    "claim": "The gas molecules in the air scatter blue light in all directions more than the other colours, which is why the sky looks blue most of the time",
+    "value": "blue is scattered most",
+    "status": "verified",
+    "sources": [
+      "s-0001"
+    ],
+    "checkedAt": "2026-11-05",
+    "usedIn": [
+      {
+        "video": "example",
+        "scenes": [
+          "layer2",
+          "hardest"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f-0004",
+    "claim": "Near the horizon the sky looks lighter blue or white, because that light has passed through more air and its blue has been scattered many times in many directions",
+    "value": "horizon sky paler than overhead",
+    "status": "verified",
+    "sources": [
+      "s-0001"
+    ],
+    "checkedAt": "2026-11-05",
+    "usedIn": [
+      {
+        "video": "example",
+        "scenes": [
+          "payoff"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f-0101",
+    "claim": "The iPhone Duo starts at $1,999 in the US for 256GB",
+    "value": "$1,999",
+    "status": "verified",
+    "sources": [
+      "s-0105",
+      "s-0103"
+    ],
+    "checkedAt": "2026-11-26",
+    "usedIn": [
+      {
+        "video": "duo-vs-fold8",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-0102",
+    "claim": "The Galaxy Z Fold 8 starts at $1,899.99 at Samsung in the US for 256GB",
+    "value": "$1,899.99",
+    "status": "verified",
+    "sources": [
+      "s-0104"
+    ],
+    "checkedAt": "2026-11-26",
+    "usedIn": [
+      {
+        "video": "duo-vs-fold8",
+        "scenes": []
+      }
+    ],
+    "caveat": "Launch price; Black Friday deals were lower at the time of checking"
+  },
+  {
+    "id": "f-0103",
+    "claim": "The iPhone Duo weighs 254 grams",
+    "value": "254 g",
+    "status": "verified",
+    "sources": [
+      "s-0101",
+      "s-0103",
+      "s-0105"
+    ],
+    "checkedAt": "2026-11-26",
+    "usedIn": [
+      {
+        "video": "duo-vs-fold8",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-0104",
+    "claim": "The Galaxy Z Fold 8 weighs 201 grams",
+    "value": "201 g",
+    "status": "verified",
+    "sources": [
+      "s-0102",
+      "s-0103"
+    ],
+    "checkedAt": "2026-11-26",
+    "usedIn": [
+      {
+        "video": "duo-vs-fold8",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-0105",
+    "claim": "Folded, the iPhone Duo is 11.3 mm thick",
+    "value": "11.3 mm",
+    "status": "verified",
+    "sources": [
+      "s-0101",
+      "s-0103"
+    ],
+    "checkedAt": "2026-11-26",
+    "usedIn": [
+      {
+        "video": "duo-vs-fold8",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-0106",
+    "claim": "Folded, the Galaxy Z Fold 8 is 9.7 mm thick",
+    "value": "9.7 mm",
+    "status": "verified",
+    "sources": [
+      "s-0103"
+    ],
+    "checkedAt": "2026-11-26",
+    "usedIn": [
+      {
+        "video": "duo-vs-fold8",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-0107",
+    "claim": "Both phones have a 7.6-inch inner screen",
+    "value": "7.6 in",
+    "status": "verified",
+    "sources": [
+      "s-0101",
+      "s-0102"
+    ],
+    "checkedAt": "2026-11-26",
+    "usedIn": [
+      {
+        "video": "duo-vs-fold8",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-0108",
+    "claim": "Reviewers found the iPhone Duo's crease less noticeable than the Galaxy Z Fold 8's, thanks to its matte nano-texture screen",
+    "value": "Duo crease less visible",
+    "status": "verified",
+    "sources": [
+      "s-0105",
+      "s-0103"
+    ],
+    "checkedAt": "2026-11-26",
+    "usedIn": [
+      {
+        "video": "duo-vs-fold8",
+        "scenes": []
+      }
+    ],
+    "caveat": "Reviewer opinion, not a measurement; Tom's Guide also calls the Fold 8 crease much less noticeable than before"
+  },
+  {
+    "id": "f-0109",
+    "claim": "The iPhone Duo is IP68 dust-tight and water resistant; the Galaxy Z Fold 8 is IP48 and not dust resistant",
+    "value": "IP68 vs IP48",
+    "status": "verified",
+    "sources": [
+      "s-0101",
+      "s-0102",
+      "s-0104"
+    ],
+    "checkedAt": "2026-11-26",
+    "usedIn": [
+      {
+        "video": "duo-vs-fold8",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-0110",
+    "claim": "Neither the iPhone Duo nor the Galaxy Z Fold 8 has a telephoto camera",
+    "value": "no telephoto",
+    "status": "verified",
+    "sources": [
+      "s-0103",
+      "s-0104",
+      "s-0102"
+    ],
+    "checkedAt": "2026-11-26",
+    "usedIn": [
+      {
+        "video": "duo-vs-fold8",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-0111",
+    "claim": "The iPhone Duo has no Face ID and uses a side fingerprint sensor",
+    "value": "no Face ID",
+    "status": "verified",
+    "sources": [
+      "s-0103",
+      "s-0101"
+    ],
+    "checkedAt": "2026-11-26",
+    "usedIn": [
+      {
+        "video": "duo-vs-fold8",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-0201",
+    "claim": "RAM holds the working data and code a computer is using right now, and can be read and changed in any order",
+    "value": "working memory",
+    "status": "verified",
+    "sources": [
+      "s-0201"
+    ],
+    "checkedAt": "2026-11-26",
+    "usedIn": [
+      {
+        "video": "ram-vs-rom",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-0202",
+    "claim": "Most general-purpose RAM is volatile: its stored data is lost when the power is removed",
+    "value": "volatile",
+    "status": "verified",
+    "sources": [
+      "s-0201",
+      "s-0204"
+    ],
+    "checkedAt": "2026-11-26",
+    "usedIn": [
+      {
+        "video": "ram-vs-rom",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-0203",
+    "claim": "ROM is non-volatile: it keeps its data with the power off, and is used for firmware",
+    "value": "non-volatile",
+    "status": "verified",
+    "sources": [
+      "s-0202"
+    ],
+    "checkedAt": "2026-11-26",
+    "usedIn": [
+      {
+        "video": "ram-vs-rom",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-0204",
+    "claim": "Strictly, data in read-only memory cannot be electronically changed after the chip is made",
+    "value": "read-only",
+    "status": "verified",
+    "sources": [
+      "s-0202"
+    ],
+    "checkedAt": "2026-11-26",
+    "usedIn": [
+      {
+        "video": "ram-vs-rom",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-0205",
+    "claim": "In phone talk, 'ROM' means the place where software and data are stored, which is usually flash memory",
+    "value": "phone ROM = flash",
+    "status": "verified",
+    "sources": [
+      "s-0202"
+    ],
+    "checkedAt": "2026-11-26",
+    "usedIn": [
+      {
+        "video": "ram-vs-rom",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-0206",
+    "claim": "Flash memory can be electrically erased and rewritten, and NAND flash is the general storage in smartphones",
+    "value": "rewritable",
+    "status": "verified",
+    "sources": [
+      "s-0203"
+    ],
+    "checkedAt": "2026-11-26",
+    "usedIn": [
+      {
+        "video": "ram-vs-rom",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-0207",
+    "claim": "RAM is usually faster than mass storage",
+    "value": "faster",
+    "status": "verified",
+    "sources": [
+      "s-0204"
+    ],
+    "caveat": "The source's example of mass storage is a hard disk; for phones, RAM is still faster than flash, but no number is claimed",
+    "checkedAt": "2026-11-26",
+    "usedIn": [
+      {
+        "video": "ram-vs-rom",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-0208",
+    "claim": "The base iPhone Duo has 12GB of RAM and 256GB of storage",
+    "value": "12GB / 256GB",
+    "status": "verified",
+    "sources": [
+      "s-0101"
+    ],
+    "checkedAt": "2026-11-26",
+    "usedIn": [
+      {
+        "video": "ram-vs-rom",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-0301",
+    "claim": "Apps can work on one machine and fail on another because the machines differ; containers package an app with everything it needs, so it runs the same way on every machine that has Docker",
+    "value": "same on every machine",
+    "status": "verified",
+    "sources": [
+      "s-0302"
+    ],
+    "checkedAt": "2026-11-26",
+    "usedIn": [
+      {
+        "video": "docker-vs-kubernetes",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-0302",
+    "claim": "A Docker image is a package of everything a container needs to start: OS files, the language runtime, the app's dependencies and code, and settings",
+    "value": "image = everything to start",
+    "status": "verified",
+    "sources": [
+      "s-0302"
+    ],
+    "checkedAt": "2026-11-26",
+    "usedIn": [
+      {
+        "video": "docker-vs-kubernetes",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-0303",
+    "claim": "Kubernetes is an open source platform for managing containerized workloads and services",
+    "value": "manages containers",
+    "status": "verified",
+    "sources": [
+      "s-0301"
+    ],
+    "checkedAt": "2026-11-26",
+    "usedIn": [
+      {
+        "video": "docker-vs-kubernetes",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-0304",
+    "claim": "The name Kubernetes comes from Greek, meaning helmsman or pilot",
+    "value": "helmsman",
+    "status": "verified",
+    "sources": [
+      "s-0301"
+    ],
+    "checkedAt": "2026-11-26",
+    "usedIn": [
+      {
+        "video": "docker-vs-kubernetes",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-0305",
+    "claim": "K8s is an abbreviation from counting the eight letters between the K and the s",
+    "value": "8 letters",
+    "status": "verified",
+    "sources": [
+      "s-0301"
+    ],
+    "checkedAt": "2026-11-26",
+    "usedIn": [
+      {
+        "video": "docker-vs-kubernetes",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-0306",
+    "claim": "Google open sourced the Kubernetes project in 2014",
+    "value": "2014",
+    "status": "verified",
+    "sources": [
+      "s-0301"
+    ],
+    "checkedAt": "2026-11-26",
+    "usedIn": [
+      {
+        "video": "docker-vs-kubernetes",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-0307",
+    "claim": "Kubernetes restarts containers that fail, replaces containers, and kills containers that don't respond to the user's health check",
+    "value": "self-healing",
+    "status": "verified",
+    "sources": [
+      "s-0301"
+    ],
+    "checkedAt": "2026-11-26",
+    "usedIn": [
+      {
+        "video": "docker-vs-kubernetes",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-0308",
+    "claim": "Kubernetes does not deploy source code and does not build your application",
+    "value": "doesn't build",
+    "status": "verified",
+    "sources": [
+      "s-0301"
+    ],
+    "checkedAt": "2026-11-26",
+    "usedIn": [
+      {
+        "video": "docker-vs-kubernetes",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-0309",
+    "claim": "Kubernetes stopped using Docker as its container runtime (dockershim removed), but Docker-built images still run in Kubernetes clusters",
+    "value": "Docker images still work",
+    "status": "verified",
+    "sources": [
+      "s-0303"
+    ],
+    "checkedAt": "2026-11-26",
+    "usedIn": [
+      {
+        "video": "docker-vs-kubernetes",
+        "scenes": []
+      }
+    ],
+    "caveat": "Docker Engine as the node runtime was removed; images built with docker build are unaffected"
+  },
+  {
+    "id": "f-0310",
+    "claim": "Kubernetes can fit containers onto a cluster of nodes using how much CPU and memory each container needs",
+    "value": "bin packing",
+    "status": "verified",
+    "sources": [
+      "s-0301"
+    ],
+    "checkedAt": "2026-11-26",
+    "usedIn": [
+      {
+        "video": "docker-vs-kubernetes",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-0401",
+    "claim": "Git is a version control system that tracks changes to files and records a history of your changes",
+    "value": "version control",
+    "status": "verified",
+    "sources": [
+      "s-0403",
+      "s-0402"
+    ],
+    "checkedAt": "2026-11-27",
+    "usedIn": [
+      {
+        "video": "git-vs-github",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-0402",
+    "claim": "GitHub is based on Git; it hosts Git projects (repositories) in the cloud and adds planning and collaboration tools",
+    "value": "hosts Git repos",
+    "status": "verified",
+    "sources": [
+      "s-0403"
+    ],
+    "checkedAt": "2026-11-27",
+    "usedIn": [
+      {
+        "video": "git-vs-github",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-0403",
+    "claim": "Most Git operations need only local files; you have the project's entire history on your local disk and can commit while offline",
+    "value": "works offline",
+    "status": "verified",
+    "sources": [
+      "s-0402"
+    ],
+    "checkedAt": "2026-11-27",
+    "usedIn": [
+      {
+        "video": "git-vs-github",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-0404",
+    "claim": "Git was created in 2005 by the Linux kernel community, in particular Linus Torvalds, after the free-of-charge status of BitKeeper was revoked",
+    "value": "2005",
+    "status": "verified",
+    "sources": [
+      "s-0401"
+    ],
+    "checkedAt": "2026-11-27",
+    "usedIn": [
+      {
+        "video": "git-vs-github",
+        "scenes": []
+      }
+    ],
+    "cutReason": "owner 2026-11-27: no history (birth years, inventors) in this channel's videos (§3d rule 0)"
+  },
+  {
+    "id": "f-0405",
+    "claim": "Without version control, many people copy files into another directory; this is common but error prone: it is easy to write to the wrong file or copy over files you don't mean to",
+    "value": "copying folders is error prone",
+    "status": "verified",
+    "sources": [
+      "s-0406"
+    ],
+    "checkedAt": "2026-11-27",
+    "usedIn": [
+      {
+        "video": "git-vs-github",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-0406",
+    "claim": "Version control records changes to files over time so you can recall specific versions later",
+    "value": "recall any version",
+    "status": "verified",
+    "sources": [
+      "s-0406"
+    ],
+    "checkedAt": "2026-11-27",
+    "usedIn": [
+      {
+        "video": "git-vs-github",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-0501",
+    "claim": "Continuous integration means frequently committing code to a shared repository; committing more often detects errors sooner and reduces the amount of code to debug when finding an error",
+    "value": "commit often, errors sooner",
+    "status": "verified",
+    "sources": [
+      "s-0501"
+    ],
+    "checkedAt": "2026-11-27",
+    "usedIn": [
+      {
+        "video": "what-is-cicd",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-0502",
+    "claim": "With CI, each commit can be built and tested automatically (linters, security checks, functional tests) to make sure it doesn't introduce errors",
+    "value": "test every commit",
+    "status": "verified",
+    "sources": [
+      "s-0501"
+    ],
+    "checkedAt": "2026-11-27",
+    "usedIn": [
+      {
+        "video": "what-is-cicd",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-0503",
+    "claim": "Frequent commits make it easier to merge changes from different members of a team",
+    "value": "easier merges",
+    "status": "verified",
+    "sources": [
+      "s-0501"
+    ],
+    "checkedAt": "2026-11-27",
+    "usedIn": [
+      {
+        "video": "what-is-cicd",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-0504",
+    "claim": "Continuous deployment uses automation to publish and deploy software updates; the code is automatically built and tested before deployment",
+    "value": "automated deploy",
+    "status": "verified",
+    "sources": [
+      "s-0502"
+    ],
+    "checkedAt": "2026-11-27",
+    "usedIn": [
+      {
+        "video": "what-is-cicd",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-0505",
+    "claim": "Continuous Delivery means you are able to deploy frequently (push-button, any time) but may choose not to; Continuous Deployment means every change goes through the pipeline and automatically gets put into production",
+    "value": "delivery vs deployment",
+    "status": "verified",
+    "sources": [
+      "s-0503"
+    ],
+    "checkedAt": "2026-11-27",
+    "usedIn": [
+      {
+        "video": "what-is-cicd",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-0601",
+    "claim": "A virtual machine isolates software by pretending to be a whole computer; every VM boots its own complete operating system, including its own kernel, on a hypervisor",
+    "value": "VM = whole computer",
+    "status": "verified",
+    "sources": [
+      "s-0302"
+    ],
+    "checkedAt": "2026-11-27",
+    "usedIn": [
+      {
+        "video": "containers-vs-vms",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-0602",
+    "claim": "A container is an isolated process with its own filesystem; every container on a machine shares that machine's kernel and carries only its app and the files it needs",
+    "value": "shares the kernel",
+    "status": "verified",
+    "sources": [
+      "s-0302"
+    ],
+    "checkedAt": "2026-11-27",
+    "usedIn": [
+      {
+        "video": "containers-vs-vms",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-0603",
+    "claim": "With no operating system to boot, a container starts in about a second, and one machine can run many of them",
+    "value": "about a second",
+    "status": "verified",
+    "sources": [
+      "s-0302"
+    ],
+    "checkedAt": "2026-11-27",
+    "usedIn": [
+      {
+        "video": "containers-vs-vms",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-0604",
+    "claim": "A VM's isolation is stronger: containers sharing a kernel are separated by that kernel, while VMs are separated by the hardware boundary the hypervisor creates",
+    "value": "VM isolation stronger",
+    "status": "verified",
+    "sources": [
+      "s-0302"
+    ],
+    "checkedAt": "2026-11-27",
+    "usedIn": [
+      {
+        "video": "containers-vs-vms",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-0605",
+    "claim": "In practice both are used: cloud servers are usually VMs that run many containers each",
+    "value": "VMs running containers",
+    "status": "verified",
+    "sources": [
+      "s-0302"
+    ],
+    "checkedAt": "2026-11-27",
+    "usedIn": [
+      {
+        "video": "containers-vs-vms",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-0701",
+    "claim": "DNS's main job is translating human-friendly domain names (such as mozilla.org) into numeric IP addresses; this is a DNS lookup",
+    "value": "name → IP",
+    "status": "verified",
+    "sources": [
+      "s-0701"
+    ],
+    "checkedAt": "2026-11-28",
+    "usedIn": [
+      {
+        "video": "what-is-dns",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-0702",
+    "claim": "IP addresses are hard to remember and might change over time; human-readable domain names solve that",
+    "value": "IPs hard to remember",
+    "status": "verified",
+    "sources": [
+      "s-0702"
+    ],
+    "checkedAt": "2026-11-28",
+    "usedIn": [
+      {
+        "video": "what-is-dns",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-0703",
+    "claim": "When you type a domain, your browser first asks your computer whether it already knows the IP address, using a local DNS cache",
+    "value": "local cache first",
+    "status": "verified",
+    "sources": [
+      "s-0702"
+    ],
+    "checkedAt": "2026-11-28",
+    "usedIn": [
+      {
+        "video": "what-is-dns",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-0704",
+    "claim": "If the computer does not know the IP, it asks a DNS server, whose job is to tell it which IP address matches each registered domain name",
+    "value": "ask a DNS server",
+    "status": "verified",
+    "sources": [
+      "s-0702"
+    ],
+    "checkedAt": "2026-11-28",
+    "usedIn": [
+      {
+        "video": "what-is-dns",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-0705",
+    "claim": "Each DNS server stores a domain's information for some time, then it is invalidated and refreshed from an authoritative server, so updates take time to reach every server",
+    "value": "cached for a while",
+    "status": "verified",
+    "sources": [
+      "s-0702"
+    ],
+    "checkedAt": "2026-11-28",
+    "usedIn": [
+      {
+        "video": "what-is-dns",
+        "scenes": []
+      }
+    ]
+  }
+]

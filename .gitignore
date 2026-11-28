@@ -1,0 +1,28 @@
+node_modules/
+out/
+.cache/
+.briefs/
+public/audio/
+# Recorded voice and cut takes, rebuilt by `bun run cut <id>` (§5j)
+public/footage/
+.env
+.env.*
+!.env.example
+.DS_Store
+*.log
+
+# Satellite mosaics are rebuilt by `bun run satellite <id>`
+public/img/sat/*
+!public/img/sat/README.md
+
+# VieNeu TTS Python env (scripts/lib/engines/vieneu.ts)
+.venv-vieneu/
+__pycache__/
+
+# Page captures, rebuilt by `bun run capture <id> <url>`
+public/capture/
+
+# Music files stay local (licence unverified or not redistributable)
+public/music/*.mp3
+public/music/*.beats.json
+.venv-edge/

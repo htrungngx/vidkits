@@ -1,0 +1,96 @@
+{
+  "id": "what-is-dns",
+  "flow": "H",
+  "visual": [
+    "illustrated-scene"
+  ],
+  "language": "en",
+  "voice": {
+    "engine": "edge",
+    "voice": "en-US-BrianNeural",
+    "tempo": 1.15
+  },
+  "pause": {
+    "line": 0.5,
+    "scene": 0.9
+  },
+  "outroHold": 2.5,
+  "pronounce": {
+    "DNS": "D N S",
+    "IP": "I P"
+  },
+  "spelling": {},
+  "scenes": [
+    {
+      "id": "hook",
+      "lines": [
+        {
+          "text": "You never type an IP address, yet every website you open needs one, and DNS is what finds it for you.",
+          "fact": "f-0701"
+        }
+      ]
+    },
+    {
+      "id": "problem",
+      "lines": [
+        {
+          "text": "Computers find each other by IP addresses, long strings of numbers that are hard to remember and can change over time.",
+          "fact": "f-0702"
+        }
+      ]
+    },
+    {
+      "id": "layer1",
+      "lines": [
+        {
+          "text": "DNS, the Domain Name System, works like the internet's phone book, turning a name like mozilla.org into the IP address behind it.",
+          "fact": "f-0701"
+        }
+      ]
+    },
+    {
+      "id": "layer2",
+      "lines": [
+        {
+          "text": "First, your computer checks its own cache, a short memory of the names it looked up recently.",
+          "fact": "f-0703"
+        },
+        {
+          "text": "If the name is not there, your computer asks a DNS server, whose whole job is matching names to addresses.",
+          "fact": "f-0704"
+        }
+      ]
+    },
+    {
+      "id": "hardest",
+      "lines": [
+        {
+          "text": "Here is the catch, DNS servers keep each answer only for a while, then fetch a fresh copy from the authoritative server.",
+          "fact": "f-0705"
+        },
+        {
+          "text": "So when a site moves to a new address, some servers still hand out the old one for a while.",
+          "fact": "f-0705"
+        }
+      ]
+    },
+    {
+      "id": "payoff",
+      "lines": [
+        {
+          "text": "So DNS turns the name you type into the number your computer needs, and keeps it close so the next lookup can skip the question.",
+          "fact": "f-0703"
+        }
+      ]
+    },
+    {
+      "id": "share",
+      "lines": [
+        {
+          "text": "Tell me in the comments whether you have ever changed your own DNS server.",
+          "claim": false
+        }
+      ]
+    }
+  ]
+}

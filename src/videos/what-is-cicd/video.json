@@ -1,0 +1,9 @@
+{
+  "format": "portrait",
+  "mode": "short",
+  "palette": "rose",
+  "outro": {
+    "cta": "for more tech in 60 seconds",
+    "next": "Containers vs VMs"
+  }
+}

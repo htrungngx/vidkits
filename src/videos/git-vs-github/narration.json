@@ -1,0 +1,101 @@
+{
+  "id": "git-vs-github",
+  "flow": "D",
+  "visual": [
+    "illustrated-scene"
+  ],
+  "language": "en",
+  "voice": {
+    "engine": "edge",
+    "voice": "en-US-BrianNeural",
+    "tempo": 1.15
+  },
+  "pause": {
+    "line": 0.5,
+    "scene": 0.9
+  },
+  "outroHold": 2.5,
+  "pronounce": {},
+  "spelling": {},
+  "scenes": [
+    {
+      "id": "hook",
+      "lines": [
+        {
+          "text": "Git and GitHub are not the same thing, and only one of them works with no internet at all.",
+          "fact": "f-0403"
+        }
+      ]
+    },
+    {
+      "id": "thing1",
+      "lines": [
+        {
+          "text": "Without version control, you copy your project into folders like final and final two, and sooner or later you overwrite the wrong one.",
+          "fact": "f-0405"
+        },
+        {
+          "text": "Git fixes that by recording every change you make, so you can jump back to any earlier version.",
+          "fact": "f-0406"
+        }
+      ]
+    },
+    {
+      "id": "thing2",
+      "lines": [
+        {
+          "text": "But Git lives on your own computer, so how does the rest of your team get your changes?",
+          "fact": "f-0403"
+        },
+        {
+          "text": "GitHub hosts your Git projects in the cloud, so the whole team can share their work in one place.",
+          "fact": "f-0402"
+        }
+      ]
+    },
+    {
+      "id": "ruler",
+      "lines": [
+        {
+          "text": "Now unplug the internet and watch what happens to each one.",
+          "claim": false
+        },
+        {
+          "text": "Git keeps working, because the entire history of your project sits right there on your own disk.",
+          "fact": "f-0403"
+        },
+        {
+          "text": "You keep committing, and you upload to GitHub when the connection comes back.",
+          "fact": "f-0403"
+        }
+      ]
+    },
+    {
+      "id": "closing",
+      "lines": [
+        {
+          "text": "So the one that works offline is Git, and GitHub is built on top of it.",
+          "fact": "f-0402"
+        }
+      ]
+    },
+    {
+      "id": "payoff",
+      "lines": [
+        {
+          "text": "Git is the tool that tracks your code, and GitHub is a place to share what Git tracked.",
+          "fact": "f-0402"
+        }
+      ]
+    },
+    {
+      "id": "share",
+      "lines": [
+        {
+          "text": "Tell me in the comments which one you learned first, Git or GitHub.",
+          "claim": false
+        }
+      ]
+    }
+  ]
+}

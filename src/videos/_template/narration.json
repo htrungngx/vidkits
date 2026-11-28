@@ -1,0 +1,29 @@
+{
+  "id": "_template",
+  "flow": "A",
+  "visual": [],
+  "language": "en",
+  "voice": {
+    "engine": "edge",
+    "voice": "en-US-BrianNeural",
+    "tempo": 1.15
+  },
+  "pause": {
+    "line": 0.5,
+    "scene": 0.9
+  },
+  "outroHold": 2.5,
+  "pronounce": {},
+  "spelling": {},
+  "scenes": [
+    {
+      "id": "hook",
+      "lines": [
+        {
+          "text": "TODO write the hook line.",
+          "fact": ""
+        }
+      ]
+    }
+  ]
+}

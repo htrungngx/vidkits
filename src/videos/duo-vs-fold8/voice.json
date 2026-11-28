@@ -1,0 +1,1432 @@
+{
+  "hash": "caeda2787a84becf",
+  "engine": "say:Samantha",
+  "duration": 72.763,
+  "audio": "audio/duo-vs-fold8/voice.mp3",
+  "words": [
+    {
+      "text": "Two",
+      "start": 0,
+      "end": 0.189,
+      "line": 0
+    },
+    {
+      "text": "thousand",
+      "start": 0.206,
+      "end": 0.584,
+      "line": 0
+    },
+    {
+      "text": "dollars",
+      "start": 0.617,
+      "end": 0.958,
+      "line": 0
+    },
+    {
+      "text": "now",
+      "start": 0.987,
+      "end": 1.177,
+      "line": 0
+    },
+    {
+      "text": "buys",
+      "start": 1.193,
+      "end": 1.42,
+      "line": 0
+    },
+    {
+      "text": "a",
+      "start": 1.44,
+      "end": 1.553,
+      "line": 0
+    },
+    {
+      "text": "phone",
+      "start": 1.563,
+      "end": 1.828,
+      "line": 0
+    },
+    {
+      "text": "that",
+      "start": 1.851,
+      "end": 2.078,
+      "line": 0
+    },
+    {
+      "text": "unfolds",
+      "start": 2.098,
+      "end": 2.439,
+      "line": 0
+    },
+    {
+      "text": "into",
+      "start": 2.468,
+      "end": 2.696,
+      "line": 0
+    },
+    {
+      "text": "a",
+      "start": 2.715,
+      "end": 2.829,
+      "line": 0
+    },
+    {
+      "text": "small",
+      "start": 2.839,
+      "end": 3.104,
+      "line": 0
+    },
+    {
+      "text": "tablet",
+      "start": 3.127,
+      "end": 3.581,
+      "line": 0,
+      "brk": "sentence"
+    },
+    {
+      "text": "So",
+      "start": 4.12,
+      "end": 4.285,
+      "line": 1
+    },
+    {
+      "text": "which",
+      "start": 4.299,
+      "end": 4.587,
+      "line": 1
+    },
+    {
+      "text": "one",
+      "start": 4.612,
+      "end": 4.817,
+      "line": 1
+    },
+    {
+      "text": "deserves",
+      "start": 4.835,
+      "end": 5.246,
+      "line": 1
+    },
+    {
+      "text": "your",
+      "start": 5.282,
+      "end": 5.528,
+      "line": 1
+    },
+    {
+      "text": "pocket",
+      "start": 5.55,
+      "end": 5.961,
+      "line": 1,
+      "brk": "clause"
+    },
+    {
+      "text": "the",
+      "start": 5.997,
+      "end": 6.202,
+      "line": 1
+    },
+    {
+      "text": "iPhone",
+      "start": 6.22,
+      "end": 6.549,
+      "line": 1
+    },
+    {
+      "text": "Duo",
+      "start": 6.577,
+      "end": 6.783,
+      "line": 1
+    },
+    {
+      "text": "or",
+      "start": 6.801,
+      "end": 6.965,
+      "line": 1
+    },
+    {
+      "text": "the",
+      "start": 6.979,
+      "end": 7.185,
+      "line": 1
+    },
+    {
+      "text": "Galaxy",
+      "start": 7.203,
+      "end": 7.532,
+      "line": 1
+    },
+    {
+      "text": "Z",
+      "start": 7.56,
+      "end": 7.683,
+      "line": 1
+    },
+    {
+      "text": "Fold",
+      "start": 7.694,
+      "end": 7.941,
+      "line": 1
+    },
+    {
+      "text": "8",
+      "start": 7.962,
+      "end": 8.25,
+      "line": 1,
+      "brk": "sentence"
+    },
+    {
+      "text": "The",
+      "start": 9.175,
+      "end": 9.496,
+      "line": 2
+    },
+    {
+      "text": "iPhone",
+      "start": 9.524,
+      "end": 10.039,
+      "line": 2
+    },
+    {
+      "text": "Duo",
+      "start": 10.083,
+      "end": 10.405,
+      "line": 2
+    },
+    {
+      "text": "opens",
+      "start": 10.433,
+      "end": 10.883,
+      "line": 2
+    },
+    {
+      "text": "into",
+      "start": 10.922,
+      "end": 11.307,
+      "line": 2
+    },
+    {
+      "text": "a",
+      "start": 11.341,
+      "end": 11.534,
+      "line": 2
+    },
+    {
+      "text": "7.6",
+      "start": 11.551,
+      "end": 11.872,
+      "line": 2
+    },
+    {
+      "text": "inch",
+      "start": 11.9,
+      "end": 12.286,
+      "line": 2
+    },
+    {
+      "text": "screen",
+      "start": 12.319,
+      "end": 12.962,
+      "line": 2,
+      "brk": "clause"
+    },
+    {
+      "text": "and",
+      "start": 13.018,
+      "end": 13.339,
+      "line": 2
+    },
+    {
+      "text": "it",
+      "start": 13.367,
+      "end": 13.625,
+      "line": 2
+    },
+    {
+      "text": "starts",
+      "start": 13.647,
+      "end": 14.161,
+      "line": 2
+    },
+    {
+      "text": "at",
+      "start": 14.206,
+      "end": 14.463,
+      "line": 2
+    },
+    {
+      "text": "$1,999",
+      "start": 14.485,
+      "end": 15.257,
+      "line": 2,
+      "brk": "sentence"
+    },
+    {
+      "text": "On",
+      "start": 15.824,
+      "end": 15.976,
+      "line": 3
+    },
+    {
+      "text": "paper",
+      "start": 15.989,
+      "end": 16.331,
+      "line": 3,
+      "brk": "clause"
+    },
+    {
+      "text": "the",
+      "start": 16.361,
+      "end": 16.551,
+      "line": 3
+    },
+    {
+      "text": "iPhone",
+      "start": 16.567,
+      "end": 16.871,
+      "line": 3
+    },
+    {
+      "text": "looks",
+      "start": 16.898,
+      "end": 17.164,
+      "line": 3
+    },
+    {
+      "text": "like",
+      "start": 17.187,
+      "end": 17.415,
+      "line": 3
+    },
+    {
+      "text": "the",
+      "start": 17.435,
+      "end": 17.625,
+      "line": 3
+    },
+    {
+      "text": "safe",
+      "start": 17.641,
+      "end": 17.869,
+      "line": 3
+    },
+    {
+      "text": "pick",
+      "start": 17.889,
+      "end": 18.117,
+      "line": 3
+    },
+    {
+      "text": "for",
+      "start": 18.137,
+      "end": 18.327,
+      "line": 3
+    },
+    {
+      "text": "most",
+      "start": 18.344,
+      "end": 18.572,
+      "line": 3
+    },
+    {
+      "text": "people",
+      "start": 18.591,
+      "end": 19.047,
+      "line": 3,
+      "brk": "sentence"
+    },
+    {
+      "text": "The",
+      "start": 19.987,
+      "end": 20.23,
+      "line": 4
+    },
+    {
+      "text": "Galaxy",
+      "start": 20.251,
+      "end": 20.64,
+      "line": 4
+    },
+    {
+      "text": "Z",
+      "start": 20.674,
+      "end": 20.819,
+      "line": 4
+    },
+    {
+      "text": "Fold",
+      "start": 20.832,
+      "end": 21.124,
+      "line": 4
+    },
+    {
+      "text": "8",
+      "start": 21.149,
+      "end": 21.295,
+      "line": 4
+    },
+    {
+      "text": "opens",
+      "start": 21.307,
+      "end": 21.648,
+      "line": 4
+    },
+    {
+      "text": "into",
+      "start": 21.677,
+      "end": 21.969,
+      "line": 4
+    },
+    {
+      "text": "the",
+      "start": 21.994,
+      "end": 22.237,
+      "line": 4
+    },
+    {
+      "text": "exact",
+      "start": 22.258,
+      "end": 22.598,
+      "line": 4
+    },
+    {
+      "text": "same",
+      "start": 22.628,
+      "end": 22.919,
+      "line": 4
+    },
+    {
+      "text": "7.6",
+      "start": 22.945,
+      "end": 23.188,
+      "line": 4
+    },
+    {
+      "text": "inch",
+      "start": 23.209,
+      "end": 23.5,
+      "line": 4
+    },
+    {
+      "text": "screen",
+      "start": 23.526,
+      "end": 24.109,
+      "line": 4,
+      "brk": "sentence"
+    },
+    {
+      "text": "And",
+      "start": 24.659,
+      "end": 24.95,
+      "line": 5
+    },
+    {
+      "text": "the",
+      "start": 24.975,
+      "end": 25.266,
+      "line": 5
+    },
+    {
+      "text": "Fold",
+      "start": 25.291,
+      "end": 25.64,
+      "line": 5
+    },
+    {
+      "text": "8",
+      "start": 25.67,
+      "end": 25.845,
+      "line": 5
+    },
+    {
+      "text": "starts",
+      "start": 25.86,
+      "end": 26.325,
+      "line": 5
+    },
+    {
+      "text": "at",
+      "start": 26.365,
+      "end": 26.598,
+      "line": 5
+    },
+    {
+      "text": "$1,899",
+      "start": 26.618,
+      "end": 27.199,
+      "line": 5,
+      "brk": "clause"
+    },
+    {
+      "text": "so",
+      "start": 27.25,
+      "end": 27.482,
+      "line": 5
+    },
+    {
+      "text": "it",
+      "start": 27.502,
+      "end": 27.735,
+      "line": 5
+    },
+    {
+      "text": "costs",
+      "start": 27.755,
+      "end": 28.162,
+      "line": 5
+    },
+    {
+      "text": "one",
+      "start": 28.197,
+      "end": 28.488,
+      "line": 5
+    },
+    {
+      "text": "hundred",
+      "start": 28.513,
+      "end": 29.036,
+      "line": 5
+    },
+    {
+      "text": "dollars",
+      "start": 29.082,
+      "end": 29.605,
+      "line": 5
+    },
+    {
+      "text": "less",
+      "start": 29.65,
+      "end": 30.231,
+      "line": 5,
+      "brk": "sentence"
+    },
+    {
+      "text": "Now",
+      "start": 31.182,
+      "end": 31.359,
+      "line": 6
+    },
+    {
+      "text": "put",
+      "start": 31.374,
+      "end": 31.551,
+      "line": 6
+    },
+    {
+      "text": "both",
+      "start": 31.566,
+      "end": 31.779,
+      "line": 6
+    },
+    {
+      "text": "phones",
+      "start": 31.797,
+      "end": 32.08,
+      "line": 6
+    },
+    {
+      "text": "on",
+      "start": 32.105,
+      "end": 32.246,
+      "line": 6
+    },
+    {
+      "text": "a",
+      "start": 32.258,
+      "end": 32.364,
+      "line": 6
+    },
+    {
+      "text": "kitchen",
+      "start": 32.374,
+      "end": 32.692,
+      "line": 6
+    },
+    {
+      "text": "scale",
+      "start": 32.72,
+      "end": 32.967,
+      "line": 6
+    },
+    {
+      "text": "and",
+      "start": 32.989,
+      "end": 33.166,
+      "line": 6
+    },
+    {
+      "text": "watch",
+      "start": 33.181,
+      "end": 33.429,
+      "line": 6
+    },
+    {
+      "text": "the",
+      "start": 33.45,
+      "end": 33.627,
+      "line": 6
+    },
+    {
+      "text": "numbers",
+      "start": 33.642,
+      "end": 34.102,
+      "line": 6,
+      "brk": "sentence"
+    },
+    {
+      "text": "The",
+      "start": 34.642,
+      "end": 34.928,
+      "line": 7
+    },
+    {
+      "text": "iPhone",
+      "start": 34.953,
+      "end": 35.41,
+      "line": 7
+    },
+    {
+      "text": "Duo",
+      "start": 35.45,
+      "end": 35.735,
+      "line": 7
+    },
+    {
+      "text": "weighs",
+      "start": 35.76,
+      "end": 36.217,
+      "line": 7
+    },
+    {
+      "text": "254",
+      "start": 36.257,
+      "end": 36.543,
+      "line": 7
+    },
+    {
+      "text": "grams",
+      "start": 36.568,
+      "end": 37.196,
+      "line": 7,
+      "brk": "sentence"
+    },
+    {
+      "text": "The",
+      "start": 37.751,
+      "end": 37.972,
+      "line": 8
+    },
+    {
+      "text": "Galaxy",
+      "start": 37.991,
+      "end": 38.344,
+      "line": 8
+    },
+    {
+      "text": "Z",
+      "start": 38.375,
+      "end": 38.507,
+      "line": 8
+    },
+    {
+      "text": "Fold",
+      "start": 38.519,
+      "end": 38.783,
+      "line": 8
+    },
+    {
+      "text": "8",
+      "start": 38.807,
+      "end": 38.939,
+      "line": 8
+    },
+    {
+      "text": "weighs",
+      "start": 38.95,
+      "end": 39.304,
+      "line": 8
+    },
+    {
+      "text": "just",
+      "start": 39.334,
+      "end": 39.599,
+      "line": 8
+    },
+    {
+      "text": "201",
+      "start": 39.622,
+      "end": 39.843,
+      "line": 8
+    },
+    {
+      "text": "grams",
+      "start": 39.862,
+      "end": 40.259,
+      "line": 8,
+      "brk": "clause"
+    },
+    {
+      "text": "so",
+      "start": 40.294,
+      "end": 40.47,
+      "line": 8
+    },
+    {
+      "text": "the",
+      "start": 40.486,
+      "end": 40.706,
+      "line": 8
+    },
+    {
+      "text": "Duo",
+      "start": 40.726,
+      "end": 40.946,
+      "line": 8
+    },
+    {
+      "text": "puts",
+      "start": 40.965,
+      "end": 41.23,
+      "line": 8
+    },
+    {
+      "text": "fifty",
+      "start": 41.253,
+      "end": 41.562,
+      "line": 8
+    },
+    {
+      "text": "three",
+      "start": 41.589,
+      "end": 41.898,
+      "line": 8
+    },
+    {
+      "text": "extra",
+      "start": 41.925,
+      "end": 42.234,
+      "line": 8
+    },
+    {
+      "text": "grams",
+      "start": 42.261,
+      "end": 42.57,
+      "line": 8
+    },
+    {
+      "text": "in",
+      "start": 42.597,
+      "end": 42.773,
+      "line": 8
+    },
+    {
+      "text": "your",
+      "start": 42.789,
+      "end": 43.053,
+      "line": 8
+    },
+    {
+      "text": "hand",
+      "start": 43.076,
+      "end": 43.341,
+      "line": 8
+    },
+    {
+      "text": "all",
+      "start": 43.364,
+      "end": 43.585,
+      "line": 8
+    },
+    {
+      "text": "day",
+      "start": 43.604,
+      "end": 44.001,
+      "line": 8,
+      "brk": "sentence"
+    },
+    {
+      "text": "Folded",
+      "start": 44.536,
+      "end": 44.955,
+      "line": 9
+    },
+    {
+      "text": "shut",
+      "start": 44.991,
+      "end": 45.41,
+      "line": 9,
+      "brk": "clause"
+    },
+    {
+      "text": "the",
+      "start": 45.446,
+      "end": 45.708,
+      "line": 9
+    },
+    {
+      "text": "Fold",
+      "start": 45.731,
+      "end": 46.045,
+      "line": 9
+    },
+    {
+      "text": "8",
+      "start": 46.072,
+      "end": 46.229,
+      "line": 9
+    },
+    {
+      "text": "is",
+      "start": 46.243,
+      "end": 46.452,
+      "line": 9
+    },
+    {
+      "text": "9.7",
+      "start": 46.47,
+      "end": 46.732,
+      "line": 9
+    },
+    {
+      "text": "millimeters",
+      "start": 46.755,
+      "end": 47.435,
+      "line": 9
+    },
+    {
+      "text": "thick",
+      "start": 47.494,
+      "end": 47.965,
+      "line": 9,
+      "brk": "clause"
+    },
+    {
+      "text": "and",
+      "start": 48.006,
+      "end": 48.268,
+      "line": 9
+    },
+    {
+      "text": "the",
+      "start": 48.291,
+      "end": 48.552,
+      "line": 9
+    },
+    {
+      "text": "Duo",
+      "start": 48.575,
+      "end": 48.837,
+      "line": 9
+    },
+    {
+      "text": "is",
+      "start": 48.859,
+      "end": 49.069,
+      "line": 9
+    },
+    {
+      "text": "11.3",
+      "start": 49.087,
+      "end": 49.61,
+      "line": 9,
+      "brk": "sentence"
+    },
+    {
+      "text": "But",
+      "start": 50.556,
+      "end": 50.744,
+      "line": 10
+    },
+    {
+      "text": "the",
+      "start": 50.76,
+      "end": 50.949,
+      "line": 10
+    },
+    {
+      "text": "iPhone",
+      "start": 50.965,
+      "end": 51.266,
+      "line": 10
+    },
+    {
+      "text": "Duo",
+      "start": 51.292,
+      "end": 51.481,
+      "line": 10
+    },
+    {
+      "text": "hides",
+      "start": 51.497,
+      "end": 51.761,
+      "line": 10
+    },
+    {
+      "text": "its",
+      "start": 51.784,
+      "end": 51.972,
+      "line": 10
+    },
+    {
+      "text": "fold",
+      "start": 51.988,
+      "end": 52.214,
+      "line": 10
+    },
+    {
+      "text": "better",
+      "start": 52.234,
+      "end": 52.61,
+      "line": 10,
+      "brk": "clause"
+    },
+    {
+      "text": "because",
+      "start": 52.643,
+      "end": 52.982,
+      "line": 10
+    },
+    {
+      "text": "reviewers",
+      "start": 53.011,
+      "end": 53.425,
+      "line": 10
+    },
+    {
+      "text": "say",
+      "start": 53.461,
+      "end": 53.65,
+      "line": 10
+    },
+    {
+      "text": "its",
+      "start": 53.666,
+      "end": 53.854,
+      "line": 10
+    },
+    {
+      "text": "matte",
+      "start": 53.871,
+      "end": 54.134,
+      "line": 10
+    },
+    {
+      "text": "screen",
+      "start": 54.157,
+      "end": 54.458,
+      "line": 10
+    },
+    {
+      "text": "makes",
+      "start": 54.484,
+      "end": 54.748,
+      "line": 10
+    },
+    {
+      "text": "the",
+      "start": 54.771,
+      "end": 54.959,
+      "line": 10
+    },
+    {
+      "text": "crease",
+      "start": 54.976,
+      "end": 55.277,
+      "line": 10
+    },
+    {
+      "text": "almost",
+      "start": 55.303,
+      "end": 55.604,
+      "line": 10
+    },
+    {
+      "text": "vanish",
+      "start": 55.63,
+      "end": 56.082,
+      "line": 10,
+      "brk": "sentence"
+    },
+    {
+      "text": "The",
+      "start": 56.621,
+      "end": 56.819,
+      "line": 11
+    },
+    {
+      "text": "Duo",
+      "start": 56.836,
+      "end": 57.033,
+      "line": 11
+    },
+    {
+      "text": "is",
+      "start": 57.05,
+      "end": 57.208,
+      "line": 11
+    },
+    {
+      "text": "also",
+      "start": 57.221,
+      "end": 57.458,
+      "line": 11
+    },
+    {
+      "text": "sealed",
+      "start": 57.478,
+      "end": 57.794,
+      "line": 11
+    },
+    {
+      "text": "against",
+      "start": 57.821,
+      "end": 58.176,
+      "line": 11
+    },
+    {
+      "text": "dust",
+      "start": 58.207,
+      "end": 58.522,
+      "line": 11,
+      "brk": "clause"
+    },
+    {
+      "text": "while",
+      "start": 58.55,
+      "end": 58.825,
+      "line": 11
+    },
+    {
+      "text": "the",
+      "start": 58.849,
+      "end": 59.047,
+      "line": 11
+    },
+    {
+      "text": "Fold",
+      "start": 59.064,
+      "end": 59.3,
+      "line": 11
+    },
+    {
+      "text": "8",
+      "start": 59.321,
+      "end": 59.439,
+      "line": 11
+    },
+    {
+      "text": "is",
+      "start": 59.449,
+      "end": 59.607,
+      "line": 11
+    },
+    {
+      "text": "not",
+      "start": 59.621,
+      "end": 59.975,
+      "line": 11,
+      "brk": "sentence"
+    },
+    {
+      "text": "And",
+      "start": 60.906,
+      "end": 61.09,
+      "line": 12
+    },
+    {
+      "text": "for",
+      "start": 61.106,
+      "end": 61.29,
+      "line": 12
+    },
+    {
+      "text": "two",
+      "start": 61.306,
+      "end": 61.49,
+      "line": 12
+    },
+    {
+      "text": "thousand",
+      "start": 61.506,
+      "end": 61.873,
+      "line": 12
+    },
+    {
+      "text": "dollars",
+      "start": 61.905,
+      "end": 62.31,
+      "line": 12,
+      "brk": "clause"
+    },
+    {
+      "text": "neither",
+      "start": 62.345,
+      "end": 62.676,
+      "line": 12
+    },
+    {
+      "text": "phone",
+      "start": 62.704,
+      "end": 62.962,
+      "line": 12
+    },
+    {
+      "text": "gives",
+      "start": 62.984,
+      "end": 63.241,
+      "line": 12
+    },
+    {
+      "text": "you",
+      "start": 63.264,
+      "end": 63.448,
+      "line": 12
+    },
+    {
+      "text": "a",
+      "start": 63.464,
+      "end": 63.574,
+      "line": 12
+    },
+    {
+      "text": "real",
+      "start": 63.584,
+      "end": 63.804,
+      "line": 12
+    },
+    {
+      "text": "zoom",
+      "start": 63.823,
+      "end": 64.044,
+      "line": 12
+    },
+    {
+      "text": "lens",
+      "start": 64.063,
+      "end": 64.431,
+      "line": 12,
+      "brk": "sentence"
+    },
+    {
+      "text": "So",
+      "start": 64.963,
+      "end": 65.111,
+      "line": 13
+    },
+    {
+      "text": "the",
+      "start": 65.124,
+      "end": 65.31,
+      "line": 13
+    },
+    {
+      "text": "real",
+      "start": 65.326,
+      "end": 65.548,
+      "line": 13
+    },
+    {
+      "text": "choice",
+      "start": 65.568,
+      "end": 65.865,
+      "line": 13
+    },
+    {
+      "text": "is",
+      "start": 65.891,
+      "end": 66.039,
+      "line": 13
+    },
+    {
+      "text": "simple",
+      "start": 66.052,
+      "end": 66.423,
+      "line": 13,
+      "brk": "clause"
+    },
+    {
+      "text": "a",
+      "start": 66.456,
+      "end": 66.567,
+      "line": 13
+    },
+    {
+      "text": "lighter",
+      "start": 66.577,
+      "end": 66.911,
+      "line": 13
+    },
+    {
+      "text": "phone",
+      "start": 66.94,
+      "end": 67.2,
+      "line": 13
+    },
+    {
+      "text": "or",
+      "start": 67.222,
+      "end": 67.371,
+      "line": 13
+    },
+    {
+      "text": "a",
+      "start": 67.384,
+      "end": 67.495,
+      "line": 13
+    },
+    {
+      "text": "cleaner",
+      "start": 67.505,
+      "end": 67.839,
+      "line": 13
+    },
+    {
+      "text": "screen",
+      "start": 67.868,
+      "end": 68.313,
+      "line": 13,
+      "brk": "sentence"
+    },
+    {
+      "text": "Send",
+      "start": 69.252,
+      "end": 69.456,
+      "line": 14
+    },
+    {
+      "text": "this",
+      "start": 69.474,
+      "end": 69.678,
+      "line": 14
+    },
+    {
+      "text": "to",
+      "start": 69.696,
+      "end": 69.832,
+      "line": 14
+    },
+    {
+      "text": "the",
+      "start": 69.843,
+      "end": 70.013,
+      "line": 14
+    },
+    {
+      "text": "friend",
+      "start": 70.028,
+      "end": 70.3,
+      "line": 14
+    },
+    {
+      "text": "who",
+      "start": 70.324,
+      "end": 70.494,
+      "line": 14
+    },
+    {
+      "text": "is",
+      "start": 70.509,
+      "end": 70.645,
+      "line": 14
+    },
+    {
+      "text": "about",
+      "start": 70.657,
+      "end": 70.895,
+      "line": 14
+    },
+    {
+      "text": "to",
+      "start": 70.915,
+      "end": 71.051,
+      "line": 14
+    },
+    {
+      "text": "spend",
+      "start": 71.063,
+      "end": 71.301,
+      "line": 14
+    },
+    {
+      "text": "two",
+      "start": 71.322,
+      "end": 71.492,
+      "line": 14
+    },
+    {
+      "text": "grand",
+      "start": 71.507,
+      "end": 71.745,
+      "line": 14
+    },
+    {
+      "text": "on",
+      "start": 71.765,
+      "end": 71.901,
+      "line": 14
+    },
+    {
+      "text": "a",
+      "start": 71.913,
+      "end": 72.015,
+      "line": 14
+    },
+    {
+      "text": "folding",
+      "start": 72.024,
+      "end": 72.33,
+      "line": 14
+    },
+    {
+      "text": "phone",
+      "start": 72.357,
+      "end": 72.731,
+      "line": 14,
+      "brk": "sentence"
+    }
+  ],
+  "lines": [
+    {
+      "scene": "hook",
+      "index": 0,
+      "text": "Two thousand dollars now buys a phone that unfolds into a small tablet.",
+      "start": 0,
+      "end": 3.62
+    },
+    {
+      "scene": "hook",
+      "index": 1,
+      "text": "So which one deserves your pocket, the iPhone Duo or the Galaxy Z Fold 8?",
+      "start": 4.12,
+      "end": 8.275
+    },
+    {
+      "scene": "thing1",
+      "index": 0,
+      "text": "The iPhone Duo opens into a 7.6 inch screen, and it starts at $1,999.",
+      "start": 9.175,
+      "end": 15.324
+    },
+    {
+      "scene": "thing1",
+      "index": 1,
+      "text": "On paper, the iPhone looks like the safe pick for most people.",
+      "start": 15.824,
+      "end": 19.087
+    },
+    {
+      "scene": "thing2",
+      "index": 0,
+      "text": "The Galaxy Z Fold 8 opens into the exact same 7.6 inch screen.",
+      "start": 19.987,
+      "end": 24.159
+    },
+    {
+      "scene": "thing2",
+      "index": 1,
+      "text": "And the Fold 8 starts at $1,899, so it costs one hundred dollars less.",
+      "start": 24.659,
+      "end": 30.282
+    },
+    {
+      "scene": "ruler",
+      "index": 0,
+      "text": "Now put both phones on a kitchen scale and watch the numbers.",
+      "start": 31.182,
+      "end": 34.142
+    },
+    {
+      "scene": "ruler",
+      "index": 1,
+      "text": "The iPhone Duo weighs 254 grams.",
+      "start": 34.642,
+      "end": 37.251
+    },
+    {
+      "scene": "ruler",
+      "index": 2,
+      "text": "The Galaxy Z Fold 8 weighs just 201 grams, so the Duo puts fifty three extra grams in your hand all day.",
+      "start": 37.751,
+      "end": 44.036
+    },
+    {
+      "scene": "ruler",
+      "index": 3,
+      "text": "Folded shut, the Fold 8 is 9.7 millimeters thick, and the Duo is 11.3.",
+      "start": 44.536,
+      "end": 49.656
+    },
+    {
+      "scene": "closing",
+      "index": 0,
+      "text": "But the iPhone Duo hides its fold better, because reviewers say its matte screen makes the crease almost vanish.",
+      "start": 50.556,
+      "end": 56.121
+    },
+    {
+      "scene": "closing",
+      "index": 1,
+      "text": "The Duo is also sealed against dust, while the Fold 8 is not.",
+      "start": 56.621,
+      "end": 60.006
+    },
+    {
+      "scene": "payoff",
+      "index": 0,
+      "text": "And for two thousand dollars, neither phone gives you a real zoom lens.",
+      "start": 60.906,
+      "end": 64.463
+    },
+    {
+      "scene": "payoff",
+      "index": 1,
+      "text": "So the real choice is simple, a lighter phone or a cleaner screen.",
+      "start": 64.963,
+      "end": 68.352
+    },
+    {
+      "scene": "share",
+      "index": 0,
+      "text": "Send this to the friend who is about to spend two grand on a folding phone.",
+      "start": 69.252,
+      "end": 72.763
+    }
+  ],
+  "scenes": [
+    {
+      "id": "hook",
+      "start": 0,
+      "end": 8.275
+    },
+    {
+      "id": "thing1",
+      "start": 9.175,
+      "end": 19.087
+    },
+    {
+      "id": "thing2",
+      "start": 19.987,
+      "end": 30.282
+    },
+    {
+      "id": "ruler",
+      "start": 31.182,
+      "end": 49.656
+    },
+    {
+      "id": "closing",
+      "start": 50.556,
+      "end": 60.006
+    },
+    {
+      "id": "payoff",
+      "start": 60.906,
+      "end": 68.352
+    },
+    {
+      "id": "share",
+      "start": 69.252,
+      "end": 72.763
+    }
+  ]
+}

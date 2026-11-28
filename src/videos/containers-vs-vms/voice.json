@@ -1,0 +1,1064 @@
+{
+  "hash": "d60fa7e820086811",
+  "engine": "edge:en-US-BrianNeural",
+  "duration": 46.631,
+  "audio": "audio/containers-vs-vms/voice.mp3",
+  "words": [
+    {
+      "text": "A",
+      "start": 0,
+      "end": 0.109,
+      "line": 0
+    },
+    {
+      "text": "container",
+      "start": 0.118,
+      "end": 0.518,
+      "line": 0
+    },
+    {
+      "text": "starts",
+      "start": 0.553,
+      "end": 0.843,
+      "line": 0
+    },
+    {
+      "text": "in",
+      "start": 0.868,
+      "end": 1.014,
+      "line": 0
+    },
+    {
+      "text": "about",
+      "start": 1.026,
+      "end": 1.28,
+      "line": 0
+    },
+    {
+      "text": "a",
+      "start": 1.303,
+      "end": 1.412,
+      "line": 0
+    },
+    {
+      "text": "second",
+      "start": 1.421,
+      "end": 1.784,
+      "line": 0,
+      "brk": "clause"
+    },
+    {
+      "text": "a",
+      "start": 1.816,
+      "end": 1.925,
+      "line": 0
+    },
+    {
+      "text": "virtual",
+      "start": 1.934,
+      "end": 2.261,
+      "line": 0
+    },
+    {
+      "text": "machine",
+      "start": 2.289,
+      "end": 2.616,
+      "line": 0
+    },
+    {
+      "text": "boots",
+      "start": 2.645,
+      "end": 2.899,
+      "line": 0
+    },
+    {
+      "text": "a",
+      "start": 2.921,
+      "end": 3.03,
+      "line": 0
+    },
+    {
+      "text": "whole",
+      "start": 3.039,
+      "end": 3.294,
+      "line": 0
+    },
+    {
+      "text": "operating",
+      "start": 3.316,
+      "end": 3.715,
+      "line": 0
+    },
+    {
+      "text": "system",
+      "start": 3.75,
+      "end": 4.113,
+      "line": 0,
+      "brk": "clause"
+    },
+    {
+      "text": "so",
+      "start": 4.145,
+      "end": 4.29,
+      "line": 0
+    },
+    {
+      "text": "why",
+      "start": 4.302,
+      "end": 4.484,
+      "line": 0
+    },
+    {
+      "text": "does",
+      "start": 4.5,
+      "end": 4.718,
+      "line": 0
+    },
+    {
+      "text": "the",
+      "start": 4.737,
+      "end": 4.918,
+      "line": 0
+    },
+    {
+      "text": "cloud",
+      "start": 4.934,
+      "end": 5.188,
+      "line": 0
+    },
+    {
+      "text": "still",
+      "start": 5.21,
+      "end": 5.465,
+      "line": 0
+    },
+    {
+      "text": "run",
+      "start": 5.487,
+      "end": 5.668,
+      "line": 0
+    },
+    {
+      "text": "on",
+      "start": 5.684,
+      "end": 5.829,
+      "line": 0
+    },
+    {
+      "text": "VMs",
+      "start": 5.842,
+      "end": 6.169,
+      "line": 0,
+      "brk": "sentence"
+    },
+    {
+      "text": "A",
+      "start": 7.097,
+      "end": 7.162,
+      "line": 1
+    },
+    {
+      "text": "virtual",
+      "start": 7.173,
+      "end": 7.532,
+      "line": 1
+    },
+    {
+      "text": "machine",
+      "start": 7.543,
+      "end": 7.945,
+      "line": 1
+    },
+    {
+      "text": "isolates",
+      "start": 7.956,
+      "end": 8.391,
+      "line": 1
+    },
+    {
+      "text": "your",
+      "start": 8.401,
+      "end": 8.554,
+      "line": 1
+    },
+    {
+      "text": "app",
+      "start": 8.565,
+      "end": 8.749,
+      "line": 1
+    },
+    {
+      "text": "by",
+      "start": 8.76,
+      "end": 8.847,
+      "line": 1
+    },
+    {
+      "text": "pretending",
+      "start": 8.858,
+      "end": 9.271,
+      "line": 1
+    },
+    {
+      "text": "to",
+      "start": 9.282,
+      "end": 9.358,
+      "line": 1
+    },
+    {
+      "text": "be",
+      "start": 9.369,
+      "end": 9.467,
+      "line": 1
+    },
+    {
+      "text": "a",
+      "start": 9.478,
+      "end": 9.521,
+      "line": 1
+    },
+    {
+      "text": "whole",
+      "start": 9.532,
+      "end": 9.771,
+      "line": 1
+    },
+    {
+      "text": "computer",
+      "start": 9.782,
+      "end": 10.206,
+      "line": 1,
+      "brk": "sentence"
+    },
+    {
+      "text": "Every",
+      "start": 10.821,
+      "end": 11.06,
+      "line": 2
+    },
+    {
+      "text": "VM",
+      "start": 11.081,
+      "end": 11.217,
+      "line": 2
+    },
+    {
+      "text": "boots",
+      "start": 11.229,
+      "end": 11.468,
+      "line": 2
+    },
+    {
+      "text": "its",
+      "start": 11.488,
+      "end": 11.659,
+      "line": 2
+    },
+    {
+      "text": "own",
+      "start": 11.674,
+      "end": 11.844,
+      "line": 2
+    },
+    {
+      "text": "operating",
+      "start": 11.859,
+      "end": 12.234,
+      "line": 2
+    },
+    {
+      "text": "system",
+      "start": 12.267,
+      "end": 12.54,
+      "line": 2
+    },
+    {
+      "text": "with",
+      "start": 12.563,
+      "end": 12.768,
+      "line": 2
+    },
+    {
+      "text": "its",
+      "start": 12.786,
+      "end": 12.956,
+      "line": 2
+    },
+    {
+      "text": "own",
+      "start": 12.971,
+      "end": 13.141,
+      "line": 2
+    },
+    {
+      "text": "kernel",
+      "start": 13.156,
+      "end": 13.497,
+      "line": 2,
+      "brk": "clause"
+    },
+    {
+      "text": "the",
+      "start": 13.527,
+      "end": 13.697,
+      "line": 2
+    },
+    {
+      "text": "core",
+      "start": 13.712,
+      "end": 13.917,
+      "line": 2
+    },
+    {
+      "text": "that",
+      "start": 13.935,
+      "end": 14.139,
+      "line": 2
+    },
+    {
+      "text": "talks",
+      "start": 14.157,
+      "end": 14.396,
+      "line": 2
+    },
+    {
+      "text": "to",
+      "start": 14.417,
+      "end": 14.553,
+      "line": 2
+    },
+    {
+      "text": "the",
+      "start": 14.565,
+      "end": 14.735,
+      "line": 2
+    },
+    {
+      "text": "hardware",
+      "start": 14.75,
+      "end": 15.228,
+      "line": 2,
+      "brk": "sentence"
+    },
+    {
+      "text": "A",
+      "start": 16.169,
+      "end": 16.226,
+      "line": 3
+    },
+    {
+      "text": "container",
+      "start": 16.236,
+      "end": 16.595,
+      "line": 3
+    },
+    {
+      "text": "skips",
+      "start": 16.606,
+      "end": 16.921,
+      "line": 3
+    },
+    {
+      "text": "all",
+      "start": 16.932,
+      "end": 17.073,
+      "line": 3
+    },
+    {
+      "text": "of",
+      "start": 17.084,
+      "end": 17.139,
+      "line": 3
+    },
+    {
+      "text": "that",
+      "start": 17.15,
+      "end": 17.356,
+      "line": 3,
+      "brk": "clause"
+    },
+    {
+      "text": "because",
+      "start": 17.378,
+      "end": 17.606,
+      "line": 3
+    },
+    {
+      "text": "a",
+      "start": 17.617,
+      "end": 17.66,
+      "line": 3
+    },
+    {
+      "text": "container",
+      "start": 17.671,
+      "end": 18.128,
+      "line": 3
+    },
+    {
+      "text": "is",
+      "start": 18.139,
+      "end": 18.302,
+      "line": 3
+    },
+    {
+      "text": "just",
+      "start": 18.313,
+      "end": 18.497,
+      "line": 3
+    },
+    {
+      "text": "an",
+      "start": 18.508,
+      "end": 18.693,
+      "line": 3
+    },
+    {
+      "text": "isolated",
+      "start": 18.704,
+      "end": 19.16,
+      "line": 3
+    },
+    {
+      "text": "process",
+      "start": 19.171,
+      "end": 19.617,
+      "line": 3
+    },
+    {
+      "text": "with",
+      "start": 19.628,
+      "end": 19.758,
+      "line": 3
+    },
+    {
+      "text": "its",
+      "start": 19.769,
+      "end": 19.867,
+      "line": 3
+    },
+    {
+      "text": "own",
+      "start": 19.91,
+      "end": 20.095,
+      "line": 3
+    },
+    {
+      "text": "files",
+      "start": 20.106,
+      "end": 20.617,
+      "line": 3,
+      "brk": "sentence"
+    },
+    {
+      "text": "Every",
+      "start": 21.175,
+      "end": 21.362,
+      "line": 4
+    },
+    {
+      "text": "container",
+      "start": 21.373,
+      "end": 21.873,
+      "line": 4
+    },
+    {
+      "text": "on",
+      "start": 21.884,
+      "end": 21.96,
+      "line": 4
+    },
+    {
+      "text": "the",
+      "start": 21.971,
+      "end": 22.025,
+      "line": 4
+    },
+    {
+      "text": "machine",
+      "start": 22.036,
+      "end": 22.33,
+      "line": 4
+    },
+    {
+      "text": "shares",
+      "start": 22.341,
+      "end": 22.689,
+      "line": 4
+    },
+    {
+      "text": "that",
+      "start": 22.699,
+      "end": 22.83,
+      "line": 4
+    },
+    {
+      "text": "same",
+      "start": 22.841,
+      "end": 23.091,
+      "line": 4
+    },
+    {
+      "text": "kernel",
+      "start": 23.102,
+      "end": 23.449,
+      "line": 4,
+      "brk": "sentence"
+    },
+    {
+      "text": "With",
+      "start": 24.459,
+      "end": 24.579,
+      "line": 5
+    },
+    {
+      "text": "no",
+      "start": 24.59,
+      "end": 24.84,
+      "line": 5
+    },
+    {
+      "text": "operating",
+      "start": 24.861,
+      "end": 25.253,
+      "line": 5
+    },
+    {
+      "text": "system",
+      "start": 25.264,
+      "end": 25.59,
+      "line": 5
+    },
+    {
+      "text": "to",
+      "start": 25.6,
+      "end": 25.698,
+      "line": 5
+    },
+    {
+      "text": "boot",
+      "start": 25.709,
+      "end": 26.024,
+      "line": 5,
+      "brk": "clause"
+    },
+    {
+      "text": "a",
+      "start": 26.122,
+      "end": 26.166,
+      "line": 5
+    },
+    {
+      "text": "container",
+      "start": 26.177,
+      "end": 26.568,
+      "line": 5
+    },
+    {
+      "text": "starts",
+      "start": 26.579,
+      "end": 26.927,
+      "line": 5
+    },
+    {
+      "text": "in",
+      "start": 26.937,
+      "end": 27.035,
+      "line": 5
+    },
+    {
+      "text": "about",
+      "start": 27.046,
+      "end": 27.242,
+      "line": 5
+    },
+    {
+      "text": "a",
+      "start": 27.253,
+      "end": 27.285,
+      "line": 5
+    },
+    {
+      "text": "second",
+      "start": 27.296,
+      "end": 27.72,
+      "line": 5,
+      "brk": "clause"
+    },
+    {
+      "text": "and",
+      "start": 27.764,
+      "end": 27.927,
+      "line": 5
+    },
+    {
+      "text": "one",
+      "start": 27.937,
+      "end": 28.1,
+      "line": 5
+    },
+    {
+      "text": "machine",
+      "start": 28.111,
+      "end": 28.47,
+      "line": 5
+    },
+    {
+      "text": "can",
+      "start": 28.481,
+      "end": 28.677,
+      "line": 5
+    },
+    {
+      "text": "run",
+      "start": 28.687,
+      "end": 28.872,
+      "line": 5
+    },
+    {
+      "text": "many",
+      "start": 28.883,
+      "end": 29.1,
+      "line": 5
+    },
+    {
+      "text": "of",
+      "start": 29.111,
+      "end": 29.177,
+      "line": 5
+    },
+    {
+      "text": "them",
+      "start": 29.187,
+      "end": 29.372,
+      "line": 5,
+      "brk": "sentence"
+    },
+    {
+      "text": "But",
+      "start": 30.374,
+      "end": 30.568,
+      "line": 6
+    },
+    {
+      "text": "the",
+      "start": 30.585,
+      "end": 30.778,
+      "line": 6
+    },
+    {
+      "text": "VM",
+      "start": 30.795,
+      "end": 30.95,
+      "line": 6
+    },
+    {
+      "text": "wins",
+      "start": 30.963,
+      "end": 31.196,
+      "line": 6
+    },
+    {
+      "text": "on",
+      "start": 31.216,
+      "end": 31.371,
+      "line": 6
+    },
+    {
+      "text": "isolation",
+      "start": 31.384,
+      "end": 31.887,
+      "line": 6,
+      "brk": "clause"
+    },
+    {
+      "text": "because",
+      "start": 31.931,
+      "end": 32.28,
+      "line": 6
+    },
+    {
+      "text": "containers",
+      "start": 32.31,
+      "end": 32.774,
+      "line": 6
+    },
+    {
+      "text": "are",
+      "start": 32.815,
+      "end": 33.008,
+      "line": 6
+    },
+    {
+      "text": "separated",
+      "start": 33.025,
+      "end": 33.451,
+      "line": 6
+    },
+    {
+      "text": "only",
+      "start": 33.488,
+      "end": 33.72,
+      "line": 6
+    },
+    {
+      "text": "by",
+      "start": 33.74,
+      "end": 33.895,
+      "line": 6
+    },
+    {
+      "text": "the",
+      "start": 33.909,
+      "end": 34.102,
+      "line": 6
+    },
+    {
+      "text": "kernel",
+      "start": 34.119,
+      "end": 34.429,
+      "line": 6
+    },
+    {
+      "text": "they",
+      "start": 34.456,
+      "end": 34.688,
+      "line": 6
+    },
+    {
+      "text": "share",
+      "start": 34.708,
+      "end": 35.056,
+      "line": 6,
+      "brk": "clause"
+    },
+    {
+      "text": "while",
+      "start": 35.087,
+      "end": 35.358,
+      "line": 6
+    },
+    {
+      "text": "VMs",
+      "start": 35.381,
+      "end": 35.575,
+      "line": 6
+    },
+    {
+      "text": "sit",
+      "start": 35.592,
+      "end": 35.785,
+      "line": 6
+    },
+    {
+      "text": "behind",
+      "start": 35.802,
+      "end": 36.112,
+      "line": 6
+    },
+    {
+      "text": "a",
+      "start": 36.139,
+      "end": 36.255,
+      "line": 6
+    },
+    {
+      "text": "hardware",
+      "start": 36.265,
+      "end": 36.652,
+      "line": 6
+    },
+    {
+      "text": "boundary",
+      "start": 36.686,
+      "end": 37.228,
+      "line": 6,
+      "brk": "sentence"
+    },
+    {
+      "text": "So",
+      "start": 38.175,
+      "end": 38.324,
+      "line": 7
+    },
+    {
+      "text": "in",
+      "start": 38.337,
+      "end": 38.487,
+      "line": 7
+    },
+    {
+      "text": "practice",
+      "start": 38.5,
+      "end": 38.874,
+      "line": 7
+    },
+    {
+      "text": "you",
+      "start": 38.907,
+      "end": 39.094,
+      "line": 7
+    },
+    {
+      "text": "use",
+      "start": 39.11,
+      "end": 39.297,
+      "line": 7
+    },
+    {
+      "text": "both",
+      "start": 39.313,
+      "end": 39.613,
+      "line": 7,
+      "brk": "clause"
+    },
+    {
+      "text": "and",
+      "start": 39.639,
+      "end": 39.826,
+      "line": 7
+    },
+    {
+      "text": "most",
+      "start": 39.842,
+      "end": 40.066,
+      "line": 7
+    },
+    {
+      "text": "cloud",
+      "start": 40.086,
+      "end": 40.348,
+      "line": 7
+    },
+    {
+      "text": "servers",
+      "start": 40.371,
+      "end": 40.707,
+      "line": 7
+    },
+    {
+      "text": "are",
+      "start": 40.737,
+      "end": 40.924,
+      "line": 7
+    },
+    {
+      "text": "VMs",
+      "start": 40.94,
+      "end": 41.127,
+      "line": 7
+    },
+    {
+      "text": "running",
+      "start": 41.143,
+      "end": 41.48,
+      "line": 7
+    },
+    {
+      "text": "many",
+      "start": 41.509,
+      "end": 41.734,
+      "line": 7
+    },
+    {
+      "text": "containers",
+      "start": 41.753,
+      "end": 42.202,
+      "line": 7
+    },
+    {
+      "text": "each",
+      "start": 42.241,
+      "end": 42.615,
+      "line": 7,
+      "brk": "sentence"
+    },
+    {
+      "text": "Tell",
+      "start": 43.548,
+      "end": 43.689,
+      "line": 8
+    },
+    {
+      "text": "me",
+      "start": 43.7,
+      "end": 43.776,
+      "line": 8
+    },
+    {
+      "text": "in",
+      "start": 43.787,
+      "end": 43.863,
+      "line": 8
+    },
+    {
+      "text": "the",
+      "start": 43.874,
+      "end": 43.939,
+      "line": 8
+    },
+    {
+      "text": "comments",
+      "start": 43.95,
+      "end": 44.341,
+      "line": 8
+    },
+    {
+      "text": "whether",
+      "start": 44.352,
+      "end": 44.591,
+      "line": 8
+    },
+    {
+      "text": "you",
+      "start": 44.602,
+      "end": 44.733,
+      "line": 8
+    },
+    {
+      "text": "run",
+      "start": 44.744,
+      "end": 44.939,
+      "line": 8
+    },
+    {
+      "text": "containers",
+      "start": 44.95,
+      "end": 45.45,
+      "line": 8
+    },
+    {
+      "text": "on",
+      "start": 45.461,
+      "end": 45.602,
+      "line": 8
+    },
+    {
+      "text": "your",
+      "start": 45.613,
+      "end": 45.776,
+      "line": 8
+    },
+    {
+      "text": "own",
+      "start": 45.787,
+      "end": 45.961,
+      "line": 8
+    },
+    {
+      "text": "laptop",
+      "start": 45.972,
+      "end": 46.363,
+      "line": 8
+    },
+    {
+      "text": "yet",
+      "start": 46.374,
+      "end": 46.548,
+      "line": 8,
+      "brk": "sentence"
+    }
+  ],
+  "lines": [
+    {
+      "scene": "hook",
+      "index": 0,
+      "text": "A container starts in about a second, a virtual machine boots a whole operating system, so why does the cloud still run on VMs?",
+      "start": 0,
+      "end": 6.197
+    },
+    {
+      "scene": "thing1",
+      "index": 0,
+      "text": "A virtual machine isolates your app by pretending to be a whole computer.",
+      "start": 7.097,
+      "end": 10.321
+    },
+    {
+      "scene": "thing1",
+      "index": 1,
+      "text": "Every VM boots its own operating system with its own kernel, the core that talks to the hardware.",
+      "start": 10.821,
+      "end": 15.269
+    },
+    {
+      "scene": "thing2",
+      "index": 0,
+      "text": "A container skips all of that, because a container is just an isolated process with its own files.",
+      "start": 16.169,
+      "end": 20.675
+    },
+    {
+      "scene": "thing2",
+      "index": 1,
+      "text": "Every container on the machine shares that same kernel.",
+      "start": 21.175,
+      "end": 23.559
+    },
+    {
+      "scene": "ruler",
+      "index": 0,
+      "text": "With no operating system to boot, a container starts in about a second, and one machine can run many of them.",
+      "start": 24.459,
+      "end": 29.474
+    },
+    {
+      "scene": "closing",
+      "index": 0,
+      "text": "But the VM wins on isolation, because containers are separated only by the kernel they share, while VMs sit behind a hardware boundary.",
+      "start": 30.374,
+      "end": 37.275
+    },
+    {
+      "scene": "payoff",
+      "index": 0,
+      "text": "So in practice you use both, and most cloud servers are VMs running many containers each.",
+      "start": 38.175,
+      "end": 42.648
+    },
+    {
+      "scene": "share",
+      "index": 0,
+      "text": "Tell me in the comments whether you run containers on your own laptop yet.",
+      "start": 43.548,
+      "end": 46.631
+    }
+  ],
+  "scenes": [
+    {
+      "id": "hook",
+      "start": 0,
+      "end": 6.197
+    },
+    {
+      "id": "thing1",
+      "start": 7.097,
+      "end": 15.269
+    },
+    {
+      "id": "thing2",
+      "start": 16.169,
+      "end": 23.559
+    },
+    {
+      "id": "ruler",
+      "start": 24.459,
+      "end": 29.474
+    },
+    {
+      "id": "closing",
+      "start": 30.374,
+      "end": 37.275
+    },
+    {
+      "id": "payoff",
+      "start": 38.175,
+      "end": 42.648
+    },
+    {
+      "id": "share",
+      "start": 43.548,
+      "end": 46.631
+    }
+  ]
+}

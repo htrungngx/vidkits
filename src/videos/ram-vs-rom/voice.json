@@ -1,0 +1,1258 @@
+{
+  "hash": "116f9224a6c105f8",
+  "engine": "edge:en-US-BrianNeural",
+  "duration": 53.805,
+  "audio": "audio/ram-vs-rom/voice.mp3",
+  "words": [
+    {
+      "text": "A",
+      "start": 0,
+      "end": 0.065,
+      "line": 0
+    },
+    {
+      "text": "phone",
+      "start": 0.076,
+      "end": 0.326,
+      "line": 0
+    },
+    {
+      "text": "like",
+      "start": 0.337,
+      "end": 0.5,
+      "line": 0
+    },
+    {
+      "text": "the",
+      "start": 0.511,
+      "end": 0.576,
+      "line": 0
+    },
+    {
+      "text": "iPhone",
+      "start": 0.587,
+      "end": 1.098,
+      "line": 0
+    },
+    {
+      "text": "Duo",
+      "start": 1.109,
+      "end": 1.37,
+      "line": 0
+    },
+    {
+      "text": "lists",
+      "start": 1.38,
+      "end": 1.685,
+      "line": 0
+    },
+    {
+      "text": "12",
+      "start": 1.696,
+      "end": 1.989,
+      "line": 0
+    },
+    {
+      "text": "gigabytes",
+      "start": 2,
+      "end": 2.457,
+      "line": 0
+    },
+    {
+      "text": "of",
+      "start": 2.467,
+      "end": 2.554,
+      "line": 0
+    },
+    {
+      "text": "RAM",
+      "start": 2.565,
+      "end": 2.859,
+      "line": 0
+    },
+    {
+      "text": "and",
+      "start": 2.88,
+      "end": 3,
+      "line": 0
+    },
+    {
+      "text": "256",
+      "start": 3.011,
+      "end": 4.163,
+      "line": 0
+    },
+    {
+      "text": "gigabytes",
+      "start": 4.174,
+      "end": 4.652,
+      "line": 0
+    },
+    {
+      "text": "of",
+      "start": 4.663,
+      "end": 4.728,
+      "line": 0
+    },
+    {
+      "text": "storage",
+      "start": 4.739,
+      "end": 5.207,
+      "line": 0,
+      "brk": "sentence"
+    },
+    {
+      "text": "Spec",
+      "start": 5.801,
+      "end": 6.04,
+      "line": 1
+    },
+    {
+      "text": "sheets",
+      "start": 6.051,
+      "end": 6.312,
+      "line": 1
+    },
+    {
+      "text": "often",
+      "start": 6.334,
+      "end": 6.627,
+      "line": 1
+    },
+    {
+      "text": "call",
+      "start": 6.638,
+      "end": 6.877,
+      "line": 1
+    },
+    {
+      "text": "that",
+      "start": 6.888,
+      "end": 7.03,
+      "line": 1
+    },
+    {
+      "text": "storage",
+      "start": 7.04,
+      "end": 7.421,
+      "line": 1
+    },
+    {
+      "text": "ROM",
+      "start": 7.432,
+      "end": 7.693,
+      "line": 1,
+      "brk": "clause"
+    },
+    {
+      "text": "and",
+      "start": 7.79,
+      "end": 7.91,
+      "line": 1
+    },
+    {
+      "text": "one",
+      "start": 7.921,
+      "end": 8.04,
+      "line": 1
+    },
+    {
+      "text": "of",
+      "start": 8.051,
+      "end": 8.106,
+      "line": 1
+    },
+    {
+      "text": "those",
+      "start": 8.117,
+      "end": 8.28,
+      "line": 1
+    },
+    {
+      "text": "two",
+      "start": 8.29,
+      "end": 8.519,
+      "line": 1
+    },
+    {
+      "text": "labels",
+      "start": 8.53,
+      "end": 8.888,
+      "line": 1
+    },
+    {
+      "text": "is",
+      "start": 8.91,
+      "end": 9.03,
+      "line": 1
+    },
+    {
+      "text": "not",
+      "start": 9.04,
+      "end": 9.258,
+      "line": 1
+    },
+    {
+      "text": "quite",
+      "start": 9.269,
+      "end": 9.475,
+      "line": 1
+    },
+    {
+      "text": "true",
+      "start": 9.486,
+      "end": 9.78,
+      "line": 1,
+      "brk": "sentence"
+    },
+    {
+      "text": "RAM",
+      "start": 10.778,
+      "end": 10.963,
+      "line": 2
+    },
+    {
+      "text": "is",
+      "start": 10.974,
+      "end": 11.061,
+      "line": 2
+    },
+    {
+      "text": "your",
+      "start": 11.072,
+      "end": 11.169,
+      "line": 2
+    },
+    {
+      "text": "phone's",
+      "start": 11.18,
+      "end": 11.528,
+      "line": 2
+    },
+    {
+      "text": "desk",
+      "start": 11.539,
+      "end": 11.876,
+      "line": 2,
+      "brk": "clause"
+    },
+    {
+      "text": "where",
+      "start": 11.974,
+      "end": 12.115,
+      "line": 2
+    },
+    {
+      "text": "the",
+      "start": 12.126,
+      "end": 12.202,
+      "line": 2
+    },
+    {
+      "text": "apps",
+      "start": 12.213,
+      "end": 12.485,
+      "line": 2
+    },
+    {
+      "text": "you",
+      "start": 12.495,
+      "end": 12.572,
+      "line": 2
+    },
+    {
+      "text": "are",
+      "start": 12.582,
+      "end": 12.68,
+      "line": 2
+    },
+    {
+      "text": "using",
+      "start": 12.691,
+      "end": 13.028,
+      "line": 2
+    },
+    {
+      "text": "right",
+      "start": 13.039,
+      "end": 13.245,
+      "line": 2
+    },
+    {
+      "text": "now",
+      "start": 13.256,
+      "end": 13.419,
+      "line": 2
+    },
+    {
+      "text": "sit",
+      "start": 13.43,
+      "end": 13.702,
+      "line": 2
+    },
+    {
+      "text": "open",
+      "start": 13.724,
+      "end": 14.028,
+      "line": 2,
+      "brk": "sentence"
+    },
+    {
+      "text": "RAM",
+      "start": 14.626,
+      "end": 14.822,
+      "line": 3
+    },
+    {
+      "text": "is",
+      "start": 14.833,
+      "end": 14.942,
+      "line": 3
+    },
+    {
+      "text": "fast",
+      "start": 14.952,
+      "end": 15.355,
+      "line": 3,
+      "brk": "clause"
+    },
+    {
+      "text": "usually",
+      "start": 15.409,
+      "end": 15.778,
+      "line": 3
+    },
+    {
+      "text": "faster",
+      "start": 15.789,
+      "end": 16.224,
+      "line": 3
+    },
+    {
+      "text": "than",
+      "start": 16.235,
+      "end": 16.344,
+      "line": 3
+    },
+    {
+      "text": "storage",
+      "start": 16.355,
+      "end": 16.811,
+      "line": 3,
+      "brk": "sentence"
+    },
+    {
+      "text": "But",
+      "start": 17.397,
+      "end": 17.475,
+      "line": 4
+    },
+    {
+      "text": "RAM",
+      "start": 17.486,
+      "end": 17.671,
+      "line": 4
+    },
+    {
+      "text": "forgets",
+      "start": 17.682,
+      "end": 18.019,
+      "line": 4
+    },
+    {
+      "text": "everything",
+      "start": 18.084,
+      "end": 18.443,
+      "line": 4
+    },
+    {
+      "text": "the",
+      "start": 18.453,
+      "end": 18.519,
+      "line": 4
+    },
+    {
+      "text": "moment",
+      "start": 18.53,
+      "end": 18.823,
+      "line": 4
+    },
+    {
+      "text": "the",
+      "start": 18.834,
+      "end": 18.899,
+      "line": 4
+    },
+    {
+      "text": "power",
+      "start": 18.91,
+      "end": 19.258,
+      "line": 4
+    },
+    {
+      "text": "goes",
+      "start": 19.269,
+      "end": 19.497,
+      "line": 4
+    },
+    {
+      "text": "off",
+      "start": 19.508,
+      "end": 19.769,
+      "line": 4,
+      "brk": "sentence"
+    },
+    {
+      "text": "ROM",
+      "start": 20.737,
+      "end": 20.966,
+      "line": 5
+    },
+    {
+      "text": "is",
+      "start": 20.977,
+      "end": 21.085,
+      "line": 5
+    },
+    {
+      "text": "the",
+      "start": 21.096,
+      "end": 21.183,
+      "line": 5
+    },
+    {
+      "text": "opposite",
+      "start": 21.194,
+      "end": 21.629,
+      "line": 5,
+      "brk": "clause"
+    },
+    {
+      "text": "a",
+      "start": 21.683,
+      "end": 21.737,
+      "line": 5
+    },
+    {
+      "text": "chip",
+      "start": 21.748,
+      "end": 21.966,
+      "line": 5
+    },
+    {
+      "text": "that",
+      "start": 21.977,
+      "end": 22.074,
+      "line": 5
+    },
+    {
+      "text": "keeps",
+      "start": 22.085,
+      "end": 22.292,
+      "line": 5
+    },
+    {
+      "text": "its",
+      "start": 22.303,
+      "end": 22.433,
+      "line": 5
+    },
+    {
+      "text": "data",
+      "start": 22.444,
+      "end": 22.705,
+      "line": 5
+    },
+    {
+      "text": "even",
+      "start": 22.716,
+      "end": 22.944,
+      "line": 5
+    },
+    {
+      "text": "with",
+      "start": 22.955,
+      "end": 23.064,
+      "line": 5
+    },
+    {
+      "text": "the",
+      "start": 23.074,
+      "end": 23.14,
+      "line": 5
+    },
+    {
+      "text": "power",
+      "start": 23.15,
+      "end": 23.52,
+      "line": 5
+    },
+    {
+      "text": "off",
+      "start": 23.531,
+      "end": 23.737,
+      "line": 5,
+      "brk": "sentence"
+    },
+    {
+      "text": "True",
+      "start": 24.32,
+      "end": 24.507,
+      "line": 6
+    },
+    {
+      "text": "ROM",
+      "start": 24.518,
+      "end": 24.746,
+      "line": 6
+    },
+    {
+      "text": "is",
+      "start": 24.757,
+      "end": 24.887,
+      "line": 6
+    },
+    {
+      "text": "written",
+      "start": 24.898,
+      "end": 25.116,
+      "line": 6
+    },
+    {
+      "text": "at",
+      "start": 25.126,
+      "end": 25.181,
+      "line": 6
+    },
+    {
+      "text": "the",
+      "start": 25.192,
+      "end": 25.257,
+      "line": 6
+    },
+    {
+      "text": "factory",
+      "start": 25.268,
+      "end": 25.746,
+      "line": 6,
+      "brk": "clause"
+    },
+    {
+      "text": "and",
+      "start": 25.779,
+      "end": 25.942,
+      "line": 6
+    },
+    {
+      "text": "after",
+      "start": 25.952,
+      "end": 26.192,
+      "line": 6
+    },
+    {
+      "text": "that",
+      "start": 26.202,
+      "end": 26.322,
+      "line": 6
+    },
+    {
+      "text": "nothing",
+      "start": 26.333,
+      "end": 26.594,
+      "line": 6
+    },
+    {
+      "text": "can",
+      "start": 26.605,
+      "end": 26.724,
+      "line": 6
+    },
+    {
+      "text": "change",
+      "start": 26.735,
+      "end": 27.05,
+      "line": 6
+    },
+    {
+      "text": "it",
+      "start": 27.061,
+      "end": 27.148,
+      "line": 6,
+      "brk": "sentence"
+    },
+    {
+      "text": "Now",
+      "start": 28.131,
+      "end": 28.316,
+      "line": 7
+    },
+    {
+      "text": "put",
+      "start": 28.326,
+      "end": 28.489,
+      "line": 7
+    },
+    {
+      "text": "the",
+      "start": 28.5,
+      "end": 28.576,
+      "line": 7
+    },
+    {
+      "text": "two",
+      "start": 28.587,
+      "end": 28.761,
+      "line": 7
+    },
+    {
+      "text": "numbers",
+      "start": 28.772,
+      "end": 29.142,
+      "line": 7
+    },
+    {
+      "text": "from",
+      "start": 29.152,
+      "end": 29.283,
+      "line": 7
+    },
+    {
+      "text": "that",
+      "start": 29.294,
+      "end": 29.435,
+      "line": 7
+    },
+    {
+      "text": "phone",
+      "start": 29.446,
+      "end": 29.707,
+      "line": 7
+    },
+    {
+      "text": "side",
+      "start": 29.718,
+      "end": 30.022,
+      "line": 7
+    },
+    {
+      "text": "by",
+      "start": 30.033,
+      "end": 30.163,
+      "line": 7
+    },
+    {
+      "text": "side",
+      "start": 30.174,
+      "end": 30.566,
+      "line": 7,
+      "brk": "sentence"
+    },
+    {
+      "text": "The",
+      "start": 31.174,
+      "end": 31.219,
+      "line": 8
+    },
+    {
+      "text": "storage",
+      "start": 31.23,
+      "end": 31.611,
+      "line": 8
+    },
+    {
+      "text": "is",
+      "start": 31.622,
+      "end": 31.741,
+      "line": 8
+    },
+    {
+      "text": "more",
+      "start": 31.752,
+      "end": 31.948,
+      "line": 8
+    },
+    {
+      "text": "than",
+      "start": 31.959,
+      "end": 32.067,
+      "line": 8
+    },
+    {
+      "text": "twenty",
+      "start": 32.078,
+      "end": 32.372,
+      "line": 8
+    },
+    {
+      "text": "times",
+      "start": 32.382,
+      "end": 32.676,
+      "line": 8
+    },
+    {
+      "text": "bigger",
+      "start": 32.687,
+      "end": 32.98,
+      "line": 8
+    },
+    {
+      "text": "than",
+      "start": 32.991,
+      "end": 33.1,
+      "line": 8
+    },
+    {
+      "text": "the",
+      "start": 33.111,
+      "end": 33.187,
+      "line": 8
+    },
+    {
+      "text": "RAM",
+      "start": 33.198,
+      "end": 33.545,
+      "line": 8,
+      "brk": "clause"
+    },
+    {
+      "text": "256",
+      "start": 33.676,
+      "end": 34.502,
+      "line": 8
+    },
+    {
+      "text": "against",
+      "start": 34.524,
+      "end": 34.806,
+      "line": 8
+    },
+    {
+      "text": "12",
+      "start": 34.817,
+      "end": 35.165,
+      "line": 8,
+      "brk": "sentence"
+    },
+    {
+      "text": "But",
+      "start": 36.163,
+      "end": 36.209,
+      "line": 9
+    },
+    {
+      "text": "the",
+      "start": 36.22,
+      "end": 36.296,
+      "line": 9
+    },
+    {
+      "text": "storage",
+      "start": 36.306,
+      "end": 36.687,
+      "line": 9
+    },
+    {
+      "text": "on",
+      "start": 36.698,
+      "end": 36.796,
+      "line": 9
+    },
+    {
+      "text": "your",
+      "start": 36.806,
+      "end": 36.926,
+      "line": 9
+    },
+    {
+      "text": "phone",
+      "start": 36.937,
+      "end": 37.328,
+      "line": 9
+    },
+    {
+      "text": "is",
+      "start": 37.339,
+      "end": 37.502,
+      "line": 9
+    },
+    {
+      "text": "not",
+      "start": 37.513,
+      "end": 37.73,
+      "line": 9
+    },
+    {
+      "text": "read-only",
+      "start": 37.741,
+      "end": 38.122,
+      "line": 9
+    },
+    {
+      "text": "at",
+      "start": 38.133,
+      "end": 38.22,
+      "line": 9
+    },
+    {
+      "text": "all",
+      "start": 38.23,
+      "end": 38.491,
+      "line": 9,
+      "brk": "clause"
+    },
+    {
+      "text": "because",
+      "start": 38.535,
+      "end": 38.785,
+      "line": 9
+    },
+    {
+      "text": "it",
+      "start": 38.796,
+      "end": 38.872,
+      "line": 9
+    },
+    {
+      "text": "is",
+      "start": 38.883,
+      "end": 38.98,
+      "line": 9
+    },
+    {
+      "text": "flash",
+      "start": 38.991,
+      "end": 39.306,
+      "line": 9
+    },
+    {
+      "text": "memory",
+      "start": 39.317,
+      "end": 39.709,
+      "line": 9,
+      "brk": "sentence"
+    },
+    {
+      "text": "Flash",
+      "start": 40.319,
+      "end": 40.604,
+      "line": 10
+    },
+    {
+      "text": "gets",
+      "start": 40.615,
+      "end": 40.81,
+      "line": 10
+    },
+    {
+      "text": "erased",
+      "start": 40.821,
+      "end": 41.234,
+      "line": 10
+    },
+    {
+      "text": "and",
+      "start": 41.256,
+      "end": 41.397,
+      "line": 10
+    },
+    {
+      "text": "rewritten",
+      "start": 41.408,
+      "end": 41.81,
+      "line": 10,
+      "brk": "clause"
+    },
+    {
+      "text": "and",
+      "start": 41.843,
+      "end": 41.941,
+      "line": 10
+    },
+    {
+      "text": "that",
+      "start": 41.952,
+      "end": 42.071,
+      "line": 10
+    },
+    {
+      "text": "is",
+      "start": 42.082,
+      "end": 42.147,
+      "line": 10
+    },
+    {
+      "text": "exactly",
+      "start": 42.158,
+      "end": 42.615,
+      "line": 10
+    },
+    {
+      "text": "how",
+      "start": 42.626,
+      "end": 42.81,
+      "line": 10
+    },
+    {
+      "text": "a",
+      "start": 42.821,
+      "end": 42.843,
+      "line": 10
+    },
+    {
+      "text": "new",
+      "start": 42.854,
+      "end": 43.006,
+      "line": 10
+    },
+    {
+      "text": "photo",
+      "start": 43.017,
+      "end": 43.343,
+      "line": 10
+    },
+    {
+      "text": "gets",
+      "start": 43.354,
+      "end": 43.55,
+      "line": 10
+    },
+    {
+      "text": "saved",
+      "start": 43.56,
+      "end": 43.919,
+      "line": 10,
+      "brk": "sentence"
+    },
+    {
+      "text": "So",
+      "start": 44.888,
+      "end": 45.01,
+      "line": 11
+    },
+    {
+      "text": "the",
+      "start": 45.02,
+      "end": 45.107,
+      "line": 11
+    },
+    {
+      "text": "12",
+      "start": 45.118,
+      "end": 45.346,
+      "line": 11
+    },
+    {
+      "text": "decides",
+      "start": 45.357,
+      "end": 45.77,
+      "line": 11
+    },
+    {
+      "text": "how",
+      "start": 45.781,
+      "end": 45.955,
+      "line": 11
+    },
+    {
+      "text": "much",
+      "start": 45.966,
+      "end": 46.14,
+      "line": 11
+    },
+    {
+      "text": "stays",
+      "start": 46.151,
+      "end": 46.51,
+      "line": 11
+    },
+    {
+      "text": "open",
+      "start": 46.575,
+      "end": 46.803,
+      "line": 11
+    },
+    {
+      "text": "at",
+      "start": 46.814,
+      "end": 46.879,
+      "line": 11
+    },
+    {
+      "text": "once",
+      "start": 46.89,
+      "end": 47.194,
+      "line": 11,
+      "brk": "clause"
+    },
+    {
+      "text": "and",
+      "start": 47.238,
+      "end": 47.336,
+      "line": 11
+    },
+    {
+      "text": "the",
+      "start": 47.346,
+      "end": 47.423,
+      "line": 11
+    },
+    {
+      "text": "256",
+      "start": 47.433,
+      "end": 48.596,
+      "line": 11
+    },
+    {
+      "text": "decides",
+      "start": 48.607,
+      "end": 49.053,
+      "line": 11
+    },
+    {
+      "text": "how",
+      "start": 49.064,
+      "end": 49.227,
+      "line": 11
+    },
+    {
+      "text": "much",
+      "start": 49.238,
+      "end": 49.412,
+      "line": 11
+    },
+    {
+      "text": "you",
+      "start": 49.423,
+      "end": 49.499,
+      "line": 11
+    },
+    {
+      "text": "can",
+      "start": 49.51,
+      "end": 49.607,
+      "line": 11
+    },
+    {
+      "text": "keep",
+      "start": 49.618,
+      "end": 49.857,
+      "line": 11,
+      "brk": "sentence"
+    },
+    {
+      "text": "Send",
+      "start": 50.848,
+      "end": 51.055,
+      "line": 12
+    },
+    {
+      "text": "this",
+      "start": 51.066,
+      "end": 51.196,
+      "line": 12
+    },
+    {
+      "text": "to",
+      "start": 51.207,
+      "end": 51.283,
+      "line": 12
+    },
+    {
+      "text": "the",
+      "start": 51.294,
+      "end": 51.37,
+      "line": 12
+    },
+    {
+      "text": "friend",
+      "start": 51.381,
+      "end": 51.707,
+      "line": 12
+    },
+    {
+      "text": "who",
+      "start": 51.718,
+      "end": 51.816,
+      "line": 12
+    },
+    {
+      "text": "still",
+      "start": 51.826,
+      "end": 52.033,
+      "line": 12
+    },
+    {
+      "text": "thinks",
+      "start": 52.044,
+      "end": 52.261,
+      "line": 12
+    },
+    {
+      "text": "more",
+      "start": 52.272,
+      "end": 52.49,
+      "line": 12
+    },
+    {
+      "text": "ROM",
+      "start": 52.5,
+      "end": 52.674,
+      "line": 12
+    },
+    {
+      "text": "makes",
+      "start": 52.685,
+      "end": 52.892,
+      "line": 12
+    },
+    {
+      "text": "a",
+      "start": 52.903,
+      "end": 52.946,
+      "line": 12
+    },
+    {
+      "text": "phone",
+      "start": 52.957,
+      "end": 53.218,
+      "line": 12
+    },
+    {
+      "text": "faster",
+      "start": 53.229,
+      "end": 53.696,
+      "line": 12,
+      "brk": "sentence"
+    }
+  ],
+  "lines": [
+    {
+      "scene": "hook",
+      "index": 0,
+      "text": "A phone like the iPhone Duo lists 12 gigabytes of RAM and 256 gigabytes of storage.",
+      "start": 0,
+      "end": 5.301
+    },
+    {
+      "scene": "hook",
+      "index": 1,
+      "text": "Spec sheets often call that storage ROM, and one of those two labels is not quite true.",
+      "start": 5.801,
+      "end": 9.878
+    },
+    {
+      "scene": "thing1",
+      "index": 0,
+      "text": "RAM is your phone's desk, where the apps you are using right now sit open.",
+      "start": 10.778,
+      "end": 14.126
+    },
+    {
+      "scene": "thing1",
+      "index": 1,
+      "text": "RAM is fast, usually faster than storage.",
+      "start": 14.626,
+      "end": 16.897
+    },
+    {
+      "scene": "thing1",
+      "index": 2,
+      "text": "But RAM forgets everything the moment the power goes off.",
+      "start": 17.397,
+      "end": 19.837
+    },
+    {
+      "scene": "thing2",
+      "index": 0,
+      "text": "ROM is the opposite, a chip that keeps its data even with the power off.",
+      "start": 20.737,
+      "end": 23.82
+    },
+    {
+      "scene": "thing2",
+      "index": 1,
+      "text": "True ROM is written at the factory, and after that nothing can change it.",
+      "start": 24.32,
+      "end": 27.231
+    },
+    {
+      "scene": "ruler",
+      "index": 0,
+      "text": "Now put the two numbers from that phone side by side.",
+      "start": 28.131,
+      "end": 30.674
+    },
+    {
+      "scene": "ruler",
+      "index": 1,
+      "text": "The storage is more than twenty times bigger than the RAM, 256 against 12.",
+      "start": 31.174,
+      "end": 35.263
+    },
+    {
+      "scene": "closing",
+      "index": 0,
+      "text": "But the storage on your phone is not read-only at all, because it is flash memory.",
+      "start": 36.163,
+      "end": 39.819
+    },
+    {
+      "scene": "closing",
+      "index": 1,
+      "text": "Flash gets erased and rewritten, and that is exactly how a new photo gets saved.",
+      "start": 40.319,
+      "end": 43.988
+    },
+    {
+      "scene": "payoff",
+      "index": 0,
+      "text": "So the 12 decides how much stays open at once, and the 256 decides how much you can keep.",
+      "start": 44.888,
+      "end": 49.948
+    },
+    {
+      "scene": "share",
+      "index": 0,
+      "text": "Send this to the friend who still thinks more ROM makes a phone faster.",
+      "start": 50.848,
+      "end": 53.805
+    }
+  ],
+  "scenes": [
+    {
+      "id": "hook",
+      "start": 0,
+      "end": 9.878
+    },
+    {
+      "id": "thing1",
+      "start": 10.778,
+      "end": 19.837
+    },
+    {
+      "id": "thing2",
+      "start": 20.737,
+      "end": 27.231
+    },
+    {
+      "id": "ruler",
+      "start": 28.131,
+      "end": 35.263
+    },
+    {
+      "id": "closing",
+      "start": 36.163,
+      "end": 43.988
+    },
+    {
+      "id": "payoff",
+      "start": 44.888,
+      "end": 49.948
+    },
+    {
+      "id": "share",
+      "start": 50.848,
+      "end": 53.805
+    }
+  ]
+}

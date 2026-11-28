@@ -1,0 +1,21 @@
+# SOUL change log
+
+`sk-improve` appends one line per rule change: date, rule (§ or key), old, new, why.
+An empty table means SOUL has not been adapted to this channel yet.
+
+| date | rule (§) | old | new | why |
+| --- | --- | --- | --- | --- |
+| 2026-11-26 | §4 voice default (`_template/narration.json`) | say / Samantha / tempo 1 | edge / en-US-BrianNeural / tempo 1.15 | owner after duo-vs-fold8: "voice is bad, easy to lose user's focus", too slow |
+| 2026-11-26 | §4 `say` | test-only, do not publish | never render a full video with it; stop and ask when the chosen engine fails | same feedback; the agent had fallen back to `say` when edge failed |
+| 2026-11-26 | §5 comparisons | (none) | a comparison of real things shows the real things (licensed photo or recognisable rendering) | owner after duo-vs-fold8: "the phone image is not the same" |
+| 2026-11-26 | §4 `edge` engine | JS `edge-tts-universal` 1.4.0 | Python `edge-tts` 7.3.1 bridge in `.venv-edge` | Microsoft's Sec-MS-GEC v2 change (Oct 2026) made the JS client get 403 / time out; owner pointed at rany2/edge-tts#490 |
+| 2026-11-26 | three first rules #3, §5 Endings, §2 | silent hold, no outro | outro card (FOLLOW + NEXT teaser) in the hold, `OutroCard` via `video.json` `outro` | owner after ram-vs-rom: "I want it has outro too" |
+| 2026-11-26 | `targetDurationSeconds` §3 | 60–90 s | 40–60 s | owner: more catchy, keep focus |
+| 2026-11-26 | §3 retention kit, `visualChangeMaxSeconds` §12 | (none) | progress bar, change every 2 s, hook on frame 0, punch-in on the decisive number | owner: "keep them focus on the content more" |
+| 2026-11-26 | `sfxMaxPerVideo` §8 | 5 | 10 | owner: catchier edit (whoosh on cuts, pop on numbers) |
+| 2026-11-26 | §6 colour, `paletteRotation` | one palette per channel | rotating palettes (ocean, ember, violet, lime, rose), picked by `bun run new` | owner: "rotate the color for every video" |
+| 2026-11-27 | `targetDurationSeconds` §3 | 40–60 s | 45–55 s incl. outro | owner: "keep it around 45-55s… 60s is a bit too much"; TikTok weighs finishing a video (docs/lessons/feed-signals.md) |
+| 2026-11-27 | `outroHoldSeconds` §2 | 3–4 s | 2.5–3 s | shorter finish line for completion; the outro card still reads |
+| 2026-11-27 | §3 open loop + comment invite, `docs/lessons/feed-signals.md` | (none) | hook answered only in the payoff; one-word comment prompt; search words spoken in the first sentence | owner: "analyze platform algorithm to keep them… watching" |
+| 2026-11-27 | §3d rule 0, `maxDatesPerScene`/`maxDatesPerVideo` | 2 / 8 dates | 0 / 0; no birth years, launches or inventors; problem → what → how | owner after git-vs-github: no historical things, focus on what it does, how, and why it was introduced |
+| 2026-11-27 | §5 Icons and logos: one style | logos on light cards, hand-drawn shapes | Lucide icons via `ThemedIcon` in palette roles; logos only if they can be recoloured | owner after git-vs-github: "the icon … not match the video theme/style" |

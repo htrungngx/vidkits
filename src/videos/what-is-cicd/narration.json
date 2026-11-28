@@ -1,0 +1,105 @@
+{
+  "id": "what-is-cicd",
+  "flow": "H",
+  "visual": [
+    "illustrated-scene"
+  ],
+  "language": "en",
+  "voice": {
+    "engine": "edge",
+    "voice": "en-US-BrianNeural",
+    "tempo": 1.15
+  },
+  "pause": {
+    "line": 0.5,
+    "scene": 0.9
+  },
+  "outroHold": 2.5,
+  "pronounce": {
+    "CI/CD": "C I C D",
+    "CI": "C I",
+    "CD": "C D"
+  },
+  "spelling": {},
+  "scenes": [
+    {
+      "id": "hook",
+      "lines": [
+        {
+          "text": "Every time a developer pushes code, CI/CD can test it and even ship it, with nobody pressing a button.",
+          "fact": "f-0504"
+        }
+      ]
+    },
+    {
+      "id": "problem",
+      "lines": [
+        {
+          "text": "Without that pipeline, teams merge huge piles of changes at once, so a single bug hides inside a mountain of code.",
+          "fact": "f-0501"
+        }
+      ]
+    },
+    {
+      "id": "layer1",
+      "lines": [
+        {
+          "text": "Continuous integration, the CI, fixes that by committing small changes to a shared repository, often.",
+          "fact": "f-0501"
+        },
+        {
+          "text": "Every commit is built and tested automatically, with linters, security checks and functional tests.",
+          "fact": "f-0502"
+        },
+        {
+          "text": "So a bug gets caught right after the commit that caused it.",
+          "fact": "f-0502"
+        }
+      ]
+    },
+    {
+      "id": "layer2",
+      "lines": [
+        {
+          "text": "Continuous deployment, the CD, then publishes the code that passes to users automatically.",
+          "fact": "f-0504"
+        }
+      ]
+    },
+    {
+      "id": "hardest",
+      "lines": [
+        {
+          "text": "But CD has two meanings, and people mix them up.",
+          "fact": "f-0505"
+        },
+        {
+          "text": "Continuous delivery keeps your code ready to ship at the push of a button, but a person still decides when.",
+          "fact": "f-0505"
+        },
+        {
+          "text": "Continuous deployment ships every change that passes, on its own.",
+          "fact": "f-0505"
+        }
+      ]
+    },
+    {
+      "id": "payoff",
+      "lines": [
+        {
+          "text": "So CI catches the bug early, and CD gets the fix to your users fast.",
+          "fact": "f-0504"
+        }
+      ]
+    },
+    {
+      "id": "share",
+      "lines": [
+        {
+          "text": "Tell me in the comments whether your team ships by hand or by pipeline.",
+          "claim": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "id": "containers-vs-vms",
+  "flow": "D",
+  "visual": [
+    "illustrated-scene"
+  ],
+  "language": "en",
+  "voice": {
+    "engine": "edge",
+    "voice": "en-US-BrianNeural",
+    "tempo": 1.15
+  },
+  "pause": {
+    "line": 0.5,
+    "scene": 0.9
+  },
+  "outroHold": 2.5,
+  "pronounce": {
+    "VM": "V M",
+    "VMs": "V Ms"
+  },
+  "spelling": {},
+  "scenes": [
+    {
+      "id": "hook",
+      "lines": [
+        {
+          "text": "A container starts in about a second, a virtual machine boots a whole operating system, so why does the cloud still run on VMs?",
+          "fact": "f-0603"
+        }
+      ]
+    },
+    {
+      "id": "thing1",
+      "lines": [
+        {
+          "text": "A virtual machine isolates your app by pretending to be a whole computer.",
+          "fact": "f-0601"
+        },
+        {
+          "text": "Every VM boots its own operating system with its own kernel, the core that talks to the hardware.",
+          "fact": "f-0601"
+        }
+      ]
+    },
+    {
+      "id": "thing2",
+      "lines": [
+        {
+          "text": "A container skips all of that, because a container is just an isolated process with its own files.",
+          "fact": "f-0602"
+        },
+        {
+          "text": "Every container on the machine shares that same kernel.",
+          "fact": "f-0602"
+        }
+      ]
+    },
+    {
+      "id": "ruler",
+      "lines": [
+        {
+          "text": "With no operating system to boot, a container starts in about a second, and one machine can run many of them.",
+          "fact": "f-0603"
+        }
+      ]
+    },
+    {
+      "id": "closing",
+      "lines": [
+        {
+          "text": "But the VM wins on isolation, because containers are separated only by the kernel they share, while VMs sit behind a hardware boundary.",
+          "fact": "f-0604"
+        }
+      ]
+    },
+    {
+      "id": "payoff",
+      "lines": [
+        {
+          "text": "So in practice you use both, and most cloud servers are VMs running many containers each.",
+          "fact": "f-0605"
+        }
+      ]
+    },
+    {
+      "id": "share",
+      "lines": [
+        {
+          "text": "Tell me in the comments whether you run containers on your own laptop yet.",
+          "claim": false
+        }
+      ]
+    }
+  ]
+}

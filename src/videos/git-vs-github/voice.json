@@ -1,0 +1,1256 @@
+{
+  "hash": "f78a028fa11c73cc",
+  "engine": "edge:en-US-BrianNeural",
+  "duration": 48.296,
+  "audio": "audio/git-vs-github/voice.mp3",
+  "words": [
+    {
+      "text": "Git",
+      "start": 0,
+      "end": 0.143,
+      "line": 0
+    },
+    {
+      "text": "and",
+      "start": 0.154,
+      "end": 0.252,
+      "line": 0
+    },
+    {
+      "text": "GitHub",
+      "start": 0.263,
+      "end": 0.633,
+      "line": 0
+    },
+    {
+      "text": "are",
+      "start": 0.654,
+      "end": 0.741,
+      "line": 0
+    },
+    {
+      "text": "not",
+      "start": 0.752,
+      "end": 0.915,
+      "line": 0
+    },
+    {
+      "text": "the",
+      "start": 0.926,
+      "end": 0.991,
+      "line": 0
+    },
+    {
+      "text": "same",
+      "start": 1.002,
+      "end": 1.23,
+      "line": 0
+    },
+    {
+      "text": "thing",
+      "start": 1.241,
+      "end": 1.567,
+      "line": 0,
+      "brk": "clause"
+    },
+    {
+      "text": "and",
+      "start": 1.643,
+      "end": 1.752,
+      "line": 0
+    },
+    {
+      "text": "only",
+      "start": 1.763,
+      "end": 1.97,
+      "line": 0
+    },
+    {
+      "text": "one",
+      "start": 1.98,
+      "end": 2.133,
+      "line": 0
+    },
+    {
+      "text": "of",
+      "start": 2.143,
+      "end": 2.187,
+      "line": 0
+    },
+    {
+      "text": "them",
+      "start": 2.198,
+      "end": 2.307,
+      "line": 0
+    },
+    {
+      "text": "works",
+      "start": 2.317,
+      "end": 2.578,
+      "line": 0
+    },
+    {
+      "text": "with",
+      "start": 2.589,
+      "end": 2.73,
+      "line": 0
+    },
+    {
+      "text": "no",
+      "start": 2.741,
+      "end": 2.926,
+      "line": 0
+    },
+    {
+      "text": "internet",
+      "start": 2.937,
+      "end": 3.35,
+      "line": 0
+    },
+    {
+      "text": "at",
+      "start": 3.361,
+      "end": 3.459,
+      "line": 0
+    },
+    {
+      "text": "all",
+      "start": 3.47,
+      "end": 3.687,
+      "line": 0,
+      "brk": "sentence"
+    },
+    {
+      "text": "Without",
+      "start": 4.697,
+      "end": 4.969,
+      "line": 1
+    },
+    {
+      "text": "version",
+      "start": 4.98,
+      "end": 5.252,
+      "line": 1
+    },
+    {
+      "text": "control",
+      "start": 5.263,
+      "end": 5.719,
+      "line": 1,
+      "brk": "clause"
+    },
+    {
+      "text": "you",
+      "start": 5.741,
+      "end": 5.871,
+      "line": 1
+    },
+    {
+      "text": "copy",
+      "start": 5.882,
+      "end": 6.154,
+      "line": 1
+    },
+    {
+      "text": "your",
+      "start": 6.165,
+      "end": 6.263,
+      "line": 1
+    },
+    {
+      "text": "project",
+      "start": 6.273,
+      "end": 6.686,
+      "line": 1
+    },
+    {
+      "text": "into",
+      "start": 6.697,
+      "end": 6.882,
+      "line": 1
+    },
+    {
+      "text": "folders",
+      "start": 6.893,
+      "end": 7.306,
+      "line": 1
+    },
+    {
+      "text": "like",
+      "start": 7.317,
+      "end": 7.458,
+      "line": 1
+    },
+    {
+      "text": "final",
+      "start": 7.469,
+      "end": 7.936,
+      "line": 1
+    },
+    {
+      "text": "and",
+      "start": 7.947,
+      "end": 8.023,
+      "line": 1
+    },
+    {
+      "text": "final",
+      "start": 8.034,
+      "end": 8.371,
+      "line": 1
+    },
+    {
+      "text": "two",
+      "start": 8.382,
+      "end": 8.686,
+      "line": 1,
+      "brk": "clause"
+    },
+    {
+      "text": "and",
+      "start": 8.73,
+      "end": 8.839,
+      "line": 1
+    },
+    {
+      "text": "sooner",
+      "start": 8.85,
+      "end": 9.252,
+      "line": 1
+    },
+    {
+      "text": "or",
+      "start": 9.263,
+      "end": 9.393,
+      "line": 1
+    },
+    {
+      "text": "later",
+      "start": 9.404,
+      "end": 9.654,
+      "line": 1
+    },
+    {
+      "text": "you",
+      "start": 9.665,
+      "end": 9.806,
+      "line": 1
+    },
+    {
+      "text": "overwrite",
+      "start": 9.828,
+      "end": 10.197,
+      "line": 1
+    },
+    {
+      "text": "the",
+      "start": 10.208,
+      "end": 10.295,
+      "line": 1
+    },
+    {
+      "text": "wrong",
+      "start": 10.306,
+      "end": 10.534,
+      "line": 1
+    },
+    {
+      "text": "one",
+      "start": 10.545,
+      "end": 10.763,
+      "line": 1,
+      "brk": "sentence"
+    },
+    {
+      "text": "Git",
+      "start": 11.37,
+      "end": 11.46,
+      "line": 2
+    },
+    {
+      "text": "fixes",
+      "start": 11.47,
+      "end": 11.818,
+      "line": 2
+    },
+    {
+      "text": "that",
+      "start": 11.829,
+      "end": 11.927,
+      "line": 2
+    },
+    {
+      "text": "by",
+      "start": 11.938,
+      "end": 12.068,
+      "line": 2
+    },
+    {
+      "text": "recording",
+      "start": 12.079,
+      "end": 12.536,
+      "line": 2
+    },
+    {
+      "text": "every",
+      "start": 12.547,
+      "end": 12.753,
+      "line": 2
+    },
+    {
+      "text": "change",
+      "start": 12.764,
+      "end": 13.068,
+      "line": 2
+    },
+    {
+      "text": "you",
+      "start": 13.079,
+      "end": 13.155,
+      "line": 2
+    },
+    {
+      "text": "make",
+      "start": 13.166,
+      "end": 13.438,
+      "line": 2,
+      "brk": "clause"
+    },
+    {
+      "text": "so",
+      "start": 13.525,
+      "end": 13.688,
+      "line": 2
+    },
+    {
+      "text": "you",
+      "start": 13.699,
+      "end": 13.807,
+      "line": 2
+    },
+    {
+      "text": "can",
+      "start": 13.818,
+      "end": 13.938,
+      "line": 2
+    },
+    {
+      "text": "jump",
+      "start": 13.949,
+      "end": 14.134,
+      "line": 2
+    },
+    {
+      "text": "back",
+      "start": 14.144,
+      "end": 14.373,
+      "line": 2
+    },
+    {
+      "text": "to",
+      "start": 14.384,
+      "end": 14.47,
+      "line": 2
+    },
+    {
+      "text": "any",
+      "start": 14.481,
+      "end": 14.72,
+      "line": 2
+    },
+    {
+      "text": "earlier",
+      "start": 14.731,
+      "end": 15.09,
+      "line": 2
+    },
+    {
+      "text": "version",
+      "start": 15.101,
+      "end": 15.438,
+      "line": 2,
+      "brk": "sentence"
+    },
+    {
+      "text": "But",
+      "start": 16.441,
+      "end": 16.506,
+      "line": 3
+    },
+    {
+      "text": "Git",
+      "start": 16.517,
+      "end": 16.669,
+      "line": 3
+    },
+    {
+      "text": "lives",
+      "start": 16.68,
+      "end": 16.898,
+      "line": 3
+    },
+    {
+      "text": "on",
+      "start": 16.909,
+      "end": 17.006,
+      "line": 3
+    },
+    {
+      "text": "your",
+      "start": 17.017,
+      "end": 17.191,
+      "line": 3
+    },
+    {
+      "text": "own",
+      "start": 17.202,
+      "end": 17.354,
+      "line": 3
+    },
+    {
+      "text": "computer",
+      "start": 17.365,
+      "end": 17.822,
+      "line": 3,
+      "brk": "clause"
+    },
+    {
+      "text": "so",
+      "start": 17.865,
+      "end": 18.028,
+      "line": 3
+    },
+    {
+      "text": "how",
+      "start": 18.039,
+      "end": 18.169,
+      "line": 3
+    },
+    {
+      "text": "does",
+      "start": 18.18,
+      "end": 18.3,
+      "line": 3
+    },
+    {
+      "text": "the",
+      "start": 18.311,
+      "end": 18.398,
+      "line": 3
+    },
+    {
+      "text": "rest",
+      "start": 18.409,
+      "end": 18.615,
+      "line": 3
+    },
+    {
+      "text": "of",
+      "start": 18.626,
+      "end": 18.669,
+      "line": 3
+    },
+    {
+      "text": "your",
+      "start": 18.68,
+      "end": 18.789,
+      "line": 3
+    },
+    {
+      "text": "team",
+      "start": 18.8,
+      "end": 19.028,
+      "line": 3
+    },
+    {
+      "text": "get",
+      "start": 19.039,
+      "end": 19.159,
+      "line": 3
+    },
+    {
+      "text": "your",
+      "start": 19.169,
+      "end": 19.256,
+      "line": 3
+    },
+    {
+      "text": "changes",
+      "start": 19.267,
+      "end": 19.746,
+      "line": 3,
+      "brk": "sentence"
+    },
+    {
+      "text": "GitHub",
+      "start": 20.341,
+      "end": 20.602,
+      "line": 4
+    },
+    {
+      "text": "hosts",
+      "start": 20.613,
+      "end": 20.873,
+      "line": 4
+    },
+    {
+      "text": "your",
+      "start": 20.884,
+      "end": 20.982,
+      "line": 4
+    },
+    {
+      "text": "Git",
+      "start": 20.993,
+      "end": 21.134,
+      "line": 4
+    },
+    {
+      "text": "projects",
+      "start": 21.145,
+      "end": 21.602,
+      "line": 4
+    },
+    {
+      "text": "in",
+      "start": 21.613,
+      "end": 21.71,
+      "line": 4
+    },
+    {
+      "text": "the",
+      "start": 21.721,
+      "end": 21.776,
+      "line": 4
+    },
+    {
+      "text": "cloud",
+      "start": 21.787,
+      "end": 22.178,
+      "line": 4,
+      "brk": "clause"
+    },
+    {
+      "text": "so",
+      "start": 22.232,
+      "end": 22.384,
+      "line": 4
+    },
+    {
+      "text": "the",
+      "start": 22.395,
+      "end": 22.471,
+      "line": 4
+    },
+    {
+      "text": "whole",
+      "start": 22.482,
+      "end": 22.732,
+      "line": 4
+    },
+    {
+      "text": "team",
+      "start": 22.743,
+      "end": 22.939,
+      "line": 4
+    },
+    {
+      "text": "can",
+      "start": 22.95,
+      "end": 23.091,
+      "line": 4
+    },
+    {
+      "text": "share",
+      "start": 23.102,
+      "end": 23.33,
+      "line": 4
+    },
+    {
+      "text": "their",
+      "start": 23.341,
+      "end": 23.46,
+      "line": 4
+    },
+    {
+      "text": "work",
+      "start": 23.471,
+      "end": 23.7,
+      "line": 4
+    },
+    {
+      "text": "in",
+      "start": 23.71,
+      "end": 23.83,
+      "line": 4
+    },
+    {
+      "text": "one",
+      "start": 23.841,
+      "end": 24.047,
+      "line": 4
+    },
+    {
+      "text": "place",
+      "start": 24.058,
+      "end": 24.428,
+      "line": 4,
+      "brk": "sentence"
+    },
+    {
+      "text": "Now",
+      "start": 25.419,
+      "end": 25.625,
+      "line": 5
+    },
+    {
+      "text": "unplug",
+      "start": 25.636,
+      "end": 25.995,
+      "line": 5
+    },
+    {
+      "text": "the",
+      "start": 26.006,
+      "end": 26.082,
+      "line": 5
+    },
+    {
+      "text": "internet",
+      "start": 26.093,
+      "end": 26.495,
+      "line": 5
+    },
+    {
+      "text": "and",
+      "start": 26.506,
+      "end": 26.636,
+      "line": 5
+    },
+    {
+      "text": "watch",
+      "start": 26.647,
+      "end": 26.864,
+      "line": 5
+    },
+    {
+      "text": "what",
+      "start": 26.875,
+      "end": 26.984,
+      "line": 5
+    },
+    {
+      "text": "happens",
+      "start": 26.995,
+      "end": 27.321,
+      "line": 5
+    },
+    {
+      "text": "to",
+      "start": 27.332,
+      "end": 27.419,
+      "line": 5
+    },
+    {
+      "text": "each",
+      "start": 27.43,
+      "end": 27.56,
+      "line": 5
+    },
+    {
+      "text": "one",
+      "start": 27.571,
+      "end": 27.832,
+      "line": 5,
+      "brk": "sentence"
+    },
+    {
+      "text": "Git",
+      "start": 28.438,
+      "end": 28.514,
+      "line": 6
+    },
+    {
+      "text": "keeps",
+      "start": 28.525,
+      "end": 28.743,
+      "line": 6
+    },
+    {
+      "text": "working",
+      "start": 28.754,
+      "end": 29.091,
+      "line": 6,
+      "brk": "clause"
+    },
+    {
+      "text": "because",
+      "start": 29.112,
+      "end": 29.362,
+      "line": 6
+    },
+    {
+      "text": "the",
+      "start": 29.373,
+      "end": 29.438,
+      "line": 6
+    },
+    {
+      "text": "entire",
+      "start": 29.449,
+      "end": 29.83,
+      "line": 6
+    },
+    {
+      "text": "history",
+      "start": 29.841,
+      "end": 30.254,
+      "line": 6
+    },
+    {
+      "text": "of",
+      "start": 30.264,
+      "end": 30.33,
+      "line": 6
+    },
+    {
+      "text": "your",
+      "start": 30.341,
+      "end": 30.46,
+      "line": 6
+    },
+    {
+      "text": "project",
+      "start": 30.471,
+      "end": 30.862,
+      "line": 6
+    },
+    {
+      "text": "sits",
+      "start": 30.873,
+      "end": 31.188,
+      "line": 6
+    },
+    {
+      "text": "right",
+      "start": 31.21,
+      "end": 31.395,
+      "line": 6
+    },
+    {
+      "text": "there",
+      "start": 31.406,
+      "end": 31.601,
+      "line": 6
+    },
+    {
+      "text": "on",
+      "start": 31.612,
+      "end": 31.71,
+      "line": 6
+    },
+    {
+      "text": "your",
+      "start": 31.721,
+      "end": 31.895,
+      "line": 6
+    },
+    {
+      "text": "own",
+      "start": 31.906,
+      "end": 32.069,
+      "line": 6
+    },
+    {
+      "text": "disk",
+      "start": 32.08,
+      "end": 32.438,
+      "line": 6,
+      "brk": "sentence"
+    },
+    {
+      "text": "You",
+      "start": 33.003,
+      "end": 33.09,
+      "line": 7
+    },
+    {
+      "text": "keep",
+      "start": 33.101,
+      "end": 33.253,
+      "line": 7
+    },
+    {
+      "text": "committing",
+      "start": 33.264,
+      "end": 33.688,
+      "line": 7,
+      "brk": "clause"
+    },
+    {
+      "text": "and",
+      "start": 33.71,
+      "end": 33.807,
+      "line": 7
+    },
+    {
+      "text": "you",
+      "start": 33.818,
+      "end": 33.949,
+      "line": 7
+    },
+    {
+      "text": "upload",
+      "start": 33.96,
+      "end": 34.264,
+      "line": 7
+    },
+    {
+      "text": "to",
+      "start": 34.275,
+      "end": 34.351,
+      "line": 7
+    },
+    {
+      "text": "GitHub",
+      "start": 34.362,
+      "end": 34.699,
+      "line": 7
+    },
+    {
+      "text": "when",
+      "start": 34.71,
+      "end": 34.84,
+      "line": 7
+    },
+    {
+      "text": "the",
+      "start": 34.851,
+      "end": 34.927,
+      "line": 7
+    },
+    {
+      "text": "connection",
+      "start": 34.938,
+      "end": 35.34,
+      "line": 7
+    },
+    {
+      "text": "comes",
+      "start": 35.351,
+      "end": 35.59,
+      "line": 7
+    },
+    {
+      "text": "back",
+      "start": 35.601,
+      "end": 35.883,
+      "line": 7,
+      "brk": "sentence"
+    },
+    {
+      "text": "So",
+      "start": 36.891,
+      "end": 36.991,
+      "line": 8
+    },
+    {
+      "text": "the",
+      "start": 37.002,
+      "end": 37.078,
+      "line": 8
+    },
+    {
+      "text": "one",
+      "start": 37.089,
+      "end": 37.285,
+      "line": 8
+    },
+    {
+      "text": "that",
+      "start": 37.296,
+      "end": 37.426,
+      "line": 8
+    },
+    {
+      "text": "works",
+      "start": 37.437,
+      "end": 37.698,
+      "line": 8
+    },
+    {
+      "text": "offline",
+      "start": 37.72,
+      "end": 38.198,
+      "line": 8
+    },
+    {
+      "text": "is",
+      "start": 38.209,
+      "end": 38.35,
+      "line": 8
+    },
+    {
+      "text": "Git",
+      "start": 38.361,
+      "end": 38.611,
+      "line": 8,
+      "brk": "clause"
+    },
+    {
+      "text": "and",
+      "start": 38.687,
+      "end": 38.763,
+      "line": 8
+    },
+    {
+      "text": "GitHub",
+      "start": 38.774,
+      "end": 39.111,
+      "line": 8
+    },
+    {
+      "text": "is",
+      "start": 39.133,
+      "end": 39.23,
+      "line": 8
+    },
+    {
+      "text": "built",
+      "start": 39.241,
+      "end": 39.502,
+      "line": 8
+    },
+    {
+      "text": "on",
+      "start": 39.513,
+      "end": 39.633,
+      "line": 8
+    },
+    {
+      "text": "top",
+      "start": 39.644,
+      "end": 39.872,
+      "line": 8
+    },
+    {
+      "text": "of",
+      "start": 39.883,
+      "end": 39.948,
+      "line": 8
+    },
+    {
+      "text": "it",
+      "start": 39.959,
+      "end": 40.057,
+      "line": 8,
+      "brk": "sentence"
+    },
+    {
+      "text": "Git",
+      "start": 41.041,
+      "end": 41.117,
+      "line": 9
+    },
+    {
+      "text": "is",
+      "start": 41.128,
+      "end": 41.194,
+      "line": 9
+    },
+    {
+      "text": "the",
+      "start": 41.204,
+      "end": 41.281,
+      "line": 9
+    },
+    {
+      "text": "tool",
+      "start": 41.291,
+      "end": 41.52,
+      "line": 9
+    },
+    {
+      "text": "that",
+      "start": 41.531,
+      "end": 41.639,
+      "line": 9
+    },
+    {
+      "text": "tracks",
+      "start": 41.65,
+      "end": 41.987,
+      "line": 9
+    },
+    {
+      "text": "your",
+      "start": 41.998,
+      "end": 42.085,
+      "line": 9
+    },
+    {
+      "text": "code",
+      "start": 42.096,
+      "end": 42.444,
+      "line": 9,
+      "brk": "clause"
+    },
+    {
+      "text": "and",
+      "start": 42.476,
+      "end": 42.607,
+      "line": 9
+    },
+    {
+      "text": "GitHub",
+      "start": 42.617,
+      "end": 42.944,
+      "line": 9
+    },
+    {
+      "text": "is",
+      "start": 42.976,
+      "end": 43.052,
+      "line": 9
+    },
+    {
+      "text": "a",
+      "start": 43.063,
+      "end": 43.117,
+      "line": 9
+    },
+    {
+      "text": "place",
+      "start": 43.128,
+      "end": 43.422,
+      "line": 9
+    },
+    {
+      "text": "to",
+      "start": 43.433,
+      "end": 43.509,
+      "line": 9
+    },
+    {
+      "text": "share",
+      "start": 43.52,
+      "end": 43.802,
+      "line": 9
+    },
+    {
+      "text": "what",
+      "start": 43.813,
+      "end": 43.944,
+      "line": 9
+    },
+    {
+      "text": "Git",
+      "start": 43.954,
+      "end": 44.096,
+      "line": 9
+    },
+    {
+      "text": "tracked",
+      "start": 44.107,
+      "end": 44.465,
+      "line": 9,
+      "brk": "sentence"
+    },
+    {
+      "text": "Tell",
+      "start": 45.457,
+      "end": 45.598,
+      "line": 10
+    },
+    {
+      "text": "me",
+      "start": 45.609,
+      "end": 45.685,
+      "line": 10
+    },
+    {
+      "text": "in",
+      "start": 45.696,
+      "end": 45.761,
+      "line": 10
+    },
+    {
+      "text": "the",
+      "start": 45.772,
+      "end": 45.838,
+      "line": 10
+    },
+    {
+      "text": "comments",
+      "start": 45.848,
+      "end": 46.218,
+      "line": 10
+    },
+    {
+      "text": "which",
+      "start": 46.229,
+      "end": 46.381,
+      "line": 10
+    },
+    {
+      "text": "one",
+      "start": 46.392,
+      "end": 46.533,
+      "line": 10
+    },
+    {
+      "text": "you",
+      "start": 46.544,
+      "end": 46.642,
+      "line": 10
+    },
+    {
+      "text": "learned",
+      "start": 46.653,
+      "end": 46.914,
+      "line": 10
+    },
+    {
+      "text": "first",
+      "start": 46.924,
+      "end": 47.338,
+      "line": 10,
+      "brk": "clause"
+    },
+    {
+      "text": "Git",
+      "start": 47.424,
+      "end": 47.696,
+      "line": 10
+    },
+    {
+      "text": "or",
+      "start": 47.707,
+      "end": 47.805,
+      "line": 10
+    },
+    {
+      "text": "GitHub",
+      "start": 47.816,
+      "end": 48.185,
+      "line": 10,
+      "brk": "sentence"
+    }
+  ],
+  "lines": [
+    {
+      "scene": "hook",
+      "index": 0,
+      "text": "Git and GitHub are not the same thing, and only one of them works with no internet at all.",
+      "start": 0,
+      "end": 3.797
+    },
+    {
+      "scene": "thing1",
+      "index": 0,
+      "text": "Without version control, you copy your project into folders like final and final two, and sooner or later you overwrite the wrong one.",
+      "start": 4.697,
+      "end": 10.87
+    },
+    {
+      "scene": "thing1",
+      "index": 1,
+      "text": "Git fixes that by recording every change you make, so you can jump back to any earlier version.",
+      "start": 11.37,
+      "end": 15.541
+    },
+    {
+      "scene": "thing2",
+      "index": 0,
+      "text": "But Git lives on your own computer, so how does the rest of your team get your changes?",
+      "start": 16.441,
+      "end": 19.841
+    },
+    {
+      "scene": "thing2",
+      "index": 1,
+      "text": "GitHub hosts your Git projects in the cloud, so the whole team can share their work in one place.",
+      "start": 20.341,
+      "end": 24.519
+    },
+    {
+      "scene": "ruler",
+      "index": 0,
+      "text": "Now unplug the internet and watch what happens to each one.",
+      "start": 25.419,
+      "end": 27.938
+    },
+    {
+      "scene": "ruler",
+      "index": 1,
+      "text": "Git keeps working, because the entire history of your project sits right there on your own disk.",
+      "start": 28.438,
+      "end": 32.503
+    },
+    {
+      "scene": "ruler",
+      "index": 2,
+      "text": "You keep committing, and you upload to GitHub when the connection comes back.",
+      "start": 33.003,
+      "end": 35.991
+    },
+    {
+      "scene": "closing",
+      "index": 0,
+      "text": "So the one that works offline is Git, and GitHub is built on top of it.",
+      "start": 36.891,
+      "end": 40.141
+    },
+    {
+      "scene": "payoff",
+      "index": 0,
+      "text": "Git is the tool that tracks your code, and GitHub is a place to share what Git tracked.",
+      "start": 41.041,
+      "end": 44.557
+    },
+    {
+      "scene": "share",
+      "index": 0,
+      "text": "Tell me in the comments which one you learned first, Git or GitHub.",
+      "start": 45.457,
+      "end": 48.296
+    }
+  ],
+  "scenes": [
+    {
+      "id": "hook",
+      "start": 0,
+      "end": 3.797
+    },
+    {
+      "id": "thing1",
+      "start": 4.697,
+      "end": 15.541
+    },
+    {
+      "id": "thing2",
+      "start": 16.441,
+      "end": 24.519
+    },
+    {
+      "id": "ruler",
+      "start": 25.419,
+      "end": 35.991
+    },
+    {
+      "id": "closing",
+      "start": 36.891,
+      "end": 40.141
+    },
+    {
+      "id": "payoff",
+      "start": 41.041,
+      "end": 44.557
+    },
+    {
+      "id": "share",
+      "start": 45.457,
+      "end": 48.296
+    }
+  ]
+}

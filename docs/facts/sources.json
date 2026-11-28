@@ -1,0 +1,305 @@
+[
+  {
+    "id": "s-0001",
+    "title": "Why Is the Sky Blue?",
+    "url": "https://spaceplace.nasa.gov/blue-sky/en/",
+    "publisher": "NASA Space Place",
+    "licence": "NASA content is generally not subject to copyright in the United States; cited, not copied",
+    "accessed": "2026-11-05"
+  },
+  {
+    "id": "s-0002",
+    "title": "Sentinel-2 cloudless 2016 (EOxCloudless) satellite mosaic tiles",
+    "url": "https://cloudless.eox.at",
+    "publisher": "EOX IT Services GmbH",
+    "kind": "image",
+    "licence": "CC BY 4.0",
+    "attribution": "EOxCloudless https://cloudless.eox.at by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016) released under Creative Commons Attribution 4.0 International License",
+    "accessed": "2026-11-05"
+  },
+  {
+    "id": "s-0003",
+    "title": "Cat Walk by Arulo (public/music/cat-walk.mp3)",
+    "url": "https://assets.mixkit.co/music/371/371.mp3",
+    "publisher": "Mixkit",
+    "kind": "music",
+    "licence": "Mixkit Stock Music Free License: free for commercial use in videos, no credit needed; the file may not be redistributed on its own (kept out of git)",
+    "attribution": "none required",
+    "accessed": "2026-11-09",
+    "note": "bun run beats: 130.004 BPM, first beat 0.028 s, 55% of kick onsets on the grid. Found through the shorts-kit project's assets/audio list; re-check the licence on mixkit.co before posting."
+  },
+  {
+    "id": "s-0004",
+    "title": "G Eazy NBA type by Arulo (public/music/g-eazy-nba-type.mp3)",
+    "url": "https://assets.mixkit.co/music/403/403.mp3",
+    "publisher": "Mixkit",
+    "kind": "music",
+    "licence": "Mixkit Stock Music Free License: free for commercial use in videos, no credit needed; the file may not be redistributed on its own (kept out of git)",
+    "attribution": "none required",
+    "accessed": "2026-11-09",
+    "note": "bun run beats: 89.378 BPM, first beat 0.188 s, 22% of kick onsets on the grid. Found through the shorts-kit project's assets/audio list; re-check the licence on mixkit.co before posting."
+  },
+  {
+    "id": "s-0005",
+    "title": "House Vibez by Lily J (public/music/house-vibez.mp3)",
+    "url": "https://assets.mixkit.co/music/745/745.mp3",
+    "publisher": "Mixkit",
+    "kind": "music",
+    "licence": "Mixkit Stock Music Free License: free for commercial use in videos, no credit needed; the file may not be redistributed on its own (kept out of git)",
+    "attribution": "none required",
+    "accessed": "2026-11-09",
+    "note": "bun run beats: 121.994 BPM, first beat 0.0485 s, 42% of kick onsets on the grid. Found through the shorts-kit project's assets/audio list; re-check the licence on mixkit.co before posting."
+  },
+  {
+    "id": "s-0006",
+    "title": "Tonight by Michael Ramir C. (public/music/tonight-hiphop.mp3)",
+    "url": "https://assets.mixkit.co/music/841/841.mp3",
+    "publisher": "Mixkit",
+    "kind": "music",
+    "licence": "Mixkit Stock Music Free License: free for commercial use in videos, no credit needed; the file may not be redistributed on its own (kept out of git)",
+    "attribution": "none required",
+    "accessed": "2026-11-09",
+    "note": "bun run beats: 104.87 BPM, first beat 0.4629 s, 26% of kick onsets on the grid. Found through the shorts-kit project's assets/audio list; re-check the licence on mixkit.co before posting."
+  },
+  {
+    "id": "s-0007",
+    "title": "bgm-tech-house (public/music/bgm-tech-house.mp3), title and artist unknown",
+    "url": null,
+    "publisher": "unknown",
+    "kind": "music",
+    "licence": "UNKNOWN: the source project could not trace it to a track page; do not post a video with it",
+    "attribution": "unknown",
+    "accessed": "2026-11-09",
+    "note": "bun run beats: 124.293 BPM, first beat 0.153 s, 37% of kick onsets on the grid. Local only, out of git."
+  },
+  {
+    "id": "s-0101",
+    "title": "Apple iPhone Duo - Full phone specifications",
+    "url": "https://www.gsmarena.com/apple_iphone_duo_fold-13804.php",
+    "publisher": "GSMArena",
+    "tier": 3,
+    "accessed": "2026-11-26"
+  },
+  {
+    "id": "s-0102",
+    "title": "Samsung Galaxy Z Fold8 review",
+    "url": "https://www.gsmarena.com/samsung_galaxy_z_fold8-review-2984.php",
+    "publisher": "GSMArena",
+    "tier": 3,
+    "accessed": "2026-11-26"
+  },
+  {
+    "id": "s-0103",
+    "title": "Apple iPhone Duo review: My favorite foldable, but there's a catch",
+    "url": "https://www.tomsguide.com/phones/iphones/apple-iphone-duo-review",
+    "publisher": "Tom's Guide",
+    "tier": 3,
+    "accessed": "2026-11-26"
+  },
+  {
+    "id": "s-0104",
+    "title": "Samsung Galaxy Z Fold 8 review: The best Android foldable for most people",
+    "url": "https://www.tomsguide.com/phones/samsung-phones/samsung-galaxy-z-fold-8-everything-you-need-to-know-about-the-new-wider-foldable",
+    "publisher": "Tom's Guide",
+    "tier": 3,
+    "accessed": "2026-11-26"
+  },
+  {
+    "id": "s-0105",
+    "title": "People won't stop asking about my iPhone Duo, and honestly, I get it",
+    "url": "https://www.makeuseof.com/iphone-duo-review/",
+    "publisher": "MakeUseOf",
+    "tier": 3,
+    "accessed": "2026-11-26"
+  },
+  {
+    "id": "s-0201",
+    "title": "Random-access memory",
+    "url": "https://en.wikipedia.org/wiki/Random-access_memory",
+    "publisher": "Wikipedia",
+    "tier": 2,
+    "accessed": "2026-11-26"
+  },
+  {
+    "id": "s-0202",
+    "title": "Read-only memory",
+    "url": "https://en.wikipedia.org/wiki/Read-only_memory",
+    "publisher": "Wikipedia",
+    "tier": 2,
+    "accessed": "2026-11-26"
+  },
+  {
+    "id": "s-0203",
+    "title": "Flash memory",
+    "url": "https://en.wikipedia.org/wiki/Flash_memory",
+    "publisher": "Wikipedia",
+    "tier": 2,
+    "accessed": "2026-11-26"
+  },
+  {
+    "id": "s-0204",
+    "title": "Volatile memory",
+    "url": "https://en.wikipedia.org/wiki/Volatile_memory",
+    "publisher": "Wikipedia",
+    "tier": 2,
+    "accessed": "2026-11-26"
+  },
+  {
+    "id": "s-0205",
+    "title": "File:16 GiB-DDR4-RAM-Riegel RAM019FIX Small Crop 90 PCNT.png",
+    "url": "https://commons.wikimedia.org/wiki/File:16_GiB-DDR4-RAM-Riegel_RAM019FIX_Small_Crop_90_PCNT.png",
+    "publisher": "Wikimedia Commons",
+    "kind": "image",
+    "licence": "CC BY 4.0",
+    "attribution": "PantheraLeo1359531, CC BY 4.0, via Wikimedia Commons",
+    "modified": "resized and cropped",
+    "accessed": "2026-11-26"
+  },
+  {
+    "id": "s-0206",
+    "title": "File:64kbit EPROM Texas Instruments TMS2764 (1).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:64kbit_EPROM_Texas_Instruments_TMS2764_(1).jpg",
+    "publisher": "Wikimedia Commons",
+    "kind": "image",
+    "licence": "CC BY 2.0",
+    "attribution": "yellowcloud from Germany, CC BY 2.0, via Wikimedia Commons",
+    "modified": "resized and cropped",
+    "accessed": "2026-11-26"
+  },
+  {
+    "id": "s-0301",
+    "title": "Overview (Kubernetes concepts)",
+    "url": "https://kubernetes.io/docs/concepts/overview/",
+    "publisher": "The Kubernetes Authors",
+    "tier": 1,
+    "accessed": "2026-11-26"
+  },
+  {
+    "id": "s-0302",
+    "title": "What is a container?",
+    "url": "https://docs.docker.com/get-started/docker-concepts/the-basics/what-is-a-container/",
+    "publisher": "Docker, Inc.",
+    "tier": 1,
+    "accessed": "2026-11-26"
+  },
+  {
+    "id": "s-0303",
+    "title": "Don't Panic: Kubernetes and Docker",
+    "url": "https://kubernetes.io/blog/2020/12/02/dont-panic-kubernetes-and-docker/",
+    "publisher": "The Kubernetes Authors",
+    "tier": 1,
+    "accessed": "2026-11-26"
+  },
+  {
+    "id": "s-0304",
+    "title": "Kubernetes icon (color), cncf/artwork",
+    "url": "https://github.com/cncf/artwork/blob/master/projects/kubernetes/icon/color/kubernetes-icon-color.svg",
+    "publisher": "Cloud Native Computing Foundation",
+    "kind": "image",
+    "licence": "licensed: Linux Foundation trademark usage guidelines (https://www.linuxfoundation.org/trademark-usage); used unaltered to refer to the project, no endorsement implied",
+    "attribution": "Kubernetes is a registered trademark of The Linux Foundation.",
+    "accessed": "2026-11-26"
+  },
+  {
+    "id": "s-0305",
+    "title": "Docker mark (docker-mark-ether.svg), Docker media resources",
+    "url": "https://www.docker.com/company/newsroom/media-resources/",
+    "publisher": "Docker, Inc.",
+    "kind": "image",
+    "licence": "licensed: Docker Trademark Guidelines (https://www.docker.com/legal/trademark-guidelines/), limited fair use to refer to the product; used unaltered, no endorsement implied",
+    "attribution": "Docker and the Docker logo are trademarks or registered trademarks of Docker, Inc. in the United States and/or other countries. Docker, Inc. and other parties may also have trademark rights in other terms used herein.",
+    "accessed": "2026-11-26"
+  },
+  {
+    "id": "s-0401",
+    "title": "Pro Git, 1.2 A Short History of Git",
+    "url": "https://git-scm.com/book/en/v2/Getting-Started-A-Short-History-of-Git",
+    "publisher": "git-scm.com (Scott Chacon, Ben Straub)",
+    "tier": 1,
+    "accessed": "2026-11-27"
+  },
+  {
+    "id": "s-0402",
+    "title": "Pro Git, 1.3 What is Git?",
+    "url": "https://git-scm.com/book/en/v2/Getting-Started-What-is-Git%3F",
+    "publisher": "git-scm.com (Scott Chacon, Ben Straub)",
+    "tier": 1,
+    "accessed": "2026-11-27"
+  },
+  {
+    "id": "s-0403",
+    "title": "About GitHub and Git",
+    "url": "https://docs.github.com/en/get-started/start-your-journey/about-github-and-git",
+    "publisher": "GitHub, Inc.",
+    "tier": 1,
+    "accessed": "2026-11-27"
+  },
+  {
+    "id": "s-0404",
+    "title": "Git logos (Git-Icon-1788C.svg)",
+    "url": "https://git-scm.com/community/logos",
+    "publisher": "git-scm.com",
+    "kind": "image",
+    "licence": "CC BY 3.0",
+    "attribution": "Git Logo by Jason Long is licensed under the Creative Commons Attribution 3.0 Unported License.",
+    "accessed": "2026-11-27"
+  },
+  {
+    "id": "s-0405",
+    "title": "GitHub logos (Invertocat)",
+    "url": "https://github.com/logos",
+    "publisher": "GitHub, Inc.",
+    "kind": "image",
+    "licence": "not usable: \"Do not use GitHub trademarks, logos, or artwork without GitHub's prior written permission\"; permitted uses are linking, a social button, or showing an integration",
+    "role": "rejected",
+    "accessed": "2026-11-27"
+  },
+  {
+    "id": "s-0406",
+    "title": "Pro Git, 1.1 About Version Control",
+    "url": "https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control",
+    "publisher": "git-scm.com (Scott Chacon, Ben Straub)",
+    "tier": 1,
+    "accessed": "2026-11-27"
+  },
+  {
+    "id": "s-0501",
+    "title": "Continuous integration (GitHub Actions docs)",
+    "url": "https://docs.github.com/en/actions/get-started/continuous-integration",
+    "publisher": "GitHub, Inc.",
+    "tier": 1,
+    "accessed": "2026-11-27"
+  },
+  {
+    "id": "s-0502",
+    "title": "Continuous deployment (GitHub Actions docs)",
+    "url": "https://docs.github.com/en/actions/get-started/continuous-deployment",
+    "publisher": "GitHub, Inc.",
+    "tier": 1,
+    "accessed": "2026-11-27"
+  },
+  {
+    "id": "s-0503",
+    "title": "ContinuousDelivery (bliki)",
+    "url": "https://martinfowler.com/bliki/ContinuousDelivery.html",
+    "publisher": "Martin Fowler",
+    "tier": 1,
+    "accessed": "2026-11-27"
+  },
+  {
+    "id": "s-0701",
+    "title": "DNS (MDN Glossary)",
+    "url": "https://developer.mozilla.org/en-US/docs/Glossary/DNS",
+    "publisher": "MDN Web Docs (Mozilla)",
+    "tier": 1,
+    "accessed": "2026-11-28"
+  },
+  {
+    "id": "s-0702",
+    "title": "What is a domain name? (MDN)",
+    "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Web_mechanics/What_is_a_domain_name",
+    "publisher": "MDN Web Docs (Mozilla)",
+    "tier": 1,
+    "accessed": "2026-11-28"
+  }
+]

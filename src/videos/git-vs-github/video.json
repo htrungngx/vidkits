@@ -1,0 +1,9 @@
+{
+  "format": "portrait",
+  "mode": "short",
+  "palette": "lime",
+  "outro": {
+    "cta": "for more tech in 60 seconds",
+    "next": "What is CI/CD?"
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "id": "docker-vs-kubernetes",
+  "flow": "D",
+  "visual": [
+    "illustrated-scene"
+  ],
+  "language": "en",
+  "voice": {
+    "engine": "edge",
+    "voice": "en-US-BrianNeural",
+    "tempo": 1.15
+  },
+  "pause": {
+    "line": 0.5,
+    "scene": 0.9
+  },
+  "outroHold": 3,
+  "pronounce": {
+    "K8s": "Kates"
+  },
+  "spelling": {},
+  "scenes": [
+    {
+      "id": "hook",
+      "lines": [
+        {
+          "text": "Docker versus Kubernetes is the wrong fight, because one of them does not even build the thing it runs.",
+          "fact": "f-0308"
+        }
+      ]
+    },
+    {
+      "id": "thing1",
+      "lines": [
+        {
+          "text": "Docker fixes the oldest bug in tech, an app that works on your laptop and breaks on the server.",
+          "fact": "f-0301"
+        },
+        {
+          "text": "Docker packs the app with everything it needs to start, the runtime, the code and the settings, into one image.",
+          "fact": "f-0302"
+        },
+        {
+          "text": "So the app runs the same way on every machine that has Docker.",
+          "fact": "f-0301"
+        }
+      ]
+    },
+    {
+      "id": "thing2",
+      "lines": [
+        {
+          "text": "Kubernetes, or K8s, takes its name from the Greek word for a helmsman.",
+          "fact": "f-0304"
+        },
+        {
+          "text": "K8s builds nothing at all.",
+          "fact": "f-0308"
+        },
+        {
+          "text": "Kubernetes runs your containers across many machines and decides where each one fits.",
+          "fact": "f-0310"
+        }
+      ]
+    },
+    {
+      "id": "ruler",
+      "lines": [
+        {
+          "text": "Now picture one container crashing at three in the morning.",
+          "claim": false
+        },
+        {
+          "text": "Kubernetes restarts the container that failed and replaces the ones that stop answering their health check.",
+          "fact": "f-0307"
+        }
+      ]
+    },
+    {
+      "id": "closing",
+      "lines": [
+        {
+          "text": "In a twist, Kubernetes stopped using Docker to run containers.",
+          "fact": "f-0309"
+        },
+        {
+          "text": "Yet images built with Docker still run on Kubernetes exactly as before.",
+          "fact": "f-0309"
+        }
+      ]
+    },
+    {
+      "id": "payoff",
+      "lines": [
+        {
+          "text": "So Docker packs the box, and Kubernetes steers the whole fleet of boxes.",
+          "fact": "f-0303"
+        }
+      ]
+    },
+    {
+      "id": "share",
+      "lines": [
+        {
+          "text": "Send this to the friend who thinks they have to pick just one.",
+          "claim": false
+        }
+      ]
+    }
+  ]
+}
