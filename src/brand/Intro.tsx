@@ -1,7 +1,7 @@
 import {AudioLines, Clapperboard, FileSearch, Film, PenLine, Upload} from "lucide-react";
 import type {LucideIcon} from "lucide-react";
 import React from "react";
-import {AbsoluteFill, interpolate, useCurrentFrame, useVideoConfig} from "remotion";
+import {AbsoluteFill, interpolate, useCurrentFrame} from "remotion";
 import {ThemedIcon} from "../shared/icons/ThemedIcon";
 import {PALETTES} from "../shared/palettes";
 import {clamp, easeOut} from "../shared/motion/anim";
@@ -10,9 +10,12 @@ import {FONT} from "../shared/theme";
 /**
  * The README intro (docs/assets/intro.gif): minimal, futuristic, loops cleanly.
  * Not a video in the pipeline (no voice, no palette rotation). Render with
- * `bun run intro`. 1200×600, 30 fps, 7 s.
+ * `bun run intro`. 1200×600, 60 fps, 7 s.
  */
-export const INTRO = {w: 1200, h: 600, fps: 30, frames: 210};
+export const INTRO = {w: 1200, h: 600, fps: 60, frames: 420};
+
+/** Timings below are written in 30 fps beats; this clock maps 60 fps frames onto them. */
+const useBeat = () => (useCurrentFrame() * 30) / INTRO.fps;
 
 const P = PALETTES.violet;
 const CYAN = PALETTES.ocean.accent;
@@ -28,7 +31,7 @@ const STEPS: {icon: LucideIcon; label: string}[] = [
 
 /** Perspective grid floor + a scanline: the "futuristic" layer, kept faint. */
 const Grid: React.FC<{k: number}> = ({k}) => {
-  const frame = useCurrentFrame();
+  const frame = useBeat();
   const scan = (frame * 6) % (INTRO.h + 200) - 100;
   return (
     <AbsoluteFill style={{opacity: k}}>
@@ -55,7 +58,7 @@ const Grid: React.FC<{k: number}> = ({k}) => {
 
 /** The wordmark types in letter by letter with a cursor. */
 const Wordmark: React.FC = () => {
-  const frame = useCurrentFrame();
+  const frame = useBeat();
   const text = "vidkits";
   const n = Math.min(text.length, Math.max(0, Math.floor((frame - 8) / 3)));
   const cursorOn = Math.floor(frame / 8) % 2 === 0 || n < text.length;
@@ -73,7 +76,7 @@ const Wordmark: React.FC = () => {
 
 /** The pipeline: six steps light up as a pulse runs through them. */
 const Pipeline: React.FC = () => {
-  const frame = useCurrentFrame();
+  const frame = useBeat();
   const t0 = 62;
   const span = 84;
   const show = interpolate(frame, [52, 64], [0, 1], clamp);
@@ -103,22 +106,9 @@ const Pipeline: React.FC = () => {
   );
 };
 
-/** The end line: what you type, and what you get. */
-const Tagline: React.FC = () => {
-  const frame = useCurrentFrame();
-  const k = interpolate(frame, [150, 164], [0, 1], {...clamp, easing: easeOut});
-  return (
-    <div style={{position: "absolute", left: 0, right: 0, top: INTRO.h - 92, textAlign: "center", opacity: k, transform: `translateY(${(1 - k) * 12}px)`}}>
-      <span style={{fontFamily: "ui-monospace, Menlo, monospace", fontSize: 26, color: P.muted}}>"make a video about DNS"</span>
-      <span style={{fontFamily: FONT.sans, fontSize: 26, color: CYAN, margin: "0 18px"}}>→</span>
-      <span style={{fontFamily: FONT.sans, fontWeight: 800, fontSize: 26, color: "#FFFFFF"}}>a narrated, fact-checked short</span>
-    </div>
-  );
-};
-
 export const Intro: React.FC = () => {
-  const frame = useCurrentFrame();
-  const {durationInFrames} = useVideoConfig();
+  const frame = useBeat();
+  const durationInFrames = (INTRO.frames * 30) / INTRO.fps;
   // Fade in from black and back out, so the GIF loops without a jump.
   const fade = Math.min(interpolate(frame, [0, 10], [0, 1], clamp), interpolate(frame, [durationInFrames - 14, durationInFrames - 1], [1, 0], clamp));
   return (
@@ -127,7 +117,6 @@ export const Intro: React.FC = () => {
         <Grid k={1} />
         <Wordmark />
         <Pipeline />
-        <Tagline />
       </AbsoluteFill>
     </AbsoluteFill>
   );
