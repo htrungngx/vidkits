@@ -1,4 +1,6 @@
-# shorts-kit
+# vidkits
+
+![vidkits: a topic in, a narrated, fact-checked short out](docs/assets/intro.gif)
 
 Make narrated vertical videos (TikTok, YouTube Shorts, Reels) with a coding agent.
 You give it a topic; it checks the facts, writes the script, records the voice,
@@ -140,6 +142,7 @@ scripts/                 the bun run commands
 | `bun run export <id>` | layers and a timeline for DaVinci Resolve or Final Cut |
 | `bun run preview` | local dashboard of every video's progress |
 | `bun run check` | type-check and code boundaries |
+| `bun run intro` | re-render the README animation (`src/brand/` → `docs/assets/intro.gif`) |
 | `bun run ingest <id> <file>` / `cut <id>` | use your own recording instead of TTS |
 
 ## When something goes wrong

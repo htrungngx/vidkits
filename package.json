@@ -20,6 +20,7 @@
     "sheet": "bun scripts/sheet.ts",
     "render": "bun scripts/remotion.ts render",
     "cover": "bun scripts/remotion.ts cover",
+    "intro": "bun scripts/intro.ts",
     "export": "bun scripts/export.ts",
     "normalize": "bun scripts/normalize.ts",
     "encode": "bun scripts/encode.ts",
