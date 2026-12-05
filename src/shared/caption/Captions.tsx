@@ -104,6 +104,8 @@ export const Captions: React.FC<{
    * Case and trailing punctuation of the spoken word are kept.
    */
   mask?: Record<string, string>;
+  /** A solid plate behind the words (busy backgrounds). */
+  plate?: boolean;
 }> = ({
   voice,
   palette,
@@ -113,6 +115,7 @@ export const Captions: React.FC<{
   maxWidth: maxWidthProp,
   secondLanguage = true,
   mask,
+  plate = false,
 }) => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
@@ -154,6 +157,7 @@ export const Captions: React.FC<{
             // Flat design: sentence case, plain ink on the solid ground (no stroke, no shadow).
             textTransform: uppercase && !palette.flat ? "uppercase" : "none",
             ...(palette.flat ? {} : {WebkitTextStroke: "10px #000", paintOrder: "stroke fill", textShadow: "0 6px 18px rgba(0,0,0,0.6)"}),
+            ...(plate ? {background: "#FFFFFFEB", padding: "14px 22px", boxDecorationBreak: "clone" as const, WebkitBoxDecorationBreak: "clone" as const} : {}),
             pointerEvents: "none",
           }}
         >

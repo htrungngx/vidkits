@@ -44,6 +44,7 @@ are just illustration.
 | Video | Date | What we learned about the flow | Result |
 | --- | --- | --- | --- |
 | duo-vs-fold8 | 2026-11-26 | Content and the weight ruler worked; the two phones were generic outlines, not the real phones, so the side-by-side lost its point. Show the real objects. | not posted; owner review of the render (one data point) |
+| vertical-vs-horizontal-scaling | 2026-12-05 | One 3D world with the road forking to both sides kept both things on screen. v1 explained scale-out in two lines and the owner found it "not intuitive"; v2 gave the weaker-understood side three lines, load bars and labels. Give each side the same depth of explanation. | not posted; owner review (one data point) |
 | ram-vs-rom | 2026-11-26 | Real photos of both things fixed the duo-vs-fold8 complaint; owner: "it's better". Wants an outro and a catchier edit. | not posted; owner review (one data point) |
 
 ## Change log

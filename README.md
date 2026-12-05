@@ -98,7 +98,7 @@ bun run cover my-video                  # out/my-video/my-video-cover.png
 These live in `SOUL.md`, `docs/soul/` and `docs/soul/thresholds.json`, and `bun run lint`
 checks the parts it can measure:
 
-- **45–55 seconds**, outro included: the feed rewards videos people finish
+- **50–60 seconds**, outro included: the feed rewards videos people finish
   (`docs/lessons/feed-signals.md`).
 - **Hook in the first sentence**, answered only at the end; something on screen changes
   at least every 2 seconds; a progress bar at the top.
@@ -159,7 +159,7 @@ scripts/                 the bun run commands
 | Problem | Fix |
 | --- | --- |
 | `edge` voice times out or returns 403 | make sure `.venv-edge` exists with `edge-tts` 7.3 or newer (Microsoft changed its handshake in Oct 2026) |
-| `lint` says the length is outside 45–55 s | cut a sentence; do not speed the voice up |
+| `lint` says the length is outside 50–60 s | cut a sentence; do not speed the voice up |
 | a render exits but the file is missing or short | run `bun run still <id> --frame=0` to see the real error |
 | text cut off or under the app's buttons | `bun run still` draws the safe zones; keep text inside them |
 
