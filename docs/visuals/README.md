@@ -23,6 +23,7 @@ combination in `narration.json` → `visual`, using the ids below. An empty list
 | `globe` | §5i | [`globe.md`](globe.md) | the planet: great-circle lines, distances, the pull-out from a scene to Earth |
 | `talking-head` | §5j | [`talking-head.md`](talking-head.md) | a filmed take is the voice; Whisper, reasoned cuts, effects off the face |
 | `3d-explainer` | §5k | [`3d-explainer.md`](3d-explainer.md) | one low-poly 3D world, a moving camera, chapter HUD, labels pinned to objects |
+| `3d-diorama` | §5 | [`3d-diorama.md`](3d-diorama.md) | a bright isometric 3D miniature world; the camera establishes, follows what is named and travels between subjects (§5) |
 
 ## Choosing
 

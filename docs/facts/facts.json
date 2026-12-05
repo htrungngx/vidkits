@@ -989,5 +989,101 @@
         ]
       }
     ]
+  },
+  {
+    "id": "f-0901",
+    "claim": "A load balancer distributes incoming traffic across multiple targets, such as servers",
+    "value": "spreads traffic",
+    "status": "verified",
+    "sources": [
+      "s-0901"
+    ],
+    "checkedAt": "2026-12-05",
+    "usedIn": [
+      {
+        "video": "what-is-a-load-balancer",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-0902",
+    "claim": "A load balancer monitors the health of its targets and routes traffic only to the healthy ones",
+    "value": "health checks",
+    "status": "verified",
+    "sources": [
+      "s-0901"
+    ],
+    "checkedAt": "2026-12-05",
+    "usedIn": [
+      {
+        "video": "what-is-a-load-balancer",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-0903",
+    "claim": "Using a load balancer increases the availability and fault tolerance of applications",
+    "value": "availability",
+    "status": "verified",
+    "sources": [
+      "s-0901"
+    ],
+    "checkedAt": "2026-12-05",
+    "usedIn": [
+      {
+        "video": "what-is-a-load-balancer",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-0904",
+    "claim": "Servers can be added to or removed from a load balancer as needs change, without disrupting the overall flow of requests",
+    "value": "add servers live",
+    "status": "verified",
+    "sources": [
+      "s-0901"
+    ],
+    "checkedAt": "2026-12-05",
+    "usedIn": [
+      {
+        "video": "what-is-a-load-balancer",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-0905",
+    "claim": "Round-robin sends requests to the servers in turn; least-connected sends the next request to the server with the fewest active connections",
+    "value": "round robin / least connected",
+    "status": "verified",
+    "sources": [
+      "s-0902"
+    ],
+    "checkedAt": "2026-12-05",
+    "usedIn": [
+      {
+        "video": "what-is-a-load-balancer",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-0906",
+    "claim": "Load balancing is used to optimise resource use, maximise throughput, reduce latency and make systems fault tolerant",
+    "value": "why balance",
+    "status": "verified",
+    "sources": [
+      "s-0902"
+    ],
+    "checkedAt": "2026-12-05",
+    "usedIn": [
+      {
+        "video": "what-is-a-load-balancer",
+        "scenes": []
+      }
+    ]
   }
 ]

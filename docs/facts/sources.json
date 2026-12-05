@@ -327,5 +327,21 @@
     "publisher": "MDN Web Docs (Mozilla)",
     "tier": 1,
     "accessed": "2026-11-28"
+  },
+  {
+    "id": "s-0901",
+    "title": "What is Elastic Load Balancing?",
+    "url": "https://docs.aws.amazon.com/elasticloadbalancing/latest/userguide/what-is-load-balancing.html",
+    "publisher": "Amazon Web Services",
+    "tier": 1,
+    "accessed": "2026-12-05"
+  },
+  {
+    "id": "s-0902",
+    "title": "Using nginx as HTTP load balancer",
+    "url": "https://nginx.org/en/docs/http/load_balancing.html",
+    "publisher": "nginx.org",
+    "tier": 1,
+    "accessed": "2026-12-05"
   }
 ]

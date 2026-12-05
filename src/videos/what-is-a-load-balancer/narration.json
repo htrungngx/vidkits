@@ -1,0 +1,93 @@
+{
+  "id": "what-is-a-load-balancer",
+  "flow": "H",
+  "visual": [
+    "3d-diorama"
+  ],
+  "language": "en",
+  "voice": {
+    "engine": "edge",
+    "voice": "en-US-BrianNeural",
+    "tempo": 1.15
+  },
+  "pause": {
+    "line": 0.5,
+    "scene": 0.9
+  },
+  "outroHold": 2.5,
+  "pronounce": {},
+  "spelling": {},
+  "scenes": [
+    {
+      "id": "hook",
+      "lines": [
+        {
+          "text": "When every request piles onto one server, the line just keeps growing, so how do big sites stay fast? They use a load balancer.",
+          "fact": "f-0906"
+        }
+      ]
+    },
+    {
+      "id": "problem",
+      "lines": [
+        {
+          "text": "With a single server, every visitor waits in the same queue, and if that server breaks, the whole site goes down with it.",
+          "fact": "f-0903"
+        }
+      ]
+    },
+    {
+      "id": "layer1",
+      "lines": [
+        {
+          "text": "A load balancer stands in front of several servers and spreads the incoming traffic across all of them.",
+          "fact": "f-0901"
+        }
+      ]
+    },
+    {
+      "id": "layer2",
+      "lines": [
+        {
+          "text": "The simplest method is round robin, where each new request goes to the next server in turn.",
+          "fact": "f-0905"
+        },
+        {
+          "text": "A smarter method sends it to the server with the fewest active connections.",
+          "fact": "f-0905"
+        }
+      ]
+    },
+    {
+      "id": "hardest",
+      "lines": [
+        {
+          "text": "Here is the clever part, the load balancer keeps checking the health of every server.",
+          "fact": "f-0902"
+        },
+        {
+          "text": "When one fails, traffic flows only to the healthy ones, and the site stays up.",
+          "fact": "f-0903"
+        }
+      ]
+    },
+    {
+      "id": "payoff",
+      "lines": [
+        {
+          "text": "And when traffic grows, you add more servers behind it without stopping the flow.",
+          "fact": "f-0904"
+        }
+      ]
+    },
+    {
+      "id": "share",
+      "lines": [
+        {
+          "text": "Tell me in the comments which site you have seen crash under a rush.",
+          "claim": false
+        }
+      ]
+    }
+  ]
+}
