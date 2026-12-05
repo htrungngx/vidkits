@@ -25,7 +25,7 @@ keep watching our video".
 
 | Signal TikTok names | What the video does | Where the rule lives |
 | --- | --- | --- |
-| finishing the video | 45–55 s total including the outro (`targetDurationSeconds`); the outro is short (`outroHoldSeconds`) so the finish line is close | §3, §2 |
+| finishing the video | 50–60 s total (45–55 s until 2026-12-05, when 45 s felt short) including the outro (`targetDurationSeconds`); the outro is short (`outroHoldSeconds`) so the finish line is close | §3, §2 |
 | finishing the video | hook in the first sentence, ≤ ~2.5 s to the question; frame 0 already shows both things | §2, §3 retention kit |
 | finishing the video | a visible change every `visualChangeMaxSeconds`; progress bar | §3, §12 |
 | finishing the video | an open loop: the hook's question is only answered in the payoff, so leaving early leaves it unanswered | §3c rule 1 |

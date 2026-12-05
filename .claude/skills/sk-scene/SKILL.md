@@ -25,6 +25,12 @@ Announce: "Using sk-scene for <id>." Rules: §5 (`docs/soul/03-visuals.md`) and 
     no still frame under speech, a visible change every
    `visualChangeMaxSeconds`, on-frame text only for what the ear can't catch
    (≤ `onFrameTextMaxSceneShare` of scenes, never a copy of the caption).
+   Visual `3d-diorama`: one `Diorama` canvas as `ShortsTemplate`'s `background`, shots
+   from words with `directed`/`orbit`/`drift`/`follow`, camera grammar in
+   `docs/visuals/3d-diorama.md` (establish, named → framed, follow the flow, travel).
+   2D layer: `diorama/Callout` (one dark box at a time), `diorama/Tags` (labels pinned to 3D points: "copy 2", "session"). Servers face their road and the camera; things that
+   travel use the road's corner points; show load with a bar, not only with vans. A
+   series video puts `SeriesCard` in its hook scene (`series` in video.json).
 5. **SFX** in `Video.tsx` (`sfx={...}`): a whoosh per cut, accents on key beats,
    ≤ `sfxMaxPerVideo`, cards in `docs/shots/sfx/`.
 6. **Cover** in `Cover.tsx`: kicker, one big number or word, ~3 words, no spoiler.
