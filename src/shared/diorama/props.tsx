@@ -118,13 +118,17 @@ export const Van: React.FC<{p: V3; heading: number; tint?: string}> = ({p, headi
   </group>
 );
 
-/** Position and heading along a polyline at t (0..1), by segment count (not arc length). */
+/** Position and heading along a polyline at t (0..1), at constant speed (by arc length). */
 export const along = (pts: readonly V3[], t: number): {p: V3; heading: number} => {
-  const n = pts.length - 1;
-  const k = Math.max(0, Math.min(0.9999, t)) * n;
-  const i = Math.floor(k);
-  const f = k - i;
-  const a = pts[i];
-  const b = pts[i + 1];
-  return {p: [a[0] + (b[0] - a[0]) * f, a[1] + (b[1] - a[1]) * f, a[2] + (b[2] - a[2]) * f], heading: Math.atan2(-(b[2] - a[2]), b[0] - a[0])};
+  const segs = pts.slice(1).map((b, i) => ({a: pts[i], b, len: Math.hypot(b[0] - pts[i][0], b[2] - pts[i][2])})).filter((s) => s.len > 0);
+  const total = segs.reduce((s, x) => s + x.len, 0);
+  let d = Math.max(0, Math.min(1, t)) * total;
+  for (const [i, s] of segs.entries()) {
+    if (d <= s.len || i === segs.length - 1) {
+      const f = Math.min(1, d / s.len);
+      return {p: [s.a[0] + (s.b[0] - s.a[0]) * f, s.a[1] + (s.b[1] - s.a[1]) * f, s.a[2] + (s.b[2] - s.a[2]) * f], heading: Math.atan2(-(s.b[2] - s.a[2]), s.b[0] - s.a[0])};
+    }
+    d -= s.len;
+  }
+  return {p: pts[0], heading: 0};
 };

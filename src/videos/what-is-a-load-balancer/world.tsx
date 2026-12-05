@@ -38,7 +38,11 @@ export const B = {
   healthy: w("hardest", "healthy"),
   add: w("payoff", "add"),
   breaks: w("problem", "breaks"),
+  front: w("layer1", "Every"),
+  sticky: w("layer2", "stick"),
 };
+/** The junction where the server street meets the main road; every server has its own lane off it. */
+const JX = 60;
 
 /** Which servers exist and can take traffic at a beat. */
 const serverState = (i: number, beat: number): "ok" | "busy" | "down" | "off" => {
@@ -56,11 +60,19 @@ const healthy = (beat: number) => SERVERS.map((_, i) => i).filter((i) => serverS
 /** Vans after the load balancer arrives: one every 14 beats, routed by the method in force at departure. */
 const SPAWN = 14;
 const LIFE = 70;
-const routeTo = (s: number): V3[] => [START, [-40, 0, 0], HUB, [60, 0, SERVERS[s][2]], [SERVERS[s][0] - 22, 0, SERVERS[s][2]]];
+/** Vans drive on the roads: main road → through the hub → junction → along the server street → the server's lane. */
+const routeTo = (s: number): V3[] => [START, HUB, [JX, 0, 0], [JX, 0, SERVERS[s][2]], [SERVERS[s][0] - 22, 0, SERVERS[s][2]]];
+/** The visitor who sticks to one server (every third van in "stick"). */
+const STICKY_SERVER = 2;
+const isSticky = (n: number) => {
+  const dep = B.spreads + n * SPAWN;
+  return dep >= B.sticky && dep < B.checking && n % 3 === 0;
+};
 const vanTarget = (n: number) => {
   const dep = B.spreads + n * SPAWN;
   const ok = healthy(dep + LIFE * 0.4);
-  if (dep >= B.smarter && dep < B.checking) return ok.includes(1) ? 1 : ok[0]; // least connected: server 2 has the fewest
+  if (dep >= B.smarter && dep < B.sticky) return ok.includes(1) ? 1 : ok[0]; // least connected: server 2 has the fewest
+  if (isSticky(n)) return STICKY_SERVER; // the same visitor, the same server
   return ok[n % ok.length]; // round robin over the healthy servers
 };
 export const vanAt = (n: number, beat: number) => {
@@ -71,6 +83,8 @@ export const vanAt = (n: number, beat: number) => {
 };
 /** The van the camera rides with in "round robin". */
 const RIDER = Math.max(0, Math.ceil((B.round - 20 - B.spreads) / SPAWN));
+/** Where the rider is, held at its start before departure and at the server after arrival (the camera never snaps). */
+const riderAt = (beat: number): V3 => along(routeTo(vanTarget(RIDER)), (beat - (B.spreads + RIDER * SPAWN)) / LIFE).p;
 
 const WIDE = orbit([-10, 0, 0], 195, 34, 920);
 
@@ -84,8 +98,10 @@ const shots: Shot[] = [
   {at: w("layer1", "A"), pose: drift([-10, 0, 0], 195, 34, 920, {from: w("layer1", "A")}), move: 26},
   {at: B.lbIn, pose: drift([0, 6, 0], 210, 30, 380, {from: B.lbIn, degPerSec: 5}), move: 18},
   {at: B.several, pose: drift([90, 0, 0], 195, 36, 720, {from: B.several}), move: 22},
-  {at: B.round, pose: follow((b) => vanAt(RIDER, b)?.p ?? HUB, [-190, 160, 110], 30), move: 16},
+  {at: B.front, pose: drift([0, 8, 0], 200, 28, 300, {from: B.front, degPerSec: -4}), move: 18},
+  {at: B.round, pose: follow(riderAt, [-200, 200, 30], 30), move: 16},
   {at: B.smarter, pose: drift([160, 0, 0], 255, 30, 430, {from: B.smarter, degPerSec: -3}), move: 9},
+  {at: B.sticky, pose: drift([110, 0, 40], 140, 48, 520, {from: B.sticky, degPerSec: 3}), move: 14},
   {at: B.checking, pose: drift([0, 10, 0], 215, 28, 270, {from: B.checking, degPerSec: 4}), move: 20},
   {at: B.fails, pose: orbit([160, 20, 0], 190, 22, 230), move: 0},
   {at: B.healthy, pose: drift([90, 0, 0], 230, 40, 680, {from: B.healthy}), move: 22},
@@ -112,7 +128,7 @@ const Queue: React.FC<{beat: number}> = ({beat}) => {
 
 /** Parcels stacked by each server = its active connections (during "fewest connections"). */
 const Connections: React.FC<{beat: number}> = ({beat}) => {
-  if (beat < B.smarter - 6 || beat >= B.checking) return null;
+  if (beat < B.smarter - 6 || beat >= B.sticky) return null;
   const counts = [3, 1, 4];
   return (
     <>
@@ -157,7 +173,8 @@ export const World3D: React.FC = () => {
     <Diorama camera={camera}>
       {/* roads: the one-server road first; the hub's branches appear with it */}
       <Road a={START} b={[140, 0, 0]} />
-      {lb > 0 ? SERVERS.slice(0, beat >= B.add ? 5 : 3).map((s, i) => <Road key={i} a={[60, 0, 0]} b={[s[0] - 20, 0, s[2]]} w={14} />) : null}
+      {lb > 0 ? <Road a={[JX, 0, -70]} b={[JX, 0, 70]} w={14} /> : null}
+      {lb > 0 ? SERVERS.slice(0, beat >= B.add ? 5 : 3).map((s, i) => <Road key={i} a={[JX, 0, s[2]]} b={[s[0] - 20, 0, s[2]]} w={14} />) : null}
       <Hub p={HUB} rise={lb} pulse={beat >= B.checking && beat < B.healthy ? 0.5 + 0.5 * Math.sin(beat / 3) : 0} />
       {SERVERS.map((s, i) => (
         <Server key={i} p={s} state={serverState(i, beat)} rise={serverState(i, beat) === "off" ? 0 : rise(i, beat)} pulse={vans.some((v) => v.s!.target === i && (beat - (B.spreads + v.n * SPAWN)) / LIFE > 0.93) ? 1 : 0} />
@@ -172,7 +189,7 @@ export const World3D: React.FC = () => {
       <Connections beat={beat} />
       <Pulses beat={beat} />
       {vans.map((v) => (
-        <Van key={v.n} p={v.s!.p} heading={v.s!.heading} tint={v.n === RIDER && beat >= B.round - 20 && beat < B.smarter ? DAY.accent : "#9AA7B4"} />
+        <Van key={v.n} p={v.s!.p} heading={v.s!.heading} tint={v.n === RIDER && beat >= B.round - 20 && beat < B.smarter ? DAY.accent : isSticky(v.n) ? "#5FA8E0" : "#9AA7B4"} />
       ))}
     </Diorama>
   );

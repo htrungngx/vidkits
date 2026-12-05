@@ -28,7 +28,7 @@ export const Cover: React.FC<{safe: boolean}> = ({safe}) => (
           color: p.text,
         }}
       >
-        <div style={{fontSize: 52, fontWeight: 500, color: p.muted}}>What is a load balancer</div>
+        <div style={{fontSize: 52, fontWeight: 500, color: p.muted}}>Day 6 of 20: load balancers</div>
         <div style={{fontSize: 230, fontWeight: 800, lineHeight: 1, letterSpacing: -10, color: p.text}}>1 → 3</div>
         <div style={{fontSize: 96, fontWeight: 800, letterSpacing: -2, color: p.text}}>Who gets the next one?</div>
       </div>

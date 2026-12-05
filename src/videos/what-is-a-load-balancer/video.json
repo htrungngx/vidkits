@@ -5,5 +5,10 @@
   "outro": {
     "cta": "for more tech in 60 seconds",
     "next": "Scale up vs out"
+  },
+  "series": {
+    "day": 6,
+    "of": 20,
+    "name": "DevOps in 20 days"
   }
 }

@@ -1085,5 +1085,37 @@
         "scenes": []
       }
     ]
+  },
+  {
+    "id": "f-0907",
+    "claim": "With ip-hash, the client's IP address picks the server, so requests from the same client always go to the same server unless it is unavailable (sticky or persistent sessions)",
+    "value": "sticky sessions",
+    "status": "verified",
+    "sources": [
+      "s-0902"
+    ],
+    "checkedAt": "2026-12-05",
+    "usedIn": [
+      {
+        "video": "what-is-a-load-balancer",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-0908",
+    "claim": "A load balancer accepts incoming traffic from clients and routes requests to its registered targets",
+    "value": "front door",
+    "status": "verified",
+    "sources": [
+      "s-0903"
+    ],
+    "checkedAt": "2026-12-05",
+    "usedIn": [
+      {
+        "video": "what-is-a-load-balancer",
+        "scenes": []
+      }
+    ]
   }
 ]

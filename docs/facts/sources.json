@@ -343,5 +343,13 @@
     "publisher": "nginx.org",
     "tier": 1,
     "accessed": "2026-12-05"
+  },
+  {
+    "id": "s-0903",
+    "title": "How Elastic Load Balancing works",
+    "url": "https://docs.aws.amazon.com/elasticloadbalancing/latest/userguide/how-elastic-load-balancing-works.html",
+    "publisher": "Amazon Web Services",
+    "tier": 1,
+    "accessed": "2026-12-05"
   }
 ]

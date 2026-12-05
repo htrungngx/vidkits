@@ -22,6 +22,10 @@
       "id": "hook",
       "lines": [
         {
+          "text": "Day 6 of 20 days of DevOps.",
+          "claim": false
+        },
+        {
           "text": "When every request piles onto one server, the line just keeps growing, so how do big sites stay fast? They use a load balancer.",
           "fact": "f-0906"
         }
@@ -42,6 +46,10 @@
         {
           "text": "A load balancer stands in front of several servers and spreads the incoming traffic across all of them.",
           "fact": "f-0901"
+        },
+        {
+          "text": "Every visitor's request arrives at the load balancer first, and it picks a server to handle it.",
+          "fact": "f-0908"
         }
       ]
     },
@@ -55,6 +63,10 @@
         {
           "text": "A smarter method sends it to the server with the fewest active connections.",
           "fact": "f-0905"
+        },
+        {
+          "text": "Or it can stick each visitor to one server, so their session stays in one place.",
+          "fact": "f-0907"
         }
       ]
     },

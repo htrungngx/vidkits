@@ -1,11 +1,15 @@
 import React from "react";
 import {AbsoluteFill, interpolate} from "remotion";
 import {PANEL_LEFT, STAGE_TOP} from "../../shared/frame/SafeZones";
+import {SeriesCard, type Series} from "../../shared/frame/SeriesCard";
 import type {SceneComponent} from "../../shared/frame/ShortsTemplate";
 import {clamp, easeOut} from "../../shared/motion/anim";
 import {useCurrentFrame} from "../../shared/motion/clock";
 import {FONT} from "../../shared/theme";
 import {wordFrame} from "../../shared/timings";
+import video from "./video.json";
+
+const SERIES = (video as {series?: Series}).series;
 
 /**
  * The 2D layer over the diorama (world.tsx is the background): one data callout at a
@@ -27,8 +31,9 @@ const Callout: React.FC<{big: string; small?: string; at: number; out?: number; 
 
 const f = (words: Parameters<typeof wordFrame>[0], w: string, n = 1) => wordFrame(words, w, n);
 
-const Hook: SceneComponent = ({words}) => (
+const Hook: SceneComponent = ({words, palette}) => (
   <AbsoluteFill>
+    {SERIES ? <SeriesCard series={SERIES} palette={palette} out={f(words, "When")} /> : null}
     <Callout big="1 server" small="one line for everyone" at={f(words, "line")} out={f(words, "load")} />
   </AbsoluteFill>
 );
@@ -39,13 +44,15 @@ const Problem: SceneComponent = ({words}) => (
 );
 const Layer1: SceneComponent = ({words}) => (
   <AbsoluteFill>
-    <Callout big="1 → 3 servers" small="traffic spread across them" at={f(words, "several")} />
+    <Callout big="1 → 3 servers" small="traffic spread across them" at={f(words, "several")} out={f(words, "Every")} />
+    <Callout big="1 front door" small="every request goes through it" at={f(words, "Every")} />
   </AbsoluteFill>
 );
 const Layer2: SceneComponent = ({words}) => (
   <AbsoluteFill>
     <Callout big="Round robin" small="next server, in turn" at={f(words, "round")} out={f(words, "smarter")} />
-    <Callout big="Least connections" small="the emptiest server wins" at={f(words, "smarter")} />
+    <Callout big="Least connections" small="the emptiest server wins" at={f(words, "smarter")} out={f(words, "stick")} />
+    <Callout big="Sticky sessions" small="same visitor, same server" at={f(words, "stick")} accent="#A9D4F5" />
   </AbsoluteFill>
 );
 const Hardest: SceneComponent = ({words}) => (

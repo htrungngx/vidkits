@@ -77,6 +77,12 @@ and the reference's genre.
   turn the camera so the route climbs the frame (from behind the start, looking up the path).
 - **Too high = only roofs.** Elevation above ~45° shows roofs only; 30–38° shows fronts.
 
+- **Travellers off the road.** A route must use the road's own corner points (build roads
+  and routes from the same constants; lanes meet at right angles like real streets).
+  `along` moves at constant speed by arc length.
+- **The chase camera snaps** when its subject disappears. Follow a position that holds
+  at the start before departure and at the destination after arrival.
+
 ## Licences
 
 Procedural geometry needs none. A downloaded model follows `docs/visuals/3d-explainer.md`

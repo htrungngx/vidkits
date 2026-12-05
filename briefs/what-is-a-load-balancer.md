@@ -26,24 +26,27 @@ Illustrative, no brands.
 
 | Words | Shot | World |
 | --- | --- | --- |
-| hook start → "server" | establishing wide → glide in | the queue grows at one busy server |
+| intro "Day 6 of 20 days of DevOps" | establishing wide | series card (shared `SeriesCard`, `series` in video.json) |
+| hook "When" → "server" | wide → glide in | the queue grows at one busy server |
 | hook "load balancer" | whip up high | |
 | problem "single" / "breaks" / "whole" | low new angle → hard cut close → pull back | server goes red |
 | layer1 "balancer" / "several" | glide wide → push on hub → wide | hub rises, two servers rise, vans spread |
+| layer1 "Every" | lifted view from the neighbourhood | vans enter the hub (f-0908) |
 | layer2 "round robin" | follow one van | vans go to each server in turn |
 | layer2 "smarter" | whip to a side view | parcel stacks = connections; van takes the emptiest |
+| layer2 "stick" | high view of the server street | every third van (blue) always goes to server 3 (f-0907) |
 | hardest "checking" / "fails" / "healthy" | push on hub → hard cut close → pull back | health pulses; one server red; traffic skips it |
 | payoff "add" | dolly out to the widest | two new servers rise |
 
 ## Facts
 
 f-0906 (why), f-0903 (availability), f-0901 (spreads traffic), f-0905 (round robin, least
-connected), f-0902 (health checks), f-0904 (add servers live). **Review needed:** the agent
+connected), f-0902 (health checks), f-0904 (add servers live), f-0907 (sticky sessions), f-0908 (every request goes to the load balancer). **Review needed:** the agent
 marked them `verified` itself.
 
 ## Voice
 
-Edge, en-US-BrianNeural, tempo 1.15. Length 45.3 s.
+Edge, en-US-BrianNeural, tempo 1.15. Length 56.3 s (v2: series intro, "front door" and sticky-session lines; vans drive on the roads).
 
 ## Posted
 

@@ -1,8 +1,21 @@
 {
  "shots": [
   {
-   "id": "s01",
+   "id": "s10",
    "line": 0,
+   "lineText": "Day 6 of 20 days of DevOps.",
+   "anchor": null,
+   "size": "TODO",
+   "camera": "TODO",
+   "onScreen": "TODO",
+   "text": null,
+   "transition": "cut",
+   "sfx": null,
+   "status": "built"
+  },
+  {
+   "id": "s01",
+   "line": 1,
    "lineText": "When every request piles onto one server, the line just keeps growing, so how do big sites stay fast? They use a load balancer.",
    "anchor": null,
    "size": "WS",
@@ -16,7 +29,7 @@
   },
   {
    "id": "s02",
-   "line": 1,
+   "line": 2,
    "lineText": "With a single server, every visitor waits in the same queue, and if that server breaks, the whole site goes down with it.",
    "anchor": null,
    "size": "MS",
@@ -30,7 +43,7 @@
   },
   {
    "id": "s03",
-   "line": 2,
+   "line": 3,
    "lineText": "A load balancer stands in front of several servers and spreads the incoming traffic across all of them.",
    "anchor": null,
    "size": "WS",
@@ -43,8 +56,21 @@
    "status": "built"
   },
   {
+   "id": "s11",
+   "line": 4,
+   "lineText": "Every visitor's request arrives at the load balancer first, and it picks a server to handle it.",
+   "anchor": null,
+   "size": "TODO",
+   "camera": "TODO",
+   "onScreen": "TODO",
+   "text": null,
+   "transition": "cut",
+   "sfx": null,
+   "status": "built"
+  },
+  {
    "id": "s04",
-   "line": 3,
+   "line": 5,
    "lineText": "The simplest method is round robin, where each new request goes to the next server in turn.",
    "anchor": null,
    "size": "MS",
@@ -58,7 +84,7 @@
   },
   {
    "id": "s05",
-   "line": 4,
+   "line": 6,
    "lineText": "A smarter method sends it to the server with the fewest active connections.",
    "anchor": null,
    "size": "MS",
@@ -71,8 +97,21 @@
    "status": "built"
   },
   {
+   "id": "s12",
+   "line": 7,
+   "lineText": "Or it can stick each visitor to one server, so their session stays in one place.",
+   "anchor": null,
+   "size": "TODO",
+   "camera": "TODO",
+   "onScreen": "TODO",
+   "text": null,
+   "transition": "cut",
+   "sfx": null,
+   "status": "built"
+  },
+  {
    "id": "s06",
-   "line": 5,
+   "line": 8,
    "lineText": "Here is the clever part, the load balancer keeps checking the health of every server.",
    "anchor": null,
    "size": "CU",
@@ -86,7 +125,7 @@
   },
   {
    "id": "s07",
-   "line": 6,
+   "line": 9,
    "lineText": "When one fails, traffic flows only to the healthy ones, and the site stays up.",
    "anchor": null,
    "size": "CU",
@@ -100,7 +139,7 @@
   },
   {
    "id": "s08",
-   "line": 7,
+   "line": 10,
    "lineText": "And when traffic grows, you add more servers behind it without stopping the flow.",
    "anchor": null,
    "size": "WS",
@@ -114,7 +153,7 @@
   },
   {
    "id": "s09",
-   "line": 8,
+   "line": 11,
    "lineText": "Tell me in the comments which site you have seen crash under a rush.",
    "anchor": null,
    "size": "WS",

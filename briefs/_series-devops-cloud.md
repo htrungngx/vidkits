@@ -9,7 +9,7 @@
 > row, so a viewer who finishes one is pointed at the next. Teasers stay short
 > (≤ 18 characters) to fit the outro card's NEXT line.
 >
-> Already made: `docker-vs-kubernetes` (outro → "Git vs GitHub", row 1); row 1 `git-vs-github` made 2026-11-27 (47.2 s, lime, outro → "What is CI/CD?"); row 2 `what-is-cicd` made 2026-11-27 (53.9 s, rose, outro → "Containers vs VMs"); row 3 `containers-vs-vms` made 2026-11-27 (49.1 s, ocean, outro → "What is DNS?"); row 4 `what-is-dns` made 2026-11-28 (54.2 s, ember, outro → "What is a CDN?"); row 5 `what-is-a-cdn` made 2026-11-28 (54.5 s, flat pine, 60 fps, outro → "Load balancers"); row 6 `what-is-a-load-balancer` made 2026-12-05 (45.3 s, ochre, 60 fps, first 3d-diorama, outro → "Scale up vs out").
+> Already made: `docker-vs-kubernetes` (outro → "Git vs GitHub", row 1); row 1 `git-vs-github` made 2026-11-27 (47.2 s, lime, outro → "What is CI/CD?"); row 2 `what-is-cicd` made 2026-11-27 (53.9 s, rose, outro → "Containers vs VMs"); row 3 `containers-vs-vms` made 2026-11-27 (49.1 s, ocean, outro → "What is DNS?"); row 4 `what-is-dns` made 2026-11-28 (54.2 s, ember, outro → "What is a CDN?"); row 5 `what-is-a-cdn` made 2026-11-28 (54.5 s, flat pine, 60 fps, outro → "Load balancers"); row 6 `what-is-a-load-balancer` made 2026-12-05 (56.3 s, ochre, 60 fps, first 3d-diorama, outro → "Scale up vs out").
 > Palette rotation continues: lime → rose → ocean → ember → violet → …
 
 Type: **VS** = A vs B comparison (flow D, side by side) · **WHAT** = one-topic
