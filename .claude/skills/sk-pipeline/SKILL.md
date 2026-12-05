@@ -37,7 +37,7 @@ Recorded voice instead of TTS: `sk-narration` → `recorded-voice.md`.
 
 Facts (1) as above, then `bun run hf new <id>` (portrait, next palette,
 `assets/vidkits-palette.css`) and follow the `hyperframes` skill for the build, with these
-vidkits rules on top: 45–55 s with the outro (FOLLOW + NEXT from `hf/<id>/vidkits.json`),
+vidkits rules on top: 50–60 s with the outro (FOLLOW + NEXT from `hf/<id>/vidkits.json`),
 colours only from `var(--vk-*)`, Lucide-style icons, no history, every claim in the ledger,
 captions on. Telemetry stays off: answer "no"
 to its usage note. Finish: `bun run hf check|render <id>`, a cover in
