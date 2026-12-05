@@ -1245,5 +1245,21 @@
         "scenes": []
       }
     ]
+  },
+  {
+    "id": "f-1009",
+    "claim": "Horizontal scaling adds instances of a given type of resource (more copies of the same server), increasing capacity and the ability to handle more traffic",
+    "value": "copies",
+    "status": "verified",
+    "sources": [
+      "s-1001"
+    ],
+    "checkedAt": "2026-12-05",
+    "usedIn": [
+      {
+        "video": "vertical-vs-horizontal-scaling",
+        "scenes": []
+      }
+    ]
   }
 ]

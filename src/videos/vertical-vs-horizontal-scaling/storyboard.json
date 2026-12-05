@@ -59,7 +59,7 @@
   {
    "id": "s05",
    "line": 4,
-   "lineText": "Scaling out means adding more servers and spreading the traffic across them, with a load balancer in front.",
+   "lineText": "Scaling out means running more copies of the same server, side by side.",
    "anchor": null,
    "size": "TODO",
    "camera": "TODO",
@@ -73,7 +73,7 @@
   {
    "id": "s06",
    "line": 5,
-   "lineText": "If one of them fails, the others keep serving.",
+   "lineText": "A load balancer in front spreads the requests, so each copy carries only a slice of the traffic.",
    "anchor": null,
    "size": "TODO",
    "camera": "TODO",
@@ -87,7 +87,7 @@
   {
    "id": "s07",
    "line": 6,
-   "lineText": "But scaling up hits a ceiling, because every machine has a biggest size.",
+   "lineText": "Need more room? Add another copy. And if one fails, the others keep serving.",
    "anchor": null,
    "size": "TODO",
    "camera": "TODO",
@@ -101,7 +101,7 @@
   {
    "id": "s08",
    "line": 7,
-   "lineText": "And resizing a running server makes it restart.",
+   "lineText": "But scaling up hits a ceiling, because every machine has a biggest size.",
    "anchor": null,
    "size": "TODO",
    "camera": "TODO",
@@ -115,7 +115,7 @@
   {
    "id": "s09",
    "line": 8,
-   "lineText": "Scaling out has its own catch. Any server must handle any request, so a user's session can't live in one server's memory.",
+   "lineText": "And resizing a running server makes it restart.",
    "anchor": null,
    "size": "TODO",
    "camera": "TODO",
@@ -129,7 +129,7 @@
   {
    "id": "s10",
    "line": 9,
-   "lineText": "That's why the sticky sessions from day 6 can hold you back.",
+   "lineText": "Scaling out has its own catch. Any copy must handle any request, so a user's session can't live in one server's memory.",
    "anchor": null,
    "size": "TODO",
    "camera": "TODO",
@@ -171,7 +171,7 @@
   {
    "id": "s13",
    "line": 12,
-   "lineText": "And when traffic drops, they remove them again, so you don't pay for idle machines.",
+   "lineText": "And when traffic drops, they remove them, so you don't pay for idle machines.",
    "anchor": null,
    "size": "TODO",
    "camera": "TODO",

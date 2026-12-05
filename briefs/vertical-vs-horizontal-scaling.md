@@ -20,7 +20,7 @@ Hook (open loop): your app slows down as traffic grows: a bigger server, or more
 
 ## Visuals: one diorama, a directed camera
 
-World (`src/videos/vertical-vs-horizontal-scaling/world.tsx`): the town, a road that forks;
+World (`src/videos/vertical-vs-horizontal-scaling/world.tsx`; labels via `src/shared/diorama/Tags.tsx`): the town, a road that forks;
 left the tower (one server that grows), right the hub and a lane of servers, later the
 shared store. Illustrative, no brands.
 
@@ -29,18 +29,20 @@ shared store. Illustrative, no brands.
 | intro "Day 7 of 20" | establishing wide | series card |
 | hook "Your" / "bigger" / "more" | push in → whip left → whip right | queues at both single servers |
 | thing1 "up" / "works" | low angle looking up → orbit | tower grows on "bigger", "processors", "memory"; queue drains |
-| thing2 "out" / "balancer" / "fails" / "others" | whip high → push hub → hard cut close → pull back | hub and servers rise; one fails red, traffic skips it |
+| thing2 "out" / "copies" / "same" | front view of the right site | copies 2 and 3 rise beside copy 1, each tagged "copy N"; every server faces the road |
+| thing2 "balancer" / "spreads" / "slice" | push on the hub → wide front view of the copies | hub rises; vans spread; load bars drop from full (red) to "⅓ of the load" each |
+| thing2 "Add" / "fails" / "others" | pull back → hard cut close → pull back | copy 4 rises; copy 2 fails ("down"), the others take its share |
 | ruler "But" / "restart" | side view of the tower top → hard cut close | tower hits the red ceiling; lights go dark on restart |
-| closing "catch" / "Any" / "session" / "can't" / "sticky" / "Keep" | whip → follow the blue van → push on the session cube → cut → high → glide | session cube in server 1's memory; blue van lost at server 3 (red); all traffic stuck on server 1; shared store rises, cube moves there, cables to every server |
-| payoff "add" / "remove" | dolly out to the widest | autoscale adds servers, then removes two |
+| closing "catch" / "Any" / "session" / "can't" / "Keep" | whip → follow the blue van → push on the session cube → cut → glide | "session" cube in copy 1's memory; blue van at copy 3: "no session here" (red); shared store rises, cube moves there, cables to every copy |
+| payoff "add" / "drops" | over the copies → dolly out to the widest | traffic rises, two copies "auto-added"; traffic drops, they are removed |
 
 ## Facts
 
-f-1001..f-1008. **Review needed:** the agent marked them `verified` itself.
+f-1001..f-1009. **Review needed:** the agent marked them `verified` itself.
 
 ## Voice
 
-Edge, en-US-BrianNeural, tempo 1.15. Length 56.0 s.
+Edge, en-US-BrianNeural, tempo 1.15. Length 58.9 s (v2 2026-12-05: servers face the road, load bars, 3D labels, scale-out explained in three lines).
 
 ## Posted
 

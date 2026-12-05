@@ -83,6 +83,14 @@ and the reference's genre.
 - **The chase camera snaps** when its subject disappears. Follow a position that holds
   at the start before departure and at the destination after arrival.
 
+- **Servers turned away from the camera** read as blank boxes (and as "rotated wrong").
+  Every server faces the road it is fed from and the main camera side (-x); lay out
+  lanes so vans arrive at the front.
+- **"Spread the load" needs a picture of load.** A load bar beside each server (full and
+  red on one server, a slice each on the copies) explains scaling out better than vans
+  alone. Name things in the world with `Tags` (`src/shared/diorama/Tags.tsx`): "copy 2",
+  "session", "down".
+
 ## Licences
 
 Procedural geometry needs none. A downloaded model follows `docs/visuals/3d-explainer.md`

@@ -48,12 +48,16 @@
       "id": "thing2",
       "lines": [
         {
-          "text": "Scaling out means adding more servers and spreading the traffic across them, with a load balancer in front.",
+          "text": "Scaling out means running more copies of the same server, side by side.",
+          "fact": "f-1009"
+        },
+        {
+          "text": "A load balancer in front spreads the requests, so each copy carries only a slice of the traffic.",
           "fact": "f-1003"
         },
         {
-          "text": "If one of them fails, the others keep serving.",
-          "fact": "f-1003"
+          "text": "Need more room? Add another copy. And if one fails, the others keep serving.",
+          "fact": "f-1009"
         }
       ]
     },
@@ -74,11 +78,7 @@
       "id": "closing",
       "lines": [
         {
-          "text": "Scaling out has its own catch. Any server must handle any request, so a user's session can't live in one server's memory.",
-          "fact": "f-1006"
-        },
-        {
-          "text": "That's why the sticky sessions from day 6 can hold you back.",
+          "text": "Scaling out has its own catch. Any copy must handle any request, so a user's session can't live in one server's memory.",
           "fact": "f-1006"
         },
         {
@@ -95,7 +95,7 @@
           "fact": "f-1007"
         },
         {
-          "text": "And when traffic drops, they remove them again, so you don't pay for idle machines.",
+          "text": "And when traffic drops, they remove them, so you don't pay for idle machines.",
           "fact": "f-1008"
         }
       ]

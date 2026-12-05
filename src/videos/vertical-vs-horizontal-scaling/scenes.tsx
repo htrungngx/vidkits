@@ -30,8 +30,10 @@ const Thing1: SceneComponent = ({words}) => (
 );
 const Thing2: SceneComponent = ({words}) => (
   <AbsoluteFill>
-    <Callout big="Scale out" small="more machines, one load balancer" at={f(words, "out")} out={f(words, "fails")} />
-    <Callout big="1 down, 2 serving" small="the others keep going" at={f(words, "fails")} accent={GOOD} />
+    <Callout big="Scale out" small="copies of the same server" at={f(words, "out")} out={f(words, "A")} />
+    <Callout big="Split the load" small="each copy takes a slice" at={f(words, "A")} out={f(words, "Need")} accent={GOOD} />
+    <Callout big="+1 copy" small="add, don't replace" at={f(words, "Need")} out={f(words, "fails")} accent={GOOD} />
+    <Callout big="1 down, 3 serving" small="the others keep going" at={f(words, "fails")} accent={GOOD} />
   </AbsoluteFill>
 );
 const Ruler: SceneComponent = ({words}) => (
@@ -42,8 +44,7 @@ const Ruler: SceneComponent = ({words}) => (
 );
 const Closing: SceneComponent = ({words}) => (
   <AbsoluteFill>
-    <Callout big="Any server, any request" small="state can't live on one" at={f(words, "Any")} out={f(words, "sticky")} />
-    <Callout big="Sticky = stuck" small="day 6's sticky sessions" at={f(words, "sticky")} out={f(words, "Keep")} accent={BAD} />
+    <Callout big="The catch" small="any copy must handle any request" at={f(words, "catch")} out={f(words, "Keep")} accent={BAD} />
     <Callout big="Shared state" small="kept outside the servers" at={f(words, "Keep")} accent={GOOD} />
   </AbsoluteFill>
 );
