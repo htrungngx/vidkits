@@ -78,15 +78,20 @@ export const Tree: React.FC<{x: number; z: number; i: number}> = ({x, z, i}) => 
   );
 };
 
-/** A server block; `state` lights its strips: ok (green), busy (amber), down (red). `rise` 0..1 grows it out of the ground. */
-export const Server: React.FC<{p: V3; state?: "ok" | "busy" | "down" | "off"; pulse?: number; rise?: number}> = ({p, state = "ok", pulse = 0, rise = 1}) => {
+/**
+ * A server block; `state` lights its strips: ok (green), busy (amber), down (red), off (grey).
+ * `rise` 0..1 grows it out of the ground; `h` is its height (more floors, more strips),
+ * `wide` scales its footprint, `r` turns it (the strips face local -x).
+ */
+export const Server: React.FC<{p: V3; state?: "ok" | "busy" | "down" | "off"; pulse?: number; rise?: number; h?: number; wide?: number; r?: number}> = ({p, state = "ok", pulse = 0, rise = 1, h = 32, wide = 1, r = 0}) => {
   const light = state === "down" ? DAY.bad : state === "busy" ? "#FFC23D" : state === "off" ? "#55606B" : DAY.ok;
   if (rise <= 0) return null;
+  const strips = Math.max(1, Math.floor((h - 4) / 7));
   return (
-    <group position={[p[0], 0, p[2]]} scale={[1, rise, 1]}>
-      <Block p={[0, 16, 0]} s={[30, 32, 26]} c={DAY.server} />
-      {[0, 1, 2, 3].map((k) => (
-        <Block key={k} p={[-15.2, 6 + k * 7, 0]} s={[0.6, 2.2, 20]} c={light} emissive={0.35 + pulse * 1.4} />
+    <group position={[p[0], 0, p[2]]} rotation={[0, r, 0]} scale={[wide, rise, wide]}>
+      <Block p={[0, h / 2, 0]} s={[30, h, 26]} c={DAY.server} />
+      {Array.from({length: strips}, (_, k) => (
+        <Block key={k} p={[-15.2, 6 + k * 7, 0]} s={[0.6, 2.2, 20]} c={light} emissive={state === "off" ? 0 : 0.35 + pulse * 1.4} />
       ))}
     </group>
   );

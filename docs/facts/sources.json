@@ -351,5 +351,29 @@
     "publisher": "Amazon Web Services",
     "tier": 1,
     "accessed": "2026-12-05"
+  },
+  {
+    "id": "s-1001",
+    "title": "Architecture strategies for optimizing scaling and partitioning (Well-Architected, Performance Efficiency)",
+    "url": "https://learn.microsoft.com/en-us/azure/well-architected/performance-efficiency/scale-partition",
+    "publisher": "Microsoft Learn",
+    "tier": 1,
+    "accessed": "2026-12-05"
+  },
+  {
+    "id": "s-1002",
+    "title": "Design to scale out (Azure Architecture Center)",
+    "url": "https://learn.microsoft.com/en-us/azure/architecture/guide/design-principles/scale-out",
+    "publisher": "Microsoft Learn",
+    "tier": 1,
+    "accessed": "2026-12-05"
+  },
+  {
+    "id": "s-1003",
+    "title": "Resize a virtual machine",
+    "url": "https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/resize-vm",
+    "publisher": "Microsoft Learn",
+    "tier": 1,
+    "accessed": "2026-12-05"
   }
 ]

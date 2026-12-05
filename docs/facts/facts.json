@@ -1117,5 +1117,133 @@
         "scenes": []
       }
     ]
+  },
+  {
+    "id": "f-1001",
+    "claim": "Vertical scaling (scaling up) increases the capacity of a single resource, such as upgrading to a larger server or instance size with more processing power or memory",
+    "value": "scale up",
+    "status": "verified",
+    "sources": [
+      "s-1001"
+    ],
+    "checkedAt": "2026-12-05",
+    "usedIn": [
+      {
+        "video": "vertical-vs-horizontal-scaling",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-1002",
+    "claim": "Vertical scaling suits workloads that aren't easily divided into smaller parts, or whose architecture doesn't support horizontal scaling",
+    "value": "no app change",
+    "status": "verified",
+    "sources": [
+      "s-1001"
+    ],
+    "checkedAt": "2026-12-05",
+    "usedIn": [
+      {
+        "video": "vertical-vs-horizontal-scaling",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-1003",
+    "claim": "Horizontal scaling (scaling out) adds more instances to distribute the workload across multiple servers, and improves resiliency",
+    "value": "scale out",
+    "status": "verified",
+    "sources": [
+      "s-1001"
+    ],
+    "checkedAt": "2026-12-05",
+    "usedIn": [
+      {
+        "video": "vertical-vs-horizontal-scaling",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-1004",
+    "claim": "Every resource has an upper scale limit",
+    "value": "ceiling",
+    "status": "verified",
+    "sources": [
+      "s-1001"
+    ],
+    "checkedAt": "2026-12-05",
+    "usedIn": [
+      {
+        "video": "vertical-vs-horizontal-scaling",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-1005",
+    "claim": "Changing the size of a running virtual machine causes it to restart, so resizing is a disruptive operation",
+    "value": "resize restarts",
+    "status": "verified",
+    "sources": [
+      "s-1003"
+    ],
+    "checkedAt": "2026-12-05",
+    "usedIn": [
+      {
+        "video": "vertical-vs-horizontal-scaling",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-1006",
+    "claim": "To scale out, any instance must be able to handle any request; storing session state in a server's memory causes stickiness, which limits scaling out",
+    "value": "any server, any request",
+    "status": "verified",
+    "sources": [
+      "s-1002"
+    ],
+    "checkedAt": "2026-12-05",
+    "usedIn": [
+      {
+        "video": "vertical-vs-horizontal-scaling",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-1007",
+    "claim": "Many cloud compute services have built-in autoscaling that adds and removes instances based on live usage metrics",
+    "value": "autoscale",
+    "status": "verified",
+    "sources": [
+      "s-1002"
+    ],
+    "checkedAt": "2026-12-05",
+    "usedIn": [
+      {
+        "video": "vertical-vs-horizontal-scaling",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-1008",
+    "claim": "Without scaling, a workload sees poor performance in high-demand periods and underutilized capacity in low-demand periods; autoscale adjusts capacity up or down as needed",
+    "value": "scale down too",
+    "status": "verified",
+    "sources": [
+      "s-1001"
+    ],
+    "checkedAt": "2026-12-05",
+    "usedIn": [
+      {
+        "video": "vertical-vs-horizontal-scaling",
+        "scenes": []
+      }
+    ]
   }
 ]

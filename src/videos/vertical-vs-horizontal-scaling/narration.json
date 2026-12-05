@@ -1,0 +1,113 @@
+{
+  "id": "vertical-vs-horizontal-scaling",
+  "flow": "D",
+  "visual": [
+    "3d-diorama"
+  ],
+  "language": "en",
+  "voice": {
+    "engine": "edge",
+    "voice": "en-US-BrianNeural",
+    "tempo": 1.15
+  },
+  "pause": {
+    "line": 0.5,
+    "scene": 0.9
+  },
+  "outroHold": 2.5,
+  "pronounce": {},
+  "spelling": {},
+  "scenes": [
+    {
+      "id": "hook",
+      "lines": [
+        {
+          "text": "Day 7 of 20 days of DevOps.",
+          "claim": false
+        },
+        {
+          "text": "Your app slows down every time traffic grows. So do you buy a bigger server, or more servers?",
+          "claim": false
+        }
+      ]
+    },
+    {
+      "id": "thing1",
+      "lines": [
+        {
+          "text": "Scaling up means making your one server bigger, with more processors and more memory.",
+          "fact": "f-1001"
+        },
+        {
+          "text": "It works even when your app can't be split into parts.",
+          "fact": "f-1002"
+        }
+      ]
+    },
+    {
+      "id": "thing2",
+      "lines": [
+        {
+          "text": "Scaling out means adding more servers and spreading the traffic across them, with a load balancer in front.",
+          "fact": "f-1003"
+        },
+        {
+          "text": "If one of them fails, the others keep serving.",
+          "fact": "f-1003"
+        }
+      ]
+    },
+    {
+      "id": "ruler",
+      "lines": [
+        {
+          "text": "But scaling up hits a ceiling, because every machine has a biggest size.",
+          "fact": "f-1004"
+        },
+        {
+          "text": "And resizing a running server makes it restart.",
+          "fact": "f-1005"
+        }
+      ]
+    },
+    {
+      "id": "closing",
+      "lines": [
+        {
+          "text": "Scaling out has its own catch. Any server must handle any request, so a user's session can't live in one server's memory.",
+          "fact": "f-1006"
+        },
+        {
+          "text": "That's why the sticky sessions from day 6 can hold you back.",
+          "fact": "f-1006"
+        },
+        {
+          "text": "Keep that state outside the servers, and you can add more whenever you need.",
+          "fact": "f-1006"
+        }
+      ]
+    },
+    {
+      "id": "payoff",
+      "lines": [
+        {
+          "text": "Many clouds will even add those servers for you, automatically.",
+          "fact": "f-1007"
+        },
+        {
+          "text": "And when traffic drops, they remove them again, so you don't pay for idle machines.",
+          "fact": "f-1008"
+        }
+      ]
+    },
+    {
+      "id": "share",
+      "lines": [
+        {
+          "text": "Bigger or more, which would you pick for your app? Tell me in the comments.",
+          "claim": false
+        }
+      ]
+    }
+  ]
+}

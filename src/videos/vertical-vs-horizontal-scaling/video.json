@@ -1,0 +1,14 @@
+{
+  "format": "portrait",
+  "mode": "short",
+  "palette": "concrete",
+  "outro": {
+    "cta": "for more tech in 60 seconds",
+    "next": "Monolith vs micro"
+  },
+  "series": {
+    "day": 7,
+    "of": 20,
+    "name": "DevOps in 20 days"
+  }
+}
