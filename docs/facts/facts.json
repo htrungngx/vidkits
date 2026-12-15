@@ -989,5 +989,472 @@
         ]
       }
     ]
+  },
+  {
+    "id": "f-0901",
+    "claim": "A load balancer distributes incoming traffic across multiple targets, such as servers",
+    "value": "spreads traffic",
+    "status": "verified",
+    "sources": [
+      "s-0901"
+    ],
+    "checkedAt": "2026-12-05",
+    "usedIn": [
+      {
+        "video": "what-is-a-load-balancer",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-0902",
+    "claim": "A load balancer monitors the health of its targets and routes traffic only to the healthy ones",
+    "value": "health checks",
+    "status": "verified",
+    "sources": [
+      "s-0901"
+    ],
+    "checkedAt": "2026-12-05",
+    "usedIn": [
+      {
+        "video": "what-is-a-load-balancer",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-0903",
+    "claim": "Using a load balancer increases the availability and fault tolerance of applications",
+    "value": "availability",
+    "status": "verified",
+    "sources": [
+      "s-0901"
+    ],
+    "checkedAt": "2026-12-05",
+    "usedIn": [
+      {
+        "video": "what-is-a-load-balancer",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-0904",
+    "claim": "Servers can be added to or removed from a load balancer as needs change, without disrupting the overall flow of requests",
+    "value": "add servers live",
+    "status": "verified",
+    "sources": [
+      "s-0901"
+    ],
+    "checkedAt": "2026-12-05",
+    "usedIn": [
+      {
+        "video": "what-is-a-load-balancer",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-0905",
+    "claim": "Round-robin sends requests to the servers in turn; least-connected sends the next request to the server with the fewest active connections",
+    "value": "round robin / least connected",
+    "status": "verified",
+    "sources": [
+      "s-0902"
+    ],
+    "checkedAt": "2026-12-05",
+    "usedIn": [
+      {
+        "video": "what-is-a-load-balancer",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-0906",
+    "claim": "Load balancing is used to optimise resource use, maximise throughput, reduce latency and make systems fault tolerant",
+    "value": "why balance",
+    "status": "verified",
+    "sources": [
+      "s-0902"
+    ],
+    "checkedAt": "2026-12-05",
+    "usedIn": [
+      {
+        "video": "what-is-a-load-balancer",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-0907",
+    "claim": "With ip-hash, the client's IP address picks the server, so requests from the same client always go to the same server unless it is unavailable (sticky or persistent sessions)",
+    "value": "sticky sessions",
+    "status": "verified",
+    "sources": [
+      "s-0902"
+    ],
+    "checkedAt": "2026-12-05",
+    "usedIn": [
+      {
+        "video": "what-is-a-load-balancer",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-0908",
+    "claim": "A load balancer accepts incoming traffic from clients and routes requests to its registered targets",
+    "value": "front door",
+    "status": "verified",
+    "sources": [
+      "s-0903"
+    ],
+    "checkedAt": "2026-12-05",
+    "usedIn": [
+      {
+        "video": "what-is-a-load-balancer",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-1001",
+    "claim": "Vertical scaling (scaling up) increases the capacity of a single resource, such as upgrading to a larger server or instance size with more processing power or memory",
+    "value": "scale up",
+    "status": "verified",
+    "sources": [
+      "s-1001"
+    ],
+    "checkedAt": "2026-12-05",
+    "usedIn": [
+      {
+        "video": "vertical-vs-horizontal-scaling",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-1002",
+    "claim": "Vertical scaling suits workloads that aren't easily divided into smaller parts, or whose architecture doesn't support horizontal scaling",
+    "value": "no app change",
+    "status": "verified",
+    "sources": [
+      "s-1001"
+    ],
+    "checkedAt": "2026-12-05",
+    "usedIn": [
+      {
+        "video": "vertical-vs-horizontal-scaling",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-1003",
+    "claim": "Horizontal scaling (scaling out) adds more instances to distribute the workload across multiple servers, and improves resiliency",
+    "value": "scale out",
+    "status": "verified",
+    "sources": [
+      "s-1001"
+    ],
+    "checkedAt": "2026-12-05",
+    "usedIn": [
+      {
+        "video": "vertical-vs-horizontal-scaling",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-1004",
+    "claim": "Every resource has an upper scale limit",
+    "value": "ceiling",
+    "status": "verified",
+    "sources": [
+      "s-1001"
+    ],
+    "checkedAt": "2026-12-05",
+    "usedIn": [
+      {
+        "video": "vertical-vs-horizontal-scaling",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-1005",
+    "claim": "Changing the size of a running virtual machine causes it to restart, so resizing is a disruptive operation",
+    "value": "resize restarts",
+    "status": "verified",
+    "sources": [
+      "s-1003"
+    ],
+    "checkedAt": "2026-12-05",
+    "usedIn": [
+      {
+        "video": "vertical-vs-horizontal-scaling",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-1006",
+    "claim": "To scale out, any instance must be able to handle any request; storing session state in a server's memory causes stickiness, which limits scaling out",
+    "value": "any server, any request",
+    "status": "verified",
+    "sources": [
+      "s-1002"
+    ],
+    "checkedAt": "2026-12-05",
+    "usedIn": [
+      {
+        "video": "vertical-vs-horizontal-scaling",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-1007",
+    "claim": "Many cloud compute services have built-in autoscaling that adds and removes instances based on live usage metrics",
+    "value": "autoscale",
+    "status": "verified",
+    "sources": [
+      "s-1002"
+    ],
+    "checkedAt": "2026-12-05",
+    "usedIn": [
+      {
+        "video": "vertical-vs-horizontal-scaling",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-1008",
+    "claim": "Without scaling, a workload sees poor performance in high-demand periods and underutilized capacity in low-demand periods; autoscale adjusts capacity up or down as needed",
+    "value": "scale down too",
+    "status": "verified",
+    "sources": [
+      "s-1001"
+    ],
+    "checkedAt": "2026-12-05",
+    "usedIn": [
+      {
+        "video": "vertical-vs-horizontal-scaling",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-1009",
+    "claim": "Horizontal scaling adds instances of a given type of resource (more copies of the same server), increasing capacity and the ability to handle more traffic",
+    "value": "copies",
+    "status": "verified",
+    "sources": [
+      "s-1001"
+    ],
+    "checkedAt": "2026-12-05",
+    "usedIn": [
+      {
+        "video": "vertical-vs-horizontal-scaling",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-1201",
+    "claim": "A CI server checks for new code commits in a repository; a CI workflow can run when new code is pushed, building the code and running the tests",
+    "value": "CI server watches commits",
+    "status": "verified",
+    "sources": [
+      "s-0501"
+    ],
+    "checkedAt": "2026-12-05",
+    "usedIn": [
+      {
+        "video": "what-is-cicd",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-1301",
+    "claim": "With no guest operating system to boot, each container is smaller and starts faster than a VM; each carries only its app and the files that app needs",
+    "value": "smaller",
+    "status": "verified",
+    "sources": [
+      "s-0302"
+    ],
+    "checkedAt": "2026-12-05",
+    "usedIn": [
+      {
+        "video": "containers-vs-vms",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-1302",
+    "claim": "On macOS and Windows, Docker Desktop runs Linux containers inside a small Linux VM that it manages, because Linux containers need a Linux kernel to share",
+    "value": "Desktop VM",
+    "status": "verified",
+    "sources": [
+      "s-0302"
+    ],
+    "checkedAt": "2026-12-05",
+    "usedIn": [
+      {
+        "video": "containers-vs-vms",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-1501",
+    "claim": "An HTTP cache stores a response and reuses it for later requests, so the request need not travel to the origin server; the closer the cache is to the client, the faster the response. A shared cache can reuse a response across users",
+    "value": "cache hit",
+    "status": "verified",
+    "sources": [
+      "s-1501"
+    ],
+    "checkedAt": "2026-12-05",
+    "usedIn": [
+      {
+        "video": "what-is-a-cdn",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-1502",
+    "claim": "CDNs are managed caches deployed to offload the origin server and deliver content efficiently",
+    "value": "offload origin",
+    "status": "verified",
+    "sources": [
+      "s-1501"
+    ],
+    "checkedAt": "2026-12-05",
+    "usedIn": [
+      {
+        "video": "what-is-a-cdn",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-1401",
+    "claim": "When a resolver has no local information it starts from the root servers, which give eventual access to the whole domain space; each response either answers or gives a better delegation to other servers, which the resolver follows until it gets the answer",
+    "value": "root first, then referrals",
+    "status": "verified",
+    "sources": [
+      "s-1401"
+    ],
+    "checkedAt": "2026-12-05",
+    "usedIn": [
+      {
+        "video": "what-is-dns",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-1402",
+    "claim": "An authoritative server knows the content of a DNS zone from local knowledge and can answer without querying other servers; a recursive resolver is expected to cache the answers it receives",
+    "value": "authoritative / resolver caches",
+    "status": "verified",
+    "sources": [
+      "s-1402"
+    ],
+    "checkedAt": "2026-12-05",
+    "usedIn": [
+      {
+        "video": "what-is-dns",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-1403",
+    "claim": "A record's TTL (time to live), in seconds, describes how long it can be cached before it should be discarded",
+    "value": "TTL",
+    "status": "verified",
+    "sources": [
+      "s-1401"
+    ],
+    "checkedAt": "2026-12-05",
+    "usedIn": [
+      {
+        "video": "what-is-dns",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-1404",
+    "claim": "The DNS is a tree of zones; a parent zone delegates a child zone by listing the child's name servers (NS records), so the root points to the servers for a top-level domain such as .com, which point to each domain's servers",
+    "value": "delegation",
+    "status": "verified",
+    "sources": [
+      "s-1402"
+    ],
+    "checkedAt": "2026-12-05",
+    "usedIn": [
+      {
+        "video": "what-is-dns",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-1101",
+    "claim": "Every time you commit, Git takes a picture of what all your files look like at that moment and stores a reference to that snapshot",
+    "value": "commit = snapshot",
+    "status": "verified",
+    "sources": [
+      "s-0402"
+    ],
+    "checkedAt": "2026-12-05",
+    "usedIn": [
+      {
+        "video": "git-vs-github",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-1102",
+    "claim": "To share a Git project you push your commits to a remote repository hosted on the internet or a network; others fetch or pull them (git pull fetches and merges)",
+    "value": "push / pull",
+    "status": "verified",
+    "sources": [
+      "s-1101"
+    ],
+    "checkedAt": "2026-12-05",
+    "usedIn": [
+      {
+        "video": "git-vs-github",
+        "scenes": []
+      }
+    ]
+  },
+  {
+    "id": "f-1103",
+    "claim": "git reset --hard <commit> overwrites all files and directories with the version from <commit>, so the working tree matches that earlier commit",
+    "value": "reset --hard = back to an earlier snapshot",
+    "status": "verified",
+    "sources": [
+      "s-1103"
+    ],
+    "checkedAt": "2026-12-15",
+    "quote": "Overwrite all files and directories with the version from <commit>, and may overwrite untracked files. Tracked files not in <commit> are removed so that the working tree matches <commit>.",
+    "usedIn": [
+      {
+        "video": "git-vs-github-hud",
+        "scenes": [
+          "thing1"
+        ]
+      }
+    ]
   }
 ]

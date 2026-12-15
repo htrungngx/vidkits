@@ -27,6 +27,27 @@ export const DAY = {
   ink: "#16181A",
 } as const;
 
+/**
+ * The night look (docs/visuals/night-hud.md): a blue-grey world with colour kept for
+ * signal only. cyan = live / ours / OK, red = broken or threat, amber = a counted
+ * number, mint = the result. Only emitters glow.
+ */
+export const NIGHT = {
+  sky: "#0D141C",
+  ground: "#121A23",
+  grid: "#1E2B38",
+  block: "#283646",
+  blockHi: "#364759",
+  blockLo: "#1E2834",
+  line: "#3A4C5E",
+  white: "#E8EEF3",
+  cyan: "#38D6FF",
+  red: "#FF4A55",
+  amber: "#FFB23F",
+  mint: "#3EE6A8",
+  dim: "#6B7A89",
+} as const;
+
 export const hash = (n: number) => {
   const x = Math.sin(n * 127.1) * 43758.5453;
   return x - Math.floor(x);

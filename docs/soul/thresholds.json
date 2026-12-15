@@ -11,19 +11,19 @@
   },
   "targetDurationSeconds": {
     "value": [
-      50,
-      60
+      60,
+      90
     ],
     "rule": "§3",
-    "why": "owner 2026-12-05: 45 s is a bit short (with a series intro and more detail, 56-59 s was accepted); 2026-11-27: over 60 s is too much; TikTok weighs finishing a video as a strong signal (docs/lessons/feed-signals.md). Includes the outro hold"
+    "why": "owner 2026-12-15 after the night-hud day 1: \"make a story for video, you can make video longer … make the voice slower, we don't want to rush audience\". The reference reel ran 66 s. Before: [50, 60] (2026-12-05: 45 s a bit short; 2026-11-27: over 60 s too much). Includes the outro hold"
   },
   "outroHoldSeconds": {
     "value": [
-      2.5,
-      3
+      1.2,
+      1.8
     ],
     "rule": "§2",
-    "why": "the outro card needs time to read FOLLOW and NEXT, but every second of it is a second a viewer can swipe before the finish"
+    "why": "owner 2026-12-15: \"shorten the outtro\". Before: [2.5, 3] (the outro card needs time to read FOLLOW and NEXT, but every second of it is a second a viewer can swipe before the finish)"
   },
   "maxWordsPerSentence": {
     "value": 25,

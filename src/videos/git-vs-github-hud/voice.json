@@ -1,0 +1,1573 @@
+{
+  "hash": "a3ffb19057204102",
+  "engine": "edge:en-US-BrianNeural",
+  "duration": 79.22,
+  "audio": "audio/git-vs-github-hud/voice.mp3",
+  "words": [
+    {
+      "text": "Day",
+      "start": 0,
+      "end": 0.222,
+      "line": 0
+    },
+    {
+      "text": "1",
+      "start": 0.241,
+      "end": 0.374,
+      "line": 0
+    },
+    {
+      "text": "of",
+      "start": 0.385,
+      "end": 0.562,
+      "line": 0
+    },
+    {
+      "text": "20",
+      "start": 0.578,
+      "end": 0.755,
+      "line": 0
+    },
+    {
+      "text": "days",
+      "start": 0.771,
+      "end": 1.036,
+      "line": 0
+    },
+    {
+      "text": "of",
+      "start": 1.059,
+      "end": 1.237,
+      "line": 0
+    },
+    {
+      "text": "DevOps",
+      "start": 1.252,
+      "end": 1.784,
+      "line": 0,
+      "brk": "sentence"
+    },
+    {
+      "text": "Here's",
+      "start": 2.53,
+      "end": 2.693,
+      "line": 1
+    },
+    {
+      "text": "an",
+      "start": 2.705,
+      "end": 2.78,
+      "line": 1
+    },
+    {
+      "text": "example",
+      "start": 2.793,
+      "end": 3.293,
+      "line": 1,
+      "brk": "sentence"
+    },
+    {
+      "text": "It's",
+      "start": 3.655,
+      "end": 3.855,
+      "line": 1
+    },
+    {
+      "text": "eleven",
+      "start": 3.868,
+      "end": 4.218,
+      "line": 1
+    },
+    {
+      "text": "at",
+      "start": 4.23,
+      "end": 4.293,
+      "line": 1
+    },
+    {
+      "text": "night",
+      "start": 4.305,
+      "end": 4.643,
+      "line": 1,
+      "brk": "clause"
+    },
+    {
+      "text": "Mai",
+      "start": 4.693,
+      "end": 4.88,
+      "line": 1
+    },
+    {
+      "text": "has",
+      "start": 4.893,
+      "end": 5.08,
+      "line": 1
+    },
+    {
+      "text": "a",
+      "start": 5.093,
+      "end": 5.155,
+      "line": 1
+    },
+    {
+      "text": "demo",
+      "start": 5.168,
+      "end": 5.505,
+      "line": 1
+    },
+    {
+      "text": "at",
+      "start": 5.518,
+      "end": 5.618,
+      "line": 1
+    },
+    {
+      "text": "nine",
+      "start": 5.63,
+      "end": 5.843,
+      "line": 1
+    },
+    {
+      "text": "tomorrow",
+      "start": 5.855,
+      "end": 6.405,
+      "line": 1,
+      "brk": "clause"
+    },
+    {
+      "text": "and",
+      "start": 6.443,
+      "end": 6.543,
+      "line": 1
+    },
+    {
+      "text": "the",
+      "start": 6.555,
+      "end": 6.63,
+      "line": 1
+    },
+    {
+      "text": "café",
+      "start": 6.643,
+      "end": 7.068,
+      "line": 1
+    },
+    {
+      "text": "Wi-Fi",
+      "start": 7.08,
+      "end": 7.68,
+      "line": 1
+    },
+    {
+      "text": "just",
+      "start": 7.693,
+      "end": 7.955,
+      "line": 1
+    },
+    {
+      "text": "went",
+      "start": 7.968,
+      "end": 8.13,
+      "line": 1
+    },
+    {
+      "text": "down",
+      "start": 8.143,
+      "end": 8.48,
+      "line": 1,
+      "brk": "sentence"
+    },
+    {
+      "text": "Her",
+      "start": 9.3,
+      "end": 9.39,
+      "line": 2
+    },
+    {
+      "text": "team",
+      "start": 9.403,
+      "end": 9.603,
+      "line": 2
+    },
+    {
+      "text": "is",
+      "start": 9.615,
+      "end": 9.74,
+      "line": 2
+    },
+    {
+      "text": "waiting",
+      "start": 9.753,
+      "end": 10.04,
+      "line": 2
+    },
+    {
+      "text": "for",
+      "start": 10.053,
+      "end": 10.19,
+      "line": 2
+    },
+    {
+      "text": "four",
+      "start": 10.203,
+      "end": 10.49,
+      "line": 2
+    },
+    {
+      "text": "bug",
+      "start": 10.503,
+      "end": 10.715,
+      "line": 2
+    },
+    {
+      "text": "fixes",
+      "start": 10.728,
+      "end": 11.24,
+      "line": 2,
+      "brk": "sentence"
+    },
+    {
+      "text": "Can",
+      "start": 11.603,
+      "end": 11.803,
+      "line": 2
+    },
+    {
+      "text": "she",
+      "start": 11.815,
+      "end": 11.953,
+      "line": 2
+    },
+    {
+      "text": "still",
+      "start": 11.965,
+      "end": 12.19,
+      "line": 2
+    },
+    {
+      "text": "save",
+      "start": 12.203,
+      "end": 12.428,
+      "line": 2
+    },
+    {
+      "text": "her",
+      "start": 12.44,
+      "end": 12.54,
+      "line": 2
+    },
+    {
+      "text": "work",
+      "start": 12.553,
+      "end": 12.84,
+      "line": 2,
+      "brk": "sentence"
+    },
+    {
+      "text": "She",
+      "start": 14.15,
+      "end": 14.3,
+      "line": 3
+    },
+    {
+      "text": "can",
+      "start": 14.313,
+      "end": 14.65,
+      "line": 3,
+      "brk": "clause"
+    },
+    {
+      "text": "because",
+      "start": 14.688,
+      "end": 14.975,
+      "line": 3
+    },
+    {
+      "text": "she",
+      "start": 14.988,
+      "end": 15.138,
+      "line": 3
+    },
+    {
+      "text": "uses",
+      "start": 15.15,
+      "end": 15.525,
+      "line": 3
+    },
+    {
+      "text": "Git",
+      "start": 15.538,
+      "end": 15.838,
+      "line": 3,
+      "brk": "clause"
+    },
+    {
+      "text": "a",
+      "start": 15.888,
+      "end": 15.95,
+      "line": 3
+    },
+    {
+      "text": "tool",
+      "start": 15.963,
+      "end": 16.188,
+      "line": 3
+    },
+    {
+      "text": "that",
+      "start": 16.2,
+      "end": 16.425,
+      "line": 3
+    },
+    {
+      "text": "runs",
+      "start": 16.438,
+      "end": 16.7,
+      "line": 3
+    },
+    {
+      "text": "on",
+      "start": 16.713,
+      "end": 16.85,
+      "line": 3
+    },
+    {
+      "text": "her",
+      "start": 16.863,
+      "end": 17.025,
+      "line": 3
+    },
+    {
+      "text": "own",
+      "start": 17.038,
+      "end": 17.225,
+      "line": 3
+    },
+    {
+      "text": "laptop",
+      "start": 17.238,
+      "end": 17.713,
+      "line": 3,
+      "brk": "sentence"
+    },
+    {
+      "text": "She",
+      "start": 18.53,
+      "end": 18.68,
+      "line": 4
+    },
+    {
+      "text": "fixes",
+      "start": 18.693,
+      "end": 19.03,
+      "line": 4
+    },
+    {
+      "text": "the",
+      "start": 19.043,
+      "end": 19.13,
+      "line": 4
+    },
+    {
+      "text": "login",
+      "start": 19.143,
+      "end": 19.505,
+      "line": 4
+    },
+    {
+      "text": "bug",
+      "start": 19.518,
+      "end": 19.768,
+      "line": 4
+    },
+    {
+      "text": "and",
+      "start": 19.78,
+      "end": 19.855,
+      "line": 4
+    },
+    {
+      "text": "makes",
+      "start": 19.868,
+      "end": 20.093,
+      "line": 4
+    },
+    {
+      "text": "a",
+      "start": 20.105,
+      "end": 20.155,
+      "line": 4
+    },
+    {
+      "text": "commit",
+      "start": 20.168,
+      "end": 20.518,
+      "line": 4,
+      "brk": "sentence"
+    },
+    {
+      "text": "Git",
+      "start": 20.88,
+      "end": 21.068,
+      "line": 4
+    },
+    {
+      "text": "takes",
+      "start": 21.08,
+      "end": 21.33,
+      "line": 4
+    },
+    {
+      "text": "a",
+      "start": 21.343,
+      "end": 21.393,
+      "line": 4
+    },
+    {
+      "text": "snapshot",
+      "start": 21.405,
+      "end": 22.018,
+      "line": 4
+    },
+    {
+      "text": "of",
+      "start": 22.03,
+      "end": 22.118,
+      "line": 4
+    },
+    {
+      "text": "all",
+      "start": 22.13,
+      "end": 22.368,
+      "line": 4
+    },
+    {
+      "text": "her",
+      "start": 22.38,
+      "end": 22.468,
+      "line": 4
+    },
+    {
+      "text": "files",
+      "start": 22.48,
+      "end": 23.03,
+      "line": 4,
+      "brk": "sentence"
+    },
+    {
+      "text": "Second",
+      "start": 23.82,
+      "end": 24.16,
+      "line": 5
+    },
+    {
+      "text": "fix",
+      "start": 24.173,
+      "end": 24.448,
+      "line": 5,
+      "brk": "clause"
+    },
+    {
+      "text": "commit",
+      "start": 24.473,
+      "end": 24.773,
+      "line": 5,
+      "brk": "sentence"
+    },
+    {
+      "text": "Third",
+      "start": 25.135,
+      "end": 25.423,
+      "line": 5
+    },
+    {
+      "text": "fix",
+      "start": 25.435,
+      "end": 25.735,
+      "line": 5,
+      "brk": "clause"
+    },
+    {
+      "text": "commit",
+      "start": 25.76,
+      "end": 26.06,
+      "line": 5,
+      "brk": "sentence"
+    },
+    {
+      "text": "Still",
+      "start": 26.423,
+      "end": 26.76,
+      "line": 5
+    },
+    {
+      "text": "no",
+      "start": 26.773,
+      "end": 26.923,
+      "line": 5
+    },
+    {
+      "text": "internet",
+      "start": 26.935,
+      "end": 27.36,
+      "line": 5,
+      "brk": "sentence"
+    },
+    {
+      "text": "Then",
+      "start": 28.15,
+      "end": 28.265,
+      "line": 6
+    },
+    {
+      "text": "the",
+      "start": 28.278,
+      "end": 28.353,
+      "line": 6
+    },
+    {
+      "text": "fourth",
+      "start": 28.365,
+      "end": 28.678,
+      "line": 6
+    },
+    {
+      "text": "fix",
+      "start": 28.69,
+      "end": 29.015,
+      "line": 6
+    },
+    {
+      "text": "breaks",
+      "start": 29.028,
+      "end": 29.353,
+      "line": 6
+    },
+    {
+      "text": "the",
+      "start": 29.365,
+      "end": 29.44,
+      "line": 6
+    },
+    {
+      "text": "whole",
+      "start": 29.452,
+      "end": 29.765,
+      "line": 6
+    },
+    {
+      "text": "app",
+      "start": 29.778,
+      "end": 29.99,
+      "line": 6,
+      "brk": "sentence"
+    },
+    {
+      "text": "Her",
+      "start": 30.79,
+      "end": 30.877,
+      "line": 7
+    },
+    {
+      "text": "entire",
+      "start": 30.89,
+      "end": 31.29,
+      "line": 7
+    },
+    {
+      "text": "history",
+      "start": 31.303,
+      "end": 31.865,
+      "line": 7
+    },
+    {
+      "text": "is",
+      "start": 31.877,
+      "end": 32.04,
+      "line": 7
+    },
+    {
+      "text": "right",
+      "start": 32.053,
+      "end": 32.29,
+      "line": 7
+    },
+    {
+      "text": "there",
+      "start": 32.303,
+      "end": 32.49,
+      "line": 7
+    },
+    {
+      "text": "on",
+      "start": 32.502,
+      "end": 32.603,
+      "line": 7
+    },
+    {
+      "text": "her",
+      "start": 32.615,
+      "end": 32.728,
+      "line": 7
+    },
+    {
+      "text": "disk",
+      "start": 32.74,
+      "end": 33.14,
+      "line": 7,
+      "brk": "clause"
+    },
+    {
+      "text": "so",
+      "start": 33.19,
+      "end": 33.415,
+      "line": 7
+    },
+    {
+      "text": "she",
+      "start": 33.428,
+      "end": 33.628,
+      "line": 7
+    },
+    {
+      "text": "jumps",
+      "start": 33.64,
+      "end": 33.978,
+      "line": 7
+    },
+    {
+      "text": "back",
+      "start": 33.99,
+      "end": 34.253,
+      "line": 7
+    },
+    {
+      "text": "to",
+      "start": 34.265,
+      "end": 34.353,
+      "line": 7
+    },
+    {
+      "text": "the",
+      "start": 34.365,
+      "end": 34.465,
+      "line": 7
+    },
+    {
+      "text": "third",
+      "start": 34.478,
+      "end": 34.815,
+      "line": 7
+    },
+    {
+      "text": "snapshot",
+      "start": 34.828,
+      "end": 35.453,
+      "line": 7,
+      "brk": "clause"
+    },
+    {
+      "text": "offline",
+      "start": 35.54,
+      "end": 36.065,
+      "line": 7,
+      "brk": "sentence"
+    },
+    {
+      "text": "She",
+      "start": 36.9,
+      "end": 37.063,
+      "line": 8
+    },
+    {
+      "text": "fixes",
+      "start": 37.075,
+      "end": 37.438,
+      "line": 8
+    },
+    {
+      "text": "it",
+      "start": 37.45,
+      "end": 37.55,
+      "line": 8
+    },
+    {
+      "text": "properly",
+      "start": 37.563,
+      "end": 38.163,
+      "line": 8,
+      "brk": "clause"
+    },
+    {
+      "text": "and",
+      "start": 38.213,
+      "end": 38.35,
+      "line": 8
+    },
+    {
+      "text": "commits",
+      "start": 38.363,
+      "end": 38.7,
+      "line": 8
+    },
+    {
+      "text": "again",
+      "start": 38.713,
+      "end": 39.113,
+      "line": 8,
+      "brk": "sentence"
+    },
+    {
+      "text": "But",
+      "start": 40.42,
+      "end": 40.495,
+      "line": 9
+    },
+    {
+      "text": "her",
+      "start": 40.508,
+      "end": 40.633,
+      "line": 9
+    },
+    {
+      "text": "team",
+      "start": 40.645,
+      "end": 40.845,
+      "line": 9
+    },
+    {
+      "text": "still",
+      "start": 40.858,
+      "end": 41.108,
+      "line": 9
+    },
+    {
+      "text": "can't",
+      "start": 41.12,
+      "end": 41.345,
+      "line": 9
+    },
+    {
+      "text": "see",
+      "start": 41.358,
+      "end": 41.558,
+      "line": 9
+    },
+    {
+      "text": "a",
+      "start": 41.57,
+      "end": 41.633,
+      "line": 9
+    },
+    {
+      "text": "single",
+      "start": 41.645,
+      "end": 42.033,
+      "line": 9
+    },
+    {
+      "text": "one",
+      "start": 42.045,
+      "end": 42.183,
+      "line": 9
+    },
+    {
+      "text": "of",
+      "start": 42.195,
+      "end": 42.245,
+      "line": 9
+    },
+    {
+      "text": "those",
+      "start": 42.258,
+      "end": 42.445,
+      "line": 9
+    },
+    {
+      "text": "commits",
+      "start": 42.458,
+      "end": 42.895,
+      "line": 9,
+      "brk": "sentence"
+    },
+    {
+      "text": "Right",
+      "start": 43.7,
+      "end": 43.875,
+      "line": 10
+    },
+    {
+      "text": "now",
+      "start": 43.888,
+      "end": 44.163,
+      "line": 10,
+      "brk": "clause"
+    },
+    {
+      "text": "all",
+      "start": 44.2,
+      "end": 44.363,
+      "line": 10
+    },
+    {
+      "text": "four",
+      "start": 44.375,
+      "end": 44.588,
+      "line": 10
+    },
+    {
+      "text": "live",
+      "start": 44.6,
+      "end": 44.813,
+      "line": 10
+    },
+    {
+      "text": "in",
+      "start": 44.825,
+      "end": 44.9,
+      "line": 10
+    },
+    {
+      "text": "exactly",
+      "start": 44.913,
+      "end": 45.425,
+      "line": 10
+    },
+    {
+      "text": "one",
+      "start": 45.438,
+      "end": 45.675,
+      "line": 10
+    },
+    {
+      "text": "place",
+      "start": 45.688,
+      "end": 46.113,
+      "line": 10,
+      "brk": "sentence"
+    },
+    {
+      "text": "Mai's",
+      "start": 46.475,
+      "end": 46.85,
+      "line": 10
+    },
+    {
+      "text": "laptop",
+      "start": 46.863,
+      "end": 47.325,
+      "line": 10,
+      "brk": "sentence"
+    },
+    {
+      "text": "That's",
+      "start": 48.14,
+      "end": 48.303,
+      "line": 11
+    },
+    {
+      "text": "what",
+      "start": 48.315,
+      "end": 48.428,
+      "line": 11
+    },
+    {
+      "text": "GitHub",
+      "start": 48.44,
+      "end": 48.803,
+      "line": 11
+    },
+    {
+      "text": "is",
+      "start": 48.853,
+      "end": 48.978,
+      "line": 11
+    },
+    {
+      "text": "for",
+      "start": 48.99,
+      "end": 49.328,
+      "line": 11,
+      "brk": "sentence"
+    },
+    {
+      "text": "A",
+      "start": 49.69,
+      "end": 49.865,
+      "line": 11
+    },
+    {
+      "text": "website",
+      "start": 49.878,
+      "end": 50.34,
+      "line": 11
+    },
+    {
+      "text": "that",
+      "start": 50.353,
+      "end": 50.465,
+      "line": 11
+    },
+    {
+      "text": "hosts",
+      "start": 50.478,
+      "end": 50.84,
+      "line": 11
+    },
+    {
+      "text": "Git",
+      "start": 50.853,
+      "end": 51.015,
+      "line": 11
+    },
+    {
+      "text": "projects",
+      "start": 51.028,
+      "end": 51.715,
+      "line": 11,
+      "brk": "clause"
+    },
+    {
+      "text": "so",
+      "start": 51.778,
+      "end": 51.94,
+      "line": 11
+    },
+    {
+      "text": "the",
+      "start": 51.953,
+      "end": 52.04,
+      "line": 11
+    },
+    {
+      "text": "whole",
+      "start": 52.053,
+      "end": 52.34,
+      "line": 11
+    },
+    {
+      "text": "team",
+      "start": 52.353,
+      "end": 52.628,
+      "line": 11
+    },
+    {
+      "text": "works",
+      "start": 52.64,
+      "end": 52.953,
+      "line": 11
+    },
+    {
+      "text": "from",
+      "start": 52.965,
+      "end": 53.115,
+      "line": 11
+    },
+    {
+      "text": "one",
+      "start": 53.128,
+      "end": 53.353,
+      "line": 11
+    },
+    {
+      "text": "place",
+      "start": 53.365,
+      "end": 53.828,
+      "line": 11,
+      "brk": "sentence"
+    },
+    {
+      "text": "At",
+      "start": 55.12,
+      "end": 55.208,
+      "line": 12
+    },
+    {
+      "text": "one",
+      "start": 55.22,
+      "end": 55.345,
+      "line": 12
+    },
+    {
+      "text": "in",
+      "start": 55.358,
+      "end": 55.42,
+      "line": 12
+    },
+    {
+      "text": "the",
+      "start": 55.433,
+      "end": 55.508,
+      "line": 12
+    },
+    {
+      "text": "morning",
+      "start": 55.52,
+      "end": 55.933,
+      "line": 12,
+      "brk": "clause"
+    },
+    {
+      "text": "the",
+      "start": 55.958,
+      "end": 56.07,
+      "line": 12
+    },
+    {
+      "text": "Wi-Fi",
+      "start": 56.083,
+      "end": 56.545,
+      "line": 12
+    },
+    {
+      "text": "comes",
+      "start": 56.558,
+      "end": 56.833,
+      "line": 12
+    },
+    {
+      "text": "back",
+      "start": 56.845,
+      "end": 57.22,
+      "line": 12,
+      "brk": "clause"
+    },
+    {
+      "text": "and",
+      "start": 57.333,
+      "end": 57.395,
+      "line": 12
+    },
+    {
+      "text": "Mai",
+      "start": 57.408,
+      "end": 57.533,
+      "line": 12
+    },
+    {
+      "text": "pushes",
+      "start": 57.545,
+      "end": 57.883,
+      "line": 12
+    },
+    {
+      "text": "her",
+      "start": 57.895,
+      "end": 58.008,
+      "line": 12
+    },
+    {
+      "text": "four",
+      "start": 58.02,
+      "end": 58.358,
+      "line": 12
+    },
+    {
+      "text": "commits",
+      "start": 58.37,
+      "end": 58.67,
+      "line": 12
+    },
+    {
+      "text": "up",
+      "start": 58.683,
+      "end": 58.795,
+      "line": 12
+    },
+    {
+      "text": "to",
+      "start": 58.808,
+      "end": 58.895,
+      "line": 12
+    },
+    {
+      "text": "GitHub",
+      "start": 58.908,
+      "end": 59.32,
+      "line": 12,
+      "brk": "sentence"
+    },
+    {
+      "text": "GitHub",
+      "start": 60.16,
+      "end": 60.473,
+      "line": 13
+    },
+    {
+      "text": "doesn't",
+      "start": 60.485,
+      "end": 60.735,
+      "line": 13
+    },
+    {
+      "text": "save",
+      "start": 60.748,
+      "end": 61.01,
+      "line": 13
+    },
+    {
+      "text": "anything",
+      "start": 61.06,
+      "end": 61.423,
+      "line": 13
+    },
+    {
+      "text": "new",
+      "start": 61.435,
+      "end": 61.685,
+      "line": 13,
+      "brk": "sentence"
+    },
+    {
+      "text": "It",
+      "start": 62.048,
+      "end": 62.223,
+      "line": 13
+    },
+    {
+      "text": "receives",
+      "start": 62.235,
+      "end": 62.635,
+      "line": 13
+    },
+    {
+      "text": "what",
+      "start": 62.648,
+      "end": 62.76,
+      "line": 13
+    },
+    {
+      "text": "Git",
+      "start": 62.773,
+      "end": 62.985,
+      "line": 13
+    },
+    {
+      "text": "already",
+      "start": 62.998,
+      "end": 63.385,
+      "line": 13
+    },
+    {
+      "text": "saved",
+      "start": 63.398,
+      "end": 63.86,
+      "line": 13,
+      "brk": "sentence"
+    },
+    {
+      "text": "At",
+      "start": 64.65,
+      "end": 64.813,
+      "line": 14
+    },
+    {
+      "text": "eight",
+      "start": 64.825,
+      "end": 65.063,
+      "line": 14,
+      "brk": "clause"
+    },
+    {
+      "text": "her",
+      "start": 65.125,
+      "end": 65.263,
+      "line": 14
+    },
+    {
+      "text": "teammate",
+      "start": 65.275,
+      "end": 65.713,
+      "line": 14
+    },
+    {
+      "text": "Leo",
+      "start": 65.725,
+      "end": 65.95,
+      "line": 14
+    },
+    {
+      "text": "pulls",
+      "start": 65.963,
+      "end": 66.238,
+      "line": 14
+    },
+    {
+      "text": "them",
+      "start": 66.25,
+      "end": 66.375,
+      "line": 14
+    },
+    {
+      "text": "down",
+      "start": 66.388,
+      "end": 66.763,
+      "line": 14,
+      "brk": "clause"
+    },
+    {
+      "text": "and",
+      "start": 66.813,
+      "end": 66.925,
+      "line": 14
+    },
+    {
+      "text": "the",
+      "start": 66.938,
+      "end": 67.025,
+      "line": 14
+    },
+    {
+      "text": "demo",
+      "start": 67.038,
+      "end": 67.338,
+      "line": 14
+    },
+    {
+      "text": "runs",
+      "start": 67.35,
+      "end": 67.775,
+      "line": 14,
+      "brk": "sentence"
+    },
+    {
+      "text": "So",
+      "start": 69.07,
+      "end": 69.22,
+      "line": 15
+    },
+    {
+      "text": "Git",
+      "start": 69.233,
+      "end": 69.383,
+      "line": 15
+    },
+    {
+      "text": "never",
+      "start": 69.395,
+      "end": 69.608,
+      "line": 15
+    },
+    {
+      "text": "needed",
+      "start": 69.62,
+      "end": 69.883,
+      "line": 15
+    },
+    {
+      "text": "the",
+      "start": 69.895,
+      "end": 69.958,
+      "line": 15
+    },
+    {
+      "text": "internet",
+      "start": 69.97,
+      "end": 70.395,
+      "line": 15,
+      "brk": "sentence"
+    },
+    {
+      "text": "Only",
+      "start": 70.758,
+      "end": 71.095,
+      "line": 15
+    },
+    {
+      "text": "the",
+      "start": 71.108,
+      "end": 71.183,
+      "line": 15
+    },
+    {
+      "text": "sharing",
+      "start": 71.195,
+      "end": 71.558,
+      "line": 15
+    },
+    {
+      "text": "did",
+      "start": 71.57,
+      "end": 71.795,
+      "line": 15,
+      "brk": "sentence"
+    },
+    {
+      "text": "Git",
+      "start": 73.11,
+      "end": 73.21,
+      "line": 16
+    },
+    {
+      "text": "saves",
+      "start": 73.223,
+      "end": 73.498,
+      "line": 16
+    },
+    {
+      "text": "your",
+      "start": 73.51,
+      "end": 73.598,
+      "line": 16
+    },
+    {
+      "text": "work",
+      "start": 73.61,
+      "end": 73.923,
+      "line": 16,
+      "brk": "sentence"
+    },
+    {
+      "text": "GitHub",
+      "start": 74.285,
+      "end": 74.673,
+      "line": 16
+    },
+    {
+      "text": "shares",
+      "start": 74.685,
+      "end": 74.998,
+      "line": 16
+    },
+    {
+      "text": "it",
+      "start": 75.01,
+      "end": 75.135,
+      "line": 16,
+      "brk": "sentence"
+    },
+    {
+      "text": "Which",
+      "start": 76.43,
+      "end": 76.533,
+      "line": 17
+    },
+    {
+      "text": "one",
+      "start": 76.545,
+      "end": 76.708,
+      "line": 17
+    },
+    {
+      "text": "did",
+      "start": 76.72,
+      "end": 76.833,
+      "line": 17
+    },
+    {
+      "text": "you",
+      "start": 76.845,
+      "end": 76.933,
+      "line": 17
+    },
+    {
+      "text": "learn",
+      "start": 76.945,
+      "end": 77.183,
+      "line": 17
+    },
+    {
+      "text": "first",
+      "start": 77.195,
+      "end": 77.67,
+      "line": 17,
+      "brk": "sentence"
+    },
+    {
+      "text": "Tell",
+      "start": 78.033,
+      "end": 78.283,
+      "line": 17
+    },
+    {
+      "text": "me",
+      "start": 78.295,
+      "end": 78.383,
+      "line": 17
+    },
+    {
+      "text": "in",
+      "start": 78.395,
+      "end": 78.483,
+      "line": 17
+    },
+    {
+      "text": "the",
+      "start": 78.495,
+      "end": 78.558,
+      "line": 17
+    },
+    {
+      "text": "comments",
+      "start": 78.57,
+      "end": 79.12,
+      "line": 17,
+      "brk": "sentence"
+    }
+  ],
+  "lines": [
+    {
+      "scene": "hook",
+      "index": 0,
+      "text": "Day 1 of 20 days of DevOps.",
+      "start": 0,
+      "end": 1.83
+    },
+    {
+      "scene": "hook",
+      "index": 1,
+      "text": "Here's an example. It's eleven at night, Mai has a demo at nine tomorrow, and the café Wi-Fi just went down.",
+      "start": 2.53,
+      "end": 8.6
+    },
+    {
+      "scene": "hook",
+      "index": 2,
+      "text": "Her team is waiting for four bug fixes. Can she still save her work?",
+      "start": 9.3,
+      "end": 12.95
+    },
+    {
+      "scene": "thing1",
+      "index": 0,
+      "text": "She can, because she uses Git, a tool that runs on her own laptop.",
+      "start": 14.15,
+      "end": 17.83
+    },
+    {
+      "scene": "thing1",
+      "index": 1,
+      "text": "She fixes the login bug and makes a commit. Git takes a snapshot of all her files.",
+      "start": 18.53,
+      "end": 23.12
+    },
+    {
+      "scene": "thing1",
+      "index": 2,
+      "text": "Second fix, commit. Third fix, commit. Still no internet.",
+      "start": 23.82,
+      "end": 27.45
+    },
+    {
+      "scene": "thing1",
+      "index": 3,
+      "text": "Then the fourth fix breaks the whole app.",
+      "start": 28.15,
+      "end": 30.09
+    },
+    {
+      "scene": "thing1",
+      "index": 4,
+      "text": "Her entire history is right there on her disk, so she jumps back to the third snapshot, offline.",
+      "start": 30.79,
+      "end": 36.2
+    },
+    {
+      "scene": "thing1",
+      "index": 5,
+      "text": "She fixes it properly, and commits again.",
+      "start": 36.9,
+      "end": 39.22
+    },
+    {
+      "scene": "thing2",
+      "index": 0,
+      "text": "But her team still can't see a single one of those commits.",
+      "start": 40.42,
+      "end": 43
+    },
+    {
+      "scene": "thing2",
+      "index": 1,
+      "text": "Right now, all four live in exactly one place. Mai's laptop.",
+      "start": 43.7,
+      "end": 47.44
+    },
+    {
+      "scene": "thing2",
+      "index": 2,
+      "text": "That's what GitHub is for. A website that hosts Git projects, so the whole team works from one place.",
+      "start": 48.14,
+      "end": 53.92
+    },
+    {
+      "scene": "ruler",
+      "index": 0,
+      "text": "At one in the morning, the Wi-Fi comes back, and Mai pushes her four commits up to GitHub.",
+      "start": 55.12,
+      "end": 59.46
+    },
+    {
+      "scene": "ruler",
+      "index": 1,
+      "text": "GitHub doesn't save anything new. It receives what Git already saved.",
+      "start": 60.16,
+      "end": 63.95
+    },
+    {
+      "scene": "ruler",
+      "index": 2,
+      "text": "At eight, her teammate Leo pulls them down, and the demo runs.",
+      "start": 64.65,
+      "end": 67.87
+    },
+    {
+      "scene": "closing",
+      "index": 0,
+      "text": "So Git never needed the internet. Only the sharing did.",
+      "start": 69.07,
+      "end": 71.91
+    },
+    {
+      "scene": "payoff",
+      "index": 0,
+      "text": "Git saves your work. GitHub shares it.",
+      "start": 73.11,
+      "end": 75.23
+    },
+    {
+      "scene": "share",
+      "index": 0,
+      "text": "Which one did you learn first? Tell me in the comments.",
+      "start": 76.43,
+      "end": 79.22
+    }
+  ],
+  "scenes": [
+    {
+      "id": "hook",
+      "start": 0,
+      "end": 12.95
+    },
+    {
+      "id": "thing1",
+      "start": 14.15,
+      "end": 39.22
+    },
+    {
+      "id": "thing2",
+      "start": 40.42,
+      "end": 53.92
+    },
+    {
+      "id": "ruler",
+      "start": 55.12,
+      "end": 67.87
+    },
+    {
+      "id": "closing",
+      "start": 69.07,
+      "end": 71.91
+    },
+    {
+      "id": "payoff",
+      "start": 73.11,
+      "end": 75.23
+    },
+    {
+      "id": "share",
+      "start": 76.43,
+      "end": 79.22
+    }
+  ]
+}

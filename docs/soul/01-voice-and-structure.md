@@ -75,7 +75,7 @@ Every flow shares a skeleton:
 | Body | The flow's beats (see below). |
 | Payoff | Adds one thing not said yet: a consequence, a reversal, or the answer to the hook's question. |
 | Share | One sentence inviting the viewer to send it on. |
-| Hold | 3–4 s on the last frame after the final word, music already at zero. |
+| Hold | `outroHoldSeconds` on the outro card after the final word, music already at zero (owner 2026-12-15: "shorten the outtro"). |
 
 - **The share line: pick one form and keep it verbatim.** The source channel ran
   three slightly different wordings of the same generic line across videos, none

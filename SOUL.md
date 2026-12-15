@@ -134,7 +134,7 @@ and ears.
       dashes create no pause at all (§4)
 - [ ] Strong words: count matches the channel threshold (default 0), each one is
       an exclamation at a number or situation, never at a person (§1b)
-- [ ] Ends on the turn, then a share line tied to the content, then a 3–4 s hold with the outro card (`outro` in video.json, `next` filled in)
+- [ ] Ends on the turn, then a share line tied to the content, then a short hold (`outroHoldSeconds`) with the outro card (`outro` in video.json, `next` filled in)
 
 **Voice**
 - [ ] The whole TTS file was listened to end to end, and checked for loops and
@@ -159,7 +159,7 @@ and ears.
       Content-ID-registered track has its attribution as text (§8)
 - [ ] SFX (if any): ≤ `sfxMaxPerVideo`, each cued to a word with `frameAtWord`, only on a moment the
       facts already made funny or sharp, never on a sentence or a death toll ([`docs/shots/sfx/`](docs/shots/sfx/README.md))
-- [ ] Music fades evenly to 0 and the last 3–4 s are a silent hold
+- [ ] Music fades evenly to 0 and the outro hold (`outroHoldSeconds`) is silent
 - [ ] Master ≈ −13 LUFS, no clipping; voice-over-music spread above the floor (§8)
 - [ ] Total length ≤ 180 s, and ≤ the music file for a play-once bed (§8)
 

@@ -14,6 +14,13 @@ import type {Voice, VoiceWord} from "../timings";
  *
  * Captions follow the ear. A whole sentence on screen is a wall of text.
  */
+/** The caption plate contrasts with the palette's text colour: white behind dark text, ink behind light text. */
+const plateFor = (text: string) => {
+  const h = text.replace("#", "");
+  const [r, g, b] = [0, 2, 4].map((k) => parseInt(h.slice(k, k + 2), 16) / 255);
+  return 0.2126 * r + 0.7152 * g + 0.0722 * b > 0.5 ? "#16181AEB" : "#FFFFFFEB";
+};
+
 export type Chunk = {words: VoiceWord[]; start: number; end: number; line: number};
 
 const [MIN_WORDS, MAX_WORDS] = SOUL.captionWordsPerChunk;
@@ -106,6 +113,8 @@ export const Captions: React.FC<{
   mask?: Record<string, string>;
   /** A solid plate behind the words (busy backgrounds). */
   plate?: boolean;
+  /** "pill" (night-hud): a dark rounded pill, words already spoken white, upcoming words dim. */
+  look?: "default" | "pill";
 }> = ({
   voice,
   palette,
@@ -116,6 +125,7 @@ export const Captions: React.FC<{
   secondLanguage = true,
   mask,
   plate = false,
+  look = "default",
 }) => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
@@ -137,6 +147,21 @@ export const Captions: React.FC<{
   const second = secondLanguage && line?.caption && t <= line.end + TAIL_SECONDS ? line.caption : undefined;
   const pop = chunk ? interpolate(t, [chunk.start, chunk.start + 0.12], [0.92, 1], {...clamp, easing: easeOut}) : 1;
 
+  if (look === "pill") {
+    return chunk ? (
+      <div style={{position: "absolute", left: PANEL_LEFT + (PANEL_MAX_W - maxWidth) / 2, width: maxWidth, bottom, textAlign: "center", transform: `scale(${pop})`, transformOrigin: "50% 100%", pointerEvents: "none"}}>
+        <span style={{display: "inline-block", background: "rgba(12,18,25,0.88)", border: "1.5px solid rgba(255,255,255,0.10)", borderRadius: 20, padding: "12px 28px", fontFamily: FONT.display, fontWeight: 700, fontSize: size, lineHeight: 1.15, letterSpacing: -0.5}}>
+          {chunk.words.map((w, i) => (
+            <span key={`${w.start}-${i}`} style={{color: t >= w.start ? "#FFFFFF" : "#6F7C89"}}>
+              {maskWord(w.text, mask)}
+              {i < chunk.words.length - 1 ? " " : ""}
+            </span>
+          ))}
+        </span>
+      </div>
+    ) : null;
+  }
+
   return (
     <>
       {chunk ? (
@@ -157,7 +182,7 @@ export const Captions: React.FC<{
             // Flat design: sentence case, plain ink on the solid ground (no stroke, no shadow).
             textTransform: uppercase && !palette.flat ? "uppercase" : "none",
             ...(palette.flat ? {} : {WebkitTextStroke: "10px #000", paintOrder: "stroke fill", textShadow: "0 6px 18px rgba(0,0,0,0.6)"}),
-            ...(plate ? {background: "#FFFFFFEB", padding: "14px 22px", boxDecorationBreak: "clone" as const, WebkitBoxDecorationBreak: "clone" as const} : {}),
+            ...(plate ? {background: plateFor(palette.text), padding: "14px 22px", boxDecorationBreak: "clone" as const, WebkitBoxDecorationBreak: "clone" as const} : {}),
             pointerEvents: "none",
           }}
         >
