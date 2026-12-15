@@ -71,7 +71,7 @@ if (cmd === "skills") {
   }
   cli(args, p("hf"));
   const palette = nextPalette();
-  writeFileSync(join(hfDir(vid), "vidkits.json"), `${JSON.stringify({palette, outro: {cta: "for more tech in 60 seconds", next: ""}}, null, 2)}\n`);
+  writeFileSync(join(hfDir(vid), "vidkits.json"), `${JSON.stringify({palette, outro: {cta: "for a new topic every day", next: ""}}, null, 2)}\n`);
   const P = PALETTES[palette];
   const css = Object.entries(P).map(([k, v]) => `  --vk-${k}: ${v};`).join("\n");
   writeFileSync(join(ensureDir(join(hfDir(vid), "assets")), "vidkits-palette.css"), `/* vidkits palette "${palette}" (§6). Use roles, never hex: var(--vk-accent) … */\n:root {\n${css}\n}\n`);

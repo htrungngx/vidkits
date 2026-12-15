@@ -6,13 +6,13 @@
   "voice": {
     "engine": "edge",
     "voice": "en-US-BrianNeural",
-    "tempo": 1.15
+    "tempo": 1.0
   },
   "pause": {
-    "line": 0.5,
-    "scene": 0.9
+    "line": 0.7,
+    "scene": 1.2
   },
-  "outroHold": 2.5,
+  "outroHold": 1.5,
   "pronounce": {},
   "spelling": {},
   "scenes": [

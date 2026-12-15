@@ -327,5 +327,93 @@
     "publisher": "MDN Web Docs (Mozilla)",
     "tier": 1,
     "accessed": "2026-11-28"
+  },
+  {
+    "id": "s-0901",
+    "title": "What is Elastic Load Balancing?",
+    "url": "https://docs.aws.amazon.com/elasticloadbalancing/latest/userguide/what-is-load-balancing.html",
+    "publisher": "Amazon Web Services",
+    "tier": 1,
+    "accessed": "2026-12-05"
+  },
+  {
+    "id": "s-0902",
+    "title": "Using nginx as HTTP load balancer",
+    "url": "https://nginx.org/en/docs/http/load_balancing.html",
+    "publisher": "nginx.org",
+    "tier": 1,
+    "accessed": "2026-12-05"
+  },
+  {
+    "id": "s-0903",
+    "title": "How Elastic Load Balancing works",
+    "url": "https://docs.aws.amazon.com/elasticloadbalancing/latest/userguide/how-elastic-load-balancing-works.html",
+    "publisher": "Amazon Web Services",
+    "tier": 1,
+    "accessed": "2026-12-05"
+  },
+  {
+    "id": "s-1001",
+    "title": "Architecture strategies for optimizing scaling and partitioning (Well-Architected, Performance Efficiency)",
+    "url": "https://learn.microsoft.com/en-us/azure/well-architected/performance-efficiency/scale-partition",
+    "publisher": "Microsoft Learn",
+    "tier": 1,
+    "accessed": "2026-12-05"
+  },
+  {
+    "id": "s-1002",
+    "title": "Design to scale out (Azure Architecture Center)",
+    "url": "https://learn.microsoft.com/en-us/azure/architecture/guide/design-principles/scale-out",
+    "publisher": "Microsoft Learn",
+    "tier": 1,
+    "accessed": "2026-12-05"
+  },
+  {
+    "id": "s-1003",
+    "title": "Resize a virtual machine",
+    "url": "https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/resize-vm",
+    "publisher": "Microsoft Learn",
+    "tier": 1,
+    "accessed": "2026-12-05"
+  },
+  {
+    "id": "s-1501",
+    "title": "HTTP caching",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Caching",
+    "publisher": "MDN Web Docs",
+    "tier": 1,
+    "accessed": "2026-12-05"
+  },
+  {
+    "id": "s-1401",
+    "title": "RFC 1034: Domain names, concepts and facilities",
+    "url": "https://www.rfc-editor.org/rfc/rfc1034",
+    "publisher": "IETF",
+    "tier": 1,
+    "accessed": "2026-12-05"
+  },
+  {
+    "id": "s-1402",
+    "title": "RFC 9499: DNS Terminology",
+    "url": "https://www.rfc-editor.org/rfc/rfc9499",
+    "publisher": "IETF",
+    "tier": 1,
+    "accessed": "2026-12-05"
+  },
+  {
+    "id": "s-1101",
+    "title": "Pro Git, 2.5 Git Basics - Working with Remotes",
+    "url": "https://git-scm.com/book/en/v2/Git-Basics-Working-with-Remotes",
+    "publisher": "git-scm.com",
+    "tier": 1,
+    "accessed": "2026-12-05"
+  },
+  {
+    "id": "s-1103",
+    "title": "git-reset documentation",
+    "url": "https://git-scm.com/docs/git-reset",
+    "publisher": "git-scm.com",
+    "tier": 1,
+    "accessed": "2026-12-15"
   }
 ]

@@ -63,6 +63,8 @@ export const ShortsTemplate: React.FC<{
   captions?: boolean;
   /** Captions on a solid plate, for busy backgrounds such as a 3D diorama. */
   captionPlate?: boolean;
+  /** Caption look: "pill" for night-hud videos (docs/visuals/night-hud.md). */
+  captionLook?: "default" | "pill";
   watermark?: string;
   music?: {src: string; volume?: number; loop?: boolean};
   /** Sound-effect cues, rendered at the root so a cue on a scene boundary is not cut. */
@@ -77,7 +79,7 @@ export const ShortsTemplate: React.FC<{
   outro?: Outro;
   /** A progress bar under the platform's top UI (§3). */
   progress?: boolean;
-}> = ({voice, fps, outroHold, scenes, palette, safe = false, captions = true, captionPlate = false, watermark, music, sfx, background, captionMask = STRONG_WORD_MASK, overlay, outro, progress = false}) => {
+}> = ({voice, fps, outroHold, scenes, palette, safe = false, captions = true, captionPlate = false, captionLook = "default", watermark, music, sfx, background, captionMask = STRONG_WORD_MASK, overlay, outro, progress = false}) => {
   const timings = sceneTimings(voice, fps, outroHold);
   for (const t of timings) {
     if (!scenes[t.id]) {
@@ -120,7 +122,7 @@ export const ShortsTemplate: React.FC<{
           <OutroCard outro={outro} palette={palette} />
         </Sequence>
       ) : null}
-      {captions && has("captions") ? <Captions voice={voice} palette={palette} mask={captionMask} plate={captionPlate} /> : null}
+      {captions && has("captions") ? <Captions voice={voice} palette={palette} mask={captionMask} plate={captionPlate} look={captionLook} size={captionLook === "pill" ? 52 : undefined} /> : null}
       {watermark && picture ? <Watermark text={watermark} palette={palette} /> : null}
       {safe && layer === "all" ? <SafeZones /> : null}
     </AbsoluteFill>

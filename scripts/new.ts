@@ -143,7 +143,7 @@ const named = readdirSync(p("src/videos"))
 const palette = rotation.length ? rotation[named % rotation.length] : undefined;
 await Bun.write(
   join(dir, "video.json"),
-  `${JSON.stringify({format: formatArg, mode: modeArg, ...(palette ? {palette, outro: {cta: "for more tech in 60 seconds", next: ""}} : {})}, null, 2)}\n`,
+  `${JSON.stringify({format: formatArg, mode: modeArg, ...(palette ? {palette, outro: {cta: "for a new topic every day", next: ""}} : {})}, null, 2)}\n`,
 );
 if (palette) console.log(`  palette: ${palette} (rotation ${named % rotation.length + 1}/${rotation.length}, §6)`);
 await Bun.write(join(dir, "narration.json"), `${JSON.stringify(narration, null, 2)}\n`);

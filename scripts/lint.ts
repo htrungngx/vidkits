@@ -306,6 +306,10 @@ const lowerScript = allText.toLowerCase();
 for (const f of tsx) {
   const src = readFileSync(join(dir, f), "utf8");
   if (/TemplateScene|TODO-SCENE/.test(src) && f === "scenes.tsx") warn(`${f}: scenes still use the template placeholder`);
+  if (f === "Video.tsx") {
+    const cues = [...src.matchAll(/\{\s*at:[^}]*\bid:\s*"\w+"/g)].length;
+    if (cues > T.sfxMaxPerVideo) err(`${f}: ${cues} sound-effect cues (max ${T.sfxMaxPerVideo}); keep the turns that matter${ref("sfxMaxPerVideo")}`);
+  }
   for (const m of src.matchAll(/<(TypeStage|BigCount|Chip|Watermark)\b[^>]*?\btop=\{(\d+)\}/g)) {
     const top = Number(m[2]);
     if (top < T.safeTopPx || top > T.safeBottomPx) warn(`${f}: <${m[1]} top={${top}}> is outside the safe band ${T.safeTopPx}–${T.safeBottomPx}${ref("safeTopPx")}`);

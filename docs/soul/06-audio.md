@@ -12,7 +12,7 @@
 | --- | --- |
 | Music bed | continuous, low under the voice, fade in, and an **even ~9 s fade to 0** at the end |
 | Master | ≈ **−13 LUFS** integrated (`loudnessLUFS`), never above 0 dBFS (a −1 dBTP ceiling is safe) |
-| End | 3–4 s hold on the last frame with music already at 0 (`outroHold`) |
+| End | a short hold on the outro card with music already at 0 (`outroHold`, range in `outroHoldSeconds`) |
 
 A raw Remotion render usually sits around −20 LUFS. **Normalize before hand-off**
 (`bun run normalize <id>`), or the video plays noticeably quieter than everything

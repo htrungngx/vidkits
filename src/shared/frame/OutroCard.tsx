@@ -32,7 +32,7 @@ export const OutroCard: React.FC<{outro: Outro; palette: Palette}> = ({outro, pa
         <AbsoluteFill style={{background: palette.bg, opacity: interpolate(frame, [0, 6], [0, 1], clamp)}} />
         <div style={{position: "absolute", left: PANEL_LEFT, width: PANEL_MAX_W, top: STAGE_TOP + 160, fontFamily: FONT.display, color: palette.text, opacity: k, transform: `translateY(${(1 - k) * 24}px)`}}>
           <div style={{fontSize: 150, fontWeight: 800, letterSpacing: -4, lineHeight: 1}}>Follow</div>
-          <div style={{marginTop: 18, fontSize: 48, fontWeight: 500, color: palette.muted}}>{outro.cta ?? "for more tech in 60 seconds"}</div>
+          <div style={{marginTop: 18, fontSize: 48, fontWeight: 500, color: palette.muted}}>{outro.cta ?? "for a new topic every day"}</div>
           {outro.next ? (
             <div style={{marginTop: 120, opacity: k2, transform: `translateY(${(1 - k2) * 24}px)`}}>
               <div style={{height: 6, width: 120 * k2, background: palette.accent, marginBottom: 28}} />
@@ -65,7 +65,7 @@ export const OutroCard: React.FC<{outro: Outro; palette: Palette}> = ({outro, pa
         >
           FOLLOW
         </div>
-        <div style={{marginTop: 26, fontSize: 52, fontWeight: 800, color: palette.text, opacity: k}}>{outro.cta ?? "for more tech in 60 seconds"}</div>
+        <div style={{marginTop: 26, fontSize: 52, fontWeight: 800, color: palette.text, opacity: k}}>{outro.cta ?? "for a new topic every day"}</div>
         {outro.next ? (
           <div style={{marginTop: 90, opacity: k2, transform: `translateY(${(1 - k2) * 30}px)`}}>
             <div style={{fontSize: 40, fontWeight: 800, letterSpacing: 4, color: palette.muted}}>NEXT</div>

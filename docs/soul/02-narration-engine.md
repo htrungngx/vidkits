@@ -198,8 +198,10 @@ they chose stays.
   duo-vs-fold8 (Samantha, tempo 1.1) and said: "voice is bad, easy to lose user's
   focus", and that it felt too slow. Never render a full video with `say`; when the
   chosen engine fails, stop and ask instead of falling back to `say`.
-- **This channel's voice:** `edge`, `en-US-BrianNeural`, tempo 1.15 (the template
-  default). Owner's choice after duo-vs-fold8: a different voice and a faster read.
+- **This channel's voice:** `edge`, `en-US-BrianNeural`, tempo 1.0, pauses 0.7 s per
+  line and 1.2 s per scene (the template default). Owner's choice after duo-vs-fold8: a
+  different voice. Tempo was 1.15 until 2026-12-15, when the owner said "make the voice
+  slower, we don't want to rush audience" about a 1.15 story video.
 
 `bun run tts` prints a one-line hint (never an error) when `language` and `engine`
 differ from this default.

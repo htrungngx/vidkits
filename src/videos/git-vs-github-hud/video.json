@@ -1,0 +1,14 @@
+{
+  "format": "portrait",
+  "mode": "short",
+  "palette": "cobalt",
+  "outro": {
+    "cta": "for a new topic every day",
+    "next": "What is CI/CD?"
+  },
+  "series": {
+    "day": 1,
+    "of": 20,
+    "name": "DevOps in 20 days"
+  }
+}
